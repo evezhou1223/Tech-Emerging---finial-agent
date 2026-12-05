@@ -1,16 +1,16 @@
 [
   {
     "slot": "E1",
-    "role": "Technology Creation (Lab 3 team agent, disruption lens)",
-    "folder": "agents/disruption_agent",
+    "role": "Technology Creation",
+    "folder": "agents/creation_agent",
     "source": "Team_Disruption_Agent_Lab3.zip",
-    "status": "Lab 3 team package used for the Technology Creation slot (confirmed by the team on 2026-12-05). Its pinned instructions still record the Creation-versus-Disruption alignment question as unresolved.",
+    "status": "Lab 3 team agent for the Technology Creation slot. Renamed from 'Team Emerging Technology Disruption Agent' (v0.1.0-team) on 2026-12-05 at the team's direction; analytical rules unchanged.",
     "metadata": {
-      "name": "Team Emerging Technology Disruption Agent",
+      "name": "Team Emerging Technology Creation Agent",
       "specialty": "evidence-bounded business-model disruption assessment",
-      "version": "0.1.0-team"
+      "version": "0.1.1-team"
     },
-    "instructions_sha256": "75563c9071b22ac54a99ccd2f35614a301c39f83583e0b17e1c4dc593080ad96"
+    "instructions_sha256": "c0877cda5c2054414023cb46c2d5863af1a7fdc2604cf7b49fe8ef7644feed9f"
   },
   {
     "slot": "E2",

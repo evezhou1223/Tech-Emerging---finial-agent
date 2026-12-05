@@ -87,3 +87,7 @@ The potency-versus-assessed-severity distinction remains operationally provision
 ## Final MoE handoff
 
 Under the team's acceptance decision, this disruption specialist can be carried into the later mixture-of-experts system as the business-model disruption expert. Future integration must preserve abstention, evidence-specific classification gates, general/application/organization context separation and human decision authority. Retain the common intake/output contract, first-run lineage, accepted-copy status and limitation that classification under sufficient empirical evidence remains untested. Do not treat this specialist's bounded implication as final adoption or deployment authority.
+
+## Revision 0.1.1-team (2026-12-05): name correction
+
+At the team's direction the specialist was renamed from "Team Emerging Technology Disruption Agent" to "Team Emerging Technology Creation Agent" and its folder from `agents/disruption_agent` to `agents/creation_agent`. The team confirmed that "Disruption" was the original working name for the Technology Creation slot. The instruction title and the former slot-alignment note were updated to match; every analytical rule is unchanged. Paths above refer to the original Lab 3 package. Saved Lab 3 test responses in `test_evidence/E1_technology_creation/` still carry the original name and version because they were produced before the rename.
