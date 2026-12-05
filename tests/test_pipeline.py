@@ -117,5 +117,39 @@ class FullPanel(unittest.TestCase):
             shutil.rmtree(tmp)
 
 
+class SystemVersion(unittest.TestCase):
+    def test_system_manifest_matches(self):
+        """Every file that defines system behaviour matches SYSTEM_MANIFEST_SHA256.txt (version group5-moe-v1.0)."""
+        import hashlib
+        for line in (ROOT / "SYSTEM_MANIFEST_SHA256.txt").read_text().splitlines():
+            expected, rel = line.split("  ", 1)
+            self.assertEqual(hashlib.sha256((ROOT / rel).read_bytes()).hexdigest(), expected, rel)
+
+
+class ContextContrast(unittest.TestCase):
+    """Same technology, two organizations: specialist instructions stay identical, only case context changes."""
+
+    def test_context_changes_only_case_section(self):
+        tmp = Path(tempfile.mkdtemp())
+        try:
+            packets = {}
+            for name, org in (("a", "Regional hospital network"), ("b", "Global logistics firm")):
+                case = filled_case()
+                case["emerging_technology"] = "Same technology for both runs"
+                case["organization"] = org
+                path = tmp / f"{name}.json"
+                path.write_text(json.dumps(case), encoding="utf-8")
+                run(ROOT / "orchestrate.py", "prepare", path, tmp / name)
+                packets[name] = {s: (tmp / name / "packets" / f"{s}.txt").read_text(encoding="utf-8") for s in SLOTS}
+            for s in SLOTS:
+                a, b = packets["a"][s], packets["b"][s]
+                self.assertNotEqual(a, b, s)
+                self.assertEqual(a.split("# CASE CONTEXT")[0], b.split("# CASE CONTEXT")[0], s)
+                self.assertIn("Regional hospital network", a)
+                self.assertNotIn("Regional hospital network", b)
+        finally:
+            shutil.rmtree(tmp)
+
+
 if __name__ == "__main__":
     unittest.main()

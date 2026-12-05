@@ -1,71 +1,129 @@
 # Final MoE Agent and GitHub
 
 **Group 5 · Component B — Final MoE Agent and GitHub Codebase (Team)**  
-MASY1-GC 1800 · Zijin Su, Wenjie Zhang, Yurui Zhou, Zonghan Yang
+MASY1-GC 1800 Emerging Technologies · Zijin Su, Wenjie Zhang, Yurui Zhou, Zonghan Yang
 
-The frozen, working application-level MoE agent and the complete team repository, sufficient to inspect, reproduce and test the final system.
+## System purpose
 
-## Component B at a glance
+An application-level Mixture-of-Experts (MoE) decision-support tool for emerging-technology decisions. A manager or analyst describes one technology, one intended application and one organization. Seven bounded specialist agents each answer one analytical question about that case, and a synthesis step turns their answers into one bounded, evidence-labelled management recommendation (adopt, experiment, monitor, defer, reject or request more evidence) that a human then accepts, modifies or rejects.
 
-| Requirement | Where it is met |
+It is not a model-internal MoE neural network. Its value comes from bounded expertise, one common intake, explicit evidence, hash-checked orchestration, visible conflict and abstention, and human authority.
+
+## Frozen version
+
+| Item | Value |
 |---|---|
-| **Frozen** | `core/` and `tools/` are hash-locked in `FROZEN_CORE_SHA256.txt`; the seven specialist prompts and metadata are hash-pinned in `records/specialists.json`. `orchestrate.py` refuses to run if either changes. The submitted state is the latest commit on `main`. |
-| **Working, application-level MoE agent** | `orchestrate.py` routes one organization-specific case intake to seven specialists, validates their answers, and builds the management-synthesis prompt (`synthesis.md`) that produces one CTO decision. |
-| **Inspect** | Specialist prompts in `agents/`, lineage in `records/E1–E7_source_record.md`, schemas in `core/`, synthesis policy in `synthesis.md`. |
-| **Reproduce** | Fill `cases/case_template.json` and follow *Run the agent on a new case* below. Same case → byte-identical packets, bound by SHA-256 in `dispatch.json`. |
-| **Test** | `python -m unittest discover -s tests -v` (also runs automatically on GitHub Actions for every push). |
+| System version | **group5-moe-v1.0** |
+| System manifest | `SYSTEM_MANIFEST_SHA256.txt`: SHA-256 of every file that defines behaviour (orchestrator, synthesis policy, frozen core, tools, seven specialists, specialist inventory). Manifest digest `2f8c40f63e67`. |
+| Frozen core check | `python tools/check_frozen_core.py` → `FROZEN CORE INTACT` |
+| Branch | `main` |
 
-A case-neutral, seven-specialist Mixture-of-Experts (MoE) agent for assessing an emerging technology for a specific organization. You fill in one case intake; the orchestrator builds one prompt packet per specialist, collects and validates their JSON answers, and assembles a management-synthesis prompt that produces a CTO decision brief. No API key is required: packets are submitted to a chat model by the operator.
+Later commits may add run outputs and documentation only; the test `test_system_manifest_matches` fails if any behaviour-defining file changes, so every report produced with `group5-moe-v1.0` is traceable to the same system. Each run directory also records the SHA-256 of every packet and of the case in `dispatch.json`. Cite the version, the commit hash of `main` at run time, and the run date in every output report.
+
+## Architecture
+
+```
+            cases/<case>.json  (common intake, validated against core/input_schema.json)
+                          │
+              orchestrate.py prepare
+     ┌────────────────────┴──────────────────────────────────────┐
+     │ 1. check frozen core + specialist pins (SHA-256)          │
+     │ 2. reject unfilled REPLACE fields                         │
+     │ 3. build one packet per slot = common instructions        │
+     │    + pinned specialist instructions + same case + schema  │
+     │ 4. write dispatch.json (case + packet hashes)             │
+     └────────────────────┬──────────────────────────────────────┘
+       ┌───────┬───────┬──┴────┬───────┬───────┬───────┐
+       E1      E2      E3      E4      E5      E6      E7      ← each answered independently
+   Creation Innov.  Prometh. Diffus. Adoption Readin. Landscape    (separate chats, or one
+       └───────┴───────┴───┬───┴───────┴───────┴───────┘         combined_prompt.txt session)
+                 outputs/E#.json (JSON per core/output_schema.json)
+                           │
+               orchestrate.py collect
+     ┌─────────────────────┴─────────────────────────────────────┐
+     │ re-verify case + packet hashes; schema-validate each      │
+     │ answer; check stated identity = pinned metadata;          │
+     │ mark each slot valid / invalid / unavailable (panel.json) │
+     └─────────────────────┬─────────────────────────────────────┘
+          synthesis_prompt.txt  (synthesis.md policy + intake + panel)
+                           │
+                management brief + 4-slide CTO outline
+                           │
+              ▶ HUMAN REVIEW POINT: decision owner accepts / modifies /
+                rejects / requests more evidence (the system never approves)
+```
+
+| Stage | Component | Behaviour |
+|---|---|---|
+| Intake | `core/input_schema.json`, `cases/case_template.json` | Eleven required context fields; unfilled `REPLACE` values block dispatch. |
+| Routing / sequencing | `orchestrate.py prepare` | All seven slots receive the identical case; order E1→E7; no slot sees another slot's answer before synthesis. |
+| Shared context | `core/common_instructions.md` | Three-level discipline: ET generally → ET for the application → ET for the application in this organization. Context may not rewrite general evidence. |
+| Structured outputs | `core/output_schema.json`, `tools/validate_response.py` | 13 required fields, including evidence objects, contrary evidence, confidence, monitoring triggers and abstention. |
+| Validation and logging | `orchestrate.py collect`, `dispatch.json`, `panel.json` | Hash checks, schema validation, identity check, per-slot status and reason. |
+| Conflict and abstention | `synthesis.md` | Same-scope disagreements named with what would resolve them; unavailable, invalid or abstaining slots reported, never averaged away; missing decision-critical evidence blocks the affected action. |
+| Synthesis | `synthesis.md` | Exactly one primary action; claims labelled observed result / reported action / vendor target / assumption / inference / unresolved. |
+| Human authority | `synthesis.md` | Output ends with *pending human disposition*; it never approves deployment, spending or policy. |
+| Fallback | `orchestrate.py`, `synthesis.md` | Invalid or missing slot is recorded; retry once on the same packet (first attempt preserved); if still missing, synthesis proceeds with the gap reported and affected actions blocked. |
 
 ## The seven specialists
 
-| Slot | Specialist | Folder |
-|---|---|---|
-| E1 | Disruption (provisional Lab 3 Creation slot) | `agents/disruption_agent` |
-| E2 | Innovation classification | `agents/innovation_classification_agent` |
-| E3 | Promethean significance | `agents/team_promethean_agent` |
-| E4 | Diffusion | `agents/diffusion_agent` |
-| E5 | Adoption action | `agents/team_adoption_agent` |
-| E6 | Organizational readiness | `agents/organizational_adoption_agent` |
-| E7 | Technology landscape | `agents/team_landscape_agent` |
+| Slot | Bounded question | Folder | Version | Source package | Approval status (as recorded) |
+|---|---|---|---|---|---|
+| E1 | Technology creation / disruption of value creation or capture | `agents/disruption_agent` | 0.1.0-team | Team_Disruption_Agent_Lab3 | Provisional: Lab 3 Disruption lens fills the Creation slot |
+| E2 | Invention, innovation or commercialization; incremental vs breakthrough | `agents/innovation_classification_agent` | 1.1-team-synthesis | Team_Lab4_Innovation_Classification | Team-approved (2026-10-07) |
+| E3 | Promethean significance | `agents/team_promethean_agent` | 1.0-team-candidate | Team_Case5_Promethean_Classification | Team candidate; endorsement unverified |
+| E4 | Diffusion | `agents/diffusion_agent` | 1.0-team-approved | Team_Diffusion_Agent_Lab6_FINAL | Team-approved |
+| E5 | Adoption action / posture | `agents/team_adoption_agent` | 1.0-final-2026-11-04 | Team_Lab7_SubAgent5_Adoption_Final | Final team package |
+| E6 | Organizational adoption / readiness | `agents/organizational_adoption_agent` | 0.2-student | Yang Assignment 7 | Individual candidate; team Lab 8 version unavailable |
+| E7 | Technology landscape and change monitoring | `agents/team_landscape_agent` | team-1.1 | Team_Lab9_Landscape | Team build; endorsement unverified |
 
-Each specialist's `specialist_instructions.md` and `agent_metadata.json` are pinned by SHA-256 in `records/specialists.json`; their lineage is in `records/E1_source_record.md` … `E7_source_record.md`.
+Each folder holds `specialist_instructions.md` and `agent_metadata.json`, pinned by SHA-256 in `records/specialists.json`. The Agent Records `records/E1_source_record.md` … `E7_source_record.md` document bounded responsibility, candidate comparison, individual contribution lineage, tests and revisions.
 
 ## Repository layout
 
 ```
-orchestrate.py            prepare packets / collect + validate outputs / build synthesis prompt
-synthesis.md              management-synthesis policy (seven answers -> one decision)
-core/                     FROZEN scaffold: common instructions, input + output JSON schemas
-tools/                    FROZEN helpers: build_prompt, validate_response, check_frozen_core, new_agent
-FROZEN_CORE_SHA256.txt    hashes of the frozen core
-agents/                   the seven pinned specialist prompts + metadata
-records/                  specialist inventory and agent source records
-cases/case_template.json  blank case intake (fill in every REPLACE field)
-templates/                evidence register template, CTO report template
-tests/                    automated end-to-end checks
-.github/workflows/        CI: runs the tests on every push
+orchestrate.py              integration layer: prepare / collect
+synthesis.md                synthesis, conflict and human-authority policy
+core/                       FROZEN common instructions + input/output contracts
+tools/                      FROZEN helpers: build_prompt, validate_response, check_frozen_core, new_agent
+FROZEN_CORE_SHA256.txt      frozen-core hashes
+SYSTEM_MANIFEST_SHA256.txt  system version group5-moe-v1.0
+agents/                     seven pinned specialists
+records/                    specialist inventory + seven Agent Records
+cases/case_template.json    blank intake
+templates/                  evidence-register and CTO-report templates
+tests/                      automated tests
+.github/workflows/tests.yml CI: frozen-core check + tests on every push
 ```
 
-## Run the agent on a new case
+## Requirements
+
+Python 3.10+ and `jsonschema` (`requirements.txt`). No API key, network access or paid service is needed to run the orchestrator; specialist answers come from a chat model the operator uses.
 
 ```bash
 python -m pip install -r requirements.txt
 python tools/check_frozen_core.py               # FROZEN CORE INTACT
+```
 
+## Run the agent on a case
+
+```bash
 cp cases/case_template.json cases/my_case.json  # fill every REPLACE field
 python orchestrate.py prepare cases/my_case.json runs/my_case
 ```
 
-This writes `runs/my_case/packets/E1.txt` … `E7.txt`, `dispatch.json` (hashes binding packets to the case) and `combined_prompt.txt`.
+This writes `runs/my_case/packets/E1.txt` … `E7.txt`, `dispatch.json` and `combined_prompt.txt`.
 
 1. **Independent mode (recommended):** submit each `packets/E#.txt` in a separate chat. Save each JSON answer as `runs/my_case/outputs/E#.json`. Keep the first failed attempt elsewhere in the run directory before retrying once on the same packet.
-   **Single-session mode:** submit `combined_prompt.txt` once; it returns seven labelled assessments plus the synthesis (shared model context).
-2. Check any single answer: `python tools/validate_response.py runs/my_case/outputs/E1.json`
-3. Collect: `python orchestrate.py collect runs/my_case` → `panel.json` (each slot valid / invalid / unavailable) and `synthesis_prompt.txt`.
-4. Submit `synthesis_prompt.txt` to get the management brief, then write the CTO report from `templates/CTO_Report_template.md`, citing sources from your evidence register (`templates/evidence_register_template.json` → `records/evidence.json`).
+   **Single-session mode:** submit `combined_prompt.txt` once; it returns seven labelled assessments plus the synthesis. Slots then share model context; say so in the report.
+2. Optional single check: `python tools/validate_response.py runs/my_case/outputs/E1.json`
+3. `python orchestrate.py collect runs/my_case` → `panel.json` and `synthesis_prompt.txt`.
+4. Submit `synthesis_prompt.txt` and save the answer as `runs/my_case/synthesis_output.md`.
+5. Human review: the decision owner records accept / modify / reject / request more evidence. Format the management report from `templates/CTO_Report_template.md`, citing sources from the evidence register (`templates/evidence_register_template.json`). Mark any substantive human correction as such.
 
 A changed intake needs a new run directory; `prepare` refuses to overwrite a run with a different case.
+
+**Reproducing a demonstration:** re-running `prepare` on the same case file with the same system version produces byte-identical packets (check against the run's `dispatch.json`). Model answers are not deterministic; the saved `outputs/`, `panel.json` and synthesis output are the frozen evidence for a run.
 
 ## Tests
 
@@ -73,10 +131,28 @@ A changed intake needs a new run directory; `prepare` refuses to overwrite a run
 python -m unittest discover -s tests -v
 ```
 
-Covers the frozen core, the specialist pins, rejection of an unfilled template, prepare/collect on a generic case, missing and invalid output handling, a refused intake change in an existing run, a full seven-slot panel that collects as valid, and rejection of an answer that claims the wrong specialist identity.
+| Test | Establishes |
+|---|---|
+| `test_frozen_core_intact` | Frozen core is byte-identical to the scaffold |
+| `test_specialist_pins_match` | All seven specialist prompts and metadata match their pins |
+| `test_system_manifest_matches` | Behaviour-defining files match version group5-moe-v1.0 |
+| `test_template_is_rejected_until_filled` | Unfilled intake is refused before dispatch |
+| `test_prepare_and_collect_generic_case` | Seven packets built; missing outputs → *unavailable*; malformed output → *invalid*, not fatal |
+| `test_changed_intake_needs_new_run_dir` | A run cannot silently switch cases |
+| `test_context_changes_only_case_section` | Context contrast: same technology, two organizations; specialist instructions identical, only case context differs |
+| `test_all_seven_valid_end_to_end` | Full seven-slot panel collects as valid; an answer claiming the wrong specialist identity is rejected |
 
-## Provenance
+These tests check the orchestration contract with synthetic placeholder answers. They do not judge the quality of model answers; that is shown by saved runs and reviewed by humans.
 
-The frozen core is byte-identical to the supplied MASY1800 scaffold and the seven specialist instructions and metadata are unchanged from the team packages. The Lab 3 Disruption scope provisionally fills the Creation slot. The readiness slot uses Zonghan Yang's individual candidate because a team-approved Lab 8 version was unavailable. Lab 5 and Lab 9 endorsement status is unverified in their supplied records.
+## Known limitations and unresolved issues
 
-Changes from the earlier submission package: the agent is now case-neutral. The earlier case, its run, evidence register and CTO report were removed; `synthesis.md` had two topic-specific sentences generalized; a blank case template, evidence-register and CTO-report templates, tests and CI were added. The frozen core and the seven specialist prompts are unchanged.
+- **Specialist approval gaps.** E1 is a provisional mapping of the Lab 3 Disruption agent into the Creation slot. E6 is an individual candidate because a team-approved Lab 8 version was unavailable. Group endorsement of E3 and E7 is unverified in their supplied records.
+- **Manual model step.** The orchestrator does not call a model. The operator must paste each packet into the correct chat and save the answer under the correct slot; the identity check catches mislabelled files only when the model states the pinned identity.
+- **Shared-context mode.** `combined_prompt.txt` is convenient but lets slots influence each other; independent mode is the reference workflow.
+- **Evidence is not verified by code.** Schema validation checks structure, not truth. Cited sources must be checked by a human against dated originals.
+- **Non-deterministic answers.** Re-running the same packets can give different answers; reproducibility is of inputs and process, with saved outputs as the record.
+- **No autonomous authority.** Any recommendation is decision support; deployment, spending and policy decisions stay with the human owner.
+
+## Provenance and contribution
+
+The frozen core is byte-identical to the supplied MASY1800 scaffold. The seven specialist instructions and metadata are unchanged from the team packages listed above; contribution lineage for each specialist is recorded in its Agent Record. `synthesis.md` had two topic-specific sentences generalized so the same system can be applied to every case. Material AI assistance: Claude was used to restore, reorganize, test and document this repository.
