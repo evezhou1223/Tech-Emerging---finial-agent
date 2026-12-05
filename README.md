@@ -1,6 +1,19 @@
-# Group 5 — Emerging Technology Mixture-of-Experts Agent
+# Final MoE Agent and GitHub
 
+**Group 5 · Component B — Final MoE Agent and GitHub Codebase (Team)**  
 MASY1-GC 1800 · Zijin Su, Wenjie Zhang, Yurui Zhou, Zonghan Yang
+
+The frozen, working application-level MoE agent and the complete team repository, sufficient to inspect, reproduce and test the final system.
+
+## Component B at a glance
+
+| Requirement | Where it is met |
+|---|---|
+| **Frozen** | `core/` and `tools/` are hash-locked in `FROZEN_CORE_SHA256.txt`; the seven specialist prompts and metadata are hash-pinned in `records/specialists.json`. `orchestrate.py` refuses to run if either changes. Final state is git tag `v1.0-final`. |
+| **Working, application-level MoE agent** | `orchestrate.py` routes one organization-specific case intake to seven specialists, validates their answers, and builds the management-synthesis prompt (`synthesis.md`) that produces one CTO decision. |
+| **Inspect** | Specialist prompts in `agents/`, lineage in `records/E1–E7_source_record.md`, schemas in `core/`, synthesis policy in `synthesis.md`. |
+| **Reproduce** | Fill `cases/case_template.json` and follow *Run the agent on a new case* below. Same case → byte-identical packets, bound by SHA-256 in `dispatch.json`. |
+| **Test** | `python -m unittest discover -s tests -v` (also runs automatically on GitHub Actions for every push). |
 
 A case-neutral, seven-specialist Mixture-of-Experts (MoE) agent for assessing an emerging technology for a specific organization. You fill in one case intake; the orchestrator builds one prompt packet per specialist, collects and validates their JSON answers, and assembles a management-synthesis prompt that produces a CTO decision brief. No API key is required: packets are submitted to a chat model by the operator.
 
@@ -31,7 +44,7 @@ records/                  specialist inventory and agent source records
 cases/case_template.json  blank case intake (fill in every REPLACE field)
 templates/                evidence register template, CTO report template
 tests/                    automated end-to-end checks
-examples/jpmorgan_quantum reference run only (original submission), not the default case
+.github/workflows/        CI: runs the tests on every push
 ```
 
 ## Run the agent on a new case
@@ -60,10 +73,10 @@ A changed intake needs a new run directory; `prepare` refuses to overwrite a run
 python -m unittest discover -s tests -v
 ```
 
-Covers the frozen core, the specialist pins, template rejection, prepare/collect on a generic case, missing and invalid output handling, and (if `examples/` is present) byte-identical reproduction of the reference run's packets with all seven bundled outputs valid.
+Covers the frozen core, the specialist pins, rejection of an unfilled template, prepare/collect on a generic case, missing and invalid output handling, a refused intake change in an existing run, a full seven-slot panel that collects as valid, and rejection of an answer that claims the wrong specialist identity.
 
 ## Provenance
 
 The frozen core is byte-identical to the supplied MASY1800 scaffold and the seven specialist instructions and metadata are unchanged from the team packages. The Lab 3 Disruption scope provisionally fills the Creation slot. The readiness slot uses Zonghan Yang's individual candidate because a team-approved Lab 8 version was unavailable. Lab 5 and Lab 9 endorsement status is unverified in their supplied records.
 
-Changes from the submitted package: the JPMorgan Chase case, its run, evidence register and CTO report moved to `examples/jpmorgan_quantum/`; `synthesis.md` had its two quantum-specific sentences generalized (the original is kept as `examples/jpmorgan_quantum/synthesis_original.md`); a blank case template, evidence-register and CTO-report templates, and tests were added.
+Changes from the earlier submission package: the agent is now case-neutral. The earlier case, its run, evidence register and CTO report were removed; `synthesis.md` had two topic-specific sentences generalized; a blank case template, evidence-register and CTO-report templates, tests and CI were added. The frozen core and the seven specialist prompts are unchanged.

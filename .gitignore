@@ -3,6 +3,6 @@ __pycache__/
 .venv/
 venv/
 .pytest_cache/
-# local run directories (keep examples/ tracked)
+# local run directories
 /new_run/
 /runs/

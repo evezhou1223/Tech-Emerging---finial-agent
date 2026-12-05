@@ -8,7 +8,6 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-EXAMPLE = ROOT / "examples" / "jpmorgan_quantum"
 SLOTS = [f"E{i}" for i in range(1, 8)]
 
 
@@ -77,26 +76,43 @@ class Pipeline(unittest.TestCase):
         self.assertIn("fresh run directory", r.stderr)
 
 
-@unittest.skipUnless(EXAMPLE.exists(), "example run not present")
-class ExampleRun(unittest.TestCase):
-    def test_bundled_outputs_validate(self):
-        for s in SLOTS:
-            r = run(ROOT / "tools/validate_response.py", EXAMPLE / "run/outputs" / f"{s}.json")
-            self.assertIn("VALIDATION PASSED", r.stdout, s)
+def stub_response(metadata):
+    """A schema-valid placeholder answer carrying the pinned identity of one specialist."""
+    text = "Synthetic test answer"
+    return {
+        "agent": metadata,
+        "analytical_question": text, "general_et_finding": text, "application_finding": text,
+        "organization_specific_finding": text,
+        "evidence": [{"claim": text, "source_or_reference": "S1", "date_or_recency": "2026-12-05",
+                      "evidence_type": "test", "notes": text}],
+        "contrary_evidence_or_limitations": [text], "confidence_and_uncertainty": text,
+        "value_opportunity_implication": text, "risk_governance_implication": text,
+        "recommendation_management_implication": text, "change_monitoring_triggers": [text],
+        "abstention_or_more_information_needed": [],
+    }
 
-    def test_example_reproduces_packets_and_all_valid(self):
+
+class FullPanel(unittest.TestCase):
+    def test_all_seven_valid_end_to_end(self):
         tmp = Path(tempfile.mkdtemp())
         try:
+            case = tmp / "case.json"
+            case.write_text(json.dumps(filled_case()), encoding="utf-8")
             rd = tmp / "run"
-            run(ROOT / "orchestrate.py", "prepare", EXAMPLE / "cases/jpmorgan_quantum.json", rd)
-            for s in SLOTS:
-                self.assertEqual((rd / "packets" / f"{s}.txt").read_bytes(),
-                                 (EXAMPLE / "run/packets" / f"{s}.txt").read_bytes(), s)
-                shutil.copy(EXAMPLE / "run/outputs" / f"{s}.json", rd / "outputs")
-            self.assertEqual(json.loads((rd / "dispatch.json").read_text(encoding="utf-8")),
-                             json.loads((EXAMPLE / "run/dispatch.json").read_text(encoding="utf-8")))
+            run(ROOT / "orchestrate.py", "prepare", case, rd)
+            dispatch = json.loads((rd / "dispatch.json").read_text(encoding="utf-8"))
+            for e in dispatch:
+                out = rd / "outputs" / f"{e['slot']}.json"
+                out.write_text(json.dumps(stub_response(e["metadata"])), encoding="utf-8")
+                self.assertIn("VALIDATION PASSED", run(ROOT / "tools/validate_response.py", out).stdout)
             out = run(ROOT / "orchestrate.py", "collect", rd).stdout
             self.assertEqual(out.count(" valid"), 7, out)
+            # a response claiming the wrong identity is rejected
+            bad = stub_response({"name": "x", "specialty": "y", "version": "z"})
+            (rd / "outputs" / "E1.json").write_text(json.dumps(bad), encoding="utf-8")
+            run(ROOT / "orchestrate.py", "collect", rd)
+            panel = json.loads((rd / "panel.json").read_text(encoding="utf-8"))
+            self.assertEqual(panel[0]["status"], "invalid")
         finally:
             shutil.rmtree(tmp)
 
