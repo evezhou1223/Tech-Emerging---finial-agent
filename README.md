@@ -14,7 +14,7 @@ It is not a model-internal MoE neural network. Its value comes from bounded expe
 | Item | Value |
 |---|---|
 | System version | **group5-moe-v1.0** |
-| System manifest | `SYSTEM_MANIFEST_SHA256.txt`: SHA-256 of every file that defines behaviour (orchestrator, synthesis policy, frozen core, tools, seven specialists, specialist inventory). Manifest digest `dcf439f3010b`. |
+| System manifest | `SYSTEM_MANIFEST_SHA256.txt`: SHA-256 of every file that defines behaviour (orchestrator, synthesis policy, frozen core, tools, seven specialists, specialist inventory). Manifest digest `ce796b6860b0`. |
 | Frozen core check | `python tools/check_frozen_core.py` → `FROZEN CORE INTACT` |
 | Branch | `main` |
 
@@ -74,7 +74,7 @@ Later commits may add run outputs and documentation only; the test `test_system_
 | E3 | Promethean significance | `agents/team_promethean_agent` | 1.0-team-candidate | Team_Case5_Promethean_Classification | Team candidate; endorsement unverified |
 | E4 | Diffusion | `agents/diffusion_agent` | 1.0-team-approved | Team_Diffusion_Agent_Lab6_FINAL | Team-approved |
 | E5 | Adoption action / posture | `agents/team_adoption_agent` | 1.0-final-2026-11-04 | Team_Lab7_SubAgent5_Adoption_Final | Final team package |
-| E6 | Organizational adoption / readiness | `agents/organizational_adoption_agent` | 0.2-student | Yang Assignment 7 | Individual candidate; team Lab 8 version unavailable |
+| E6 | Organizational adoption / readiness: can this organization absorb, govern and sustain the application, and what must change first | `agents/organizational_adoption_agent` | 1.0.0 | Team_SubAgent6_Organizational_Adoption_v1.0.0 (Team Lab 8) | Team-approved; unanimous approval confirmed 2026-11-11 |
 | E7 | Technology landscape and change monitoring | `agents/team_landscape_agent` | team-1.1 | Team_Lab9_Landscape | Team build; endorsement unverified |
 
 Each folder holds `specialist_instructions.md` and `agent_metadata.json`, pinned by SHA-256 in `records/specialists.json`. The Agent Records `records/E1_source_record.md` … `E7_source_record.md` document bounded responsibility, candidate comparison, individual contribution lineage, tests and revisions.
@@ -146,13 +146,15 @@ python -m unittest discover -s tests -v
 
 ### Saved specialist test evidence (context contrast)
 
+`test_evidence/E6_organizational_adoption/` holds the Team Lab 8 tests of the Organizational Adoption specialist: one primary case and four controlled contrasts that hold the technology, application and evidence fixed and change one organizational fact at a time (approved offline owner; owner withdrawn; ownership unspecified; effectiveness evidence withheld). The saved responses keep the general and application findings identical while the readiness verdict moves between *remediate*, *ready within the offline scope* and *insufficient information*. Its packets are reproduced byte-for-byte by `tools/build_prompt.py`. The candidate comparison, readiness framework, intake fields, test record and approval record are in `records/E6_team_records/`.
+
 `test_evidence/E1_technology_creation/` holds the Lab 3 test run of the Technology Creation specialist: the same generative-AI translation application evaluated for two hypothetical organizations (Case A, a translation-services firm whose core service is exposed; Case B, a manufacturer using translation as an internal support function). It contains both intake files, the first-run and final prompt packets, and both JSON responses (each passes `tools/validate_response.py`). The responses show context sensitivity: Case A keeps a value-capture erosion question open and asks for client-demand evidence; Case B treats the application mainly as sustaining an internal capability and withholds disruption categories.
 
 These tests check the orchestration contract with synthetic placeholder answers. They do not judge the quality of model answers; that is shown by saved runs and reviewed by humans.
 
 ## Known limitations and unresolved issues
 
-- **Specialist approval gaps.** E1 is the Lab 3 team agent for Technology Creation, built with a disruption lens; its pinned instructions still record the Creation-versus-Disruption alignment question as unresolved. E6 is an individual candidate because a team-approved Lab 8 version was unavailable. Group endorsement of E3 and E7 is unverified in their supplied records.
+- **Specialist approval gaps.** E1 is the Lab 3 team agent for Technology Creation, built with a disruption lens; its pinned instructions still record the Creation-versus-Disruption alignment question as unresolved. Group endorsement of E3 and E7 is unverified in their supplied records.
 - **Manual model step.** The orchestrator does not call a model. The operator must paste each packet into the correct chat and save the answer under the correct slot; the identity check catches mislabelled files only when the model states the pinned identity.
 - **Shared-context mode.** `combined_prompt.txt` is convenient but lets slots influence each other; independent mode is the reference workflow.
 - **Evidence is not verified by code.** Schema validation checks structure, not truth. Cited sources must be checked by a human against dated originals.

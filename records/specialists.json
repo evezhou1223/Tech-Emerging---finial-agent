@@ -82,14 +82,14 @@
     "slot": "E6",
     "role": "Organizational readiness",
     "folder": "agents/organizational_adoption_agent",
-    "source": "prior/Yang_Assignment7_All_Deliverables.zip → Yang_Assignment7_Organizational_Adoption_Agent.zip",
-    "status": "Zonghan Yang’s Assignment 7 individual candidate. Team Lab 8 endorsed version unavailable.",
+    "source": "Team_SubAgent6_Organizational_Adoption_v1.0.0.zip (Team Lab 8)",
+    "status": "Team-approved Lab 8 consolidation of the Zhang, Yang, Su and Zhou candidates; unanimous approval confirmed by Yurui Zhou on 2026-11-11.",
     "metadata": {
-      "name": "Organizational Adoption of Emerging Technologies Agent",
-      "specialty": "Organizational readiness for a bounded emerging-technology application",
-      "version": "0.2-student"
+      "name": "Team SubAgent 6 — Organizational Adoption",
+      "specialty": "Organizational readiness and phase-specific implementation conditions",
+      "version": "1.0.0"
     },
-    "instructions_sha256": "f63cbb290cd563e28ed1e8f71df239fcce6c47f137b5c23754a80d123a388094"
+    "instructions_sha256": "ed052a93942559c62050b3fa48bf13cf7e019f34e0d9d865cff664c47c4b3636"
   },
   {
     "slot": "E7",

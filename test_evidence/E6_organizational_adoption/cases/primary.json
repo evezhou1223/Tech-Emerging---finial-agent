@@ -1,0 +1,14 @@
+{
+  "emerging_technology": "Generative AI using a large language model grounded in supplied ledger evidence",
+  "intended_application": "Draft explanations for rule-flagged month-end ledger variances, citing supplied transaction records; a finance reviewer checks every draft. No autonomous journal posting or close approval.",
+  "organization": "Northstar Services (fictional)",
+  "industry_sector": "Professional services; internal finance operations",
+  "business_need": "Reduce time spent drafting explanations while preserving reconciliations and reviewer accountability.",
+  "users_stakeholders": "Controller, finance analysts, CFO, IT/security lead, finance operations manager",
+  "adoption_posture": "Moderate fast-follower; require reversible, supervised testing before production.",
+  "capabilities_constraints": "P1 Leadership: CFO supports exploration verbally; no approved charter. P2 Skills: analysts know reconciliation; no training in reviewing AI drafts. P3 Workflow: manual reconciliation and reviewer sign-off exist; no AI exception/escalation procedure. P4 Infrastructure/data: ledger exports exist but account mappings differ across subsidiaries; no approved AI data boundary. P5 Resources/budget: no allocated reviewer hours or approved budget. P6 Governance/risk: no AI access or retention review has been completed. P7 Culture/change: two analysts volunteer for a pilot; wider acceptance is unknown. P8 Operating ownership: no named accountable owner or backup after the initial project.",
+  "risk_consequence_context": "Incorrect explanations can conceal material discrepancies; ledger data can be confidential. Humans retain posting and close authority. These are scenario risks, not legal conclusions.",
+  "management_question": "Is the organization ready for a bounded offline experiment with de-identified historical variances, a live supervised pilot, and sustained operation? Assess each phase separately.",
+  "time_horizon": "Proposed 30-day offline experiment; reconsider live use and sustained operation only after the relevant evidence and approvals, not automatically after 30 days.",
+  "additional_context": "Synthetic team test authored 2026-11-11, not observed company facts. T1 The same proposed LLM and workflow use source-linked variance drafts, mandatory human checking and no autonomous posting or close approval. No empirical application quality, workload, savings or maturity evidence is provided. T2 Technical configuration and proposed application remain identical across all five cases. Organization changes are scenario facts only. No external legal, standard or performance claim is relied on."
+}
