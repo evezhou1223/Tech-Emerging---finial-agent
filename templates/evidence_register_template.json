@@ -1,0 +1,12 @@
+[
+  {
+    "id": "S1",
+    "title": "REPLACE: source title (prefer original, dated sources)",
+    "url": "REPLACE: https://...",
+    "date": "REPLACE: publication or update date",
+    "type": "REPLACE: e.g. peer-reviewed experiment / vendor roadmap / official guidance / company announcement",
+    "claim": "REPLACE: the one claim this source supports",
+    "limit": "REPLACE: what this source does NOT establish for the case",
+    "reviewed_on": "REPLACE: YYYY-MM-DD"
+  }
+]

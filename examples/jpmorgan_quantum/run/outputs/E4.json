@@ -1,0 +1,54 @@
+{
+  "agent": {
+    "name": "Team-Approved Diffusion Agent",
+    "specialty": "Evidence-bounded Rogers diffusion, peer position and conditional timing; no adoption-action selection",
+    "version": "1.0-team-approved"
+  },
+  "analytical_question": "How far has quantum portfolio optimization diffused among comparable banks, and what shapes uptake?",
+  "general_et_finding": "Research access and experimentation are observable. The packet does not support a market-wide deployment share.",
+  "application_finding": "Unit is a comparable large bank running constrained portfolio optimization in sustained, governed production. Use the US large-bank peer population as the focal comparison through December 2, 2026, with cross-border research evidence coded separately. Relative advantage is unverified against a tuned classical solver (S4 contrary evidence, S5 limited comparator). Compatibility with controlled investment workflows is unknown (inference). Hybrid orchestration and validation add complexity (inference grounded in S5). Remote research access and a public collaboration support trialability in a research setting (reported). Published demonstrations make technical results observable, while production value remains unobserved in the packet.",
+  "organization_specific_finding": "JPMorganChase has public research activity. No matched peer adoption denominator or relative uptake timeline supports a Rogers category for the bank. Research adoption and production adoption are separate events.",
+  "evidence": [
+    {
+      "claim": "The collaboration demonstrated certified randomness using the remotely accessed 56-qubit Quantinuum H2-1 with classical verification under specified assumptions.",
+      "source_or_reference": "S2 Liu et al., Certified randomness using a trapped-ion quantum processor https://www.nature.com/articles/s41586-025-08737-1",
+      "date_or_recency": "2025-03-26",
+      "evidence_type": "peer-reviewed original experiment",
+      "notes": "This is task-specific. It neither measures portfolio optimization nor establishes bank production."
+    },
+    {
+      "claim": "The parties announced research on portfolio optimization and other hybrid applications. JPMorganChase expected the London platform to become fully operational within 12 months.",
+      "source_or_reference": "S3 OQC, JPMorganChase and AMD commence research collaboration https://www.jpmorganchase.com/about/technology/blog/oqc-jpmc-amd-quantum-ai-platform",
+      "date_or_recency": "2026-06-03",
+      "evidence_type": "operator and partner announcement",
+      "notes": "The design, access plan and reported partnership show research intent. Confirm operational access and approvals locally. Recheck provider status at kickoff."
+    },
+    {
+      "claim": "Mixed-integer programming performed strongly on the study’s instances and the bespoke classical heuristic outperformed examined quantum approaches at fixed runtime.",
+      "source_or_reference": "S4 Stopfer and Wagner, Quantum Portfolio Optimization: An Extensive Benchmark https://arxiv.org/abs/2509.17876",
+      "date_or_recency": "first posted 2025-09-22",
+      "evidence_type": "original benchmark preprint",
+      "notes": "Result is bounded to study instances and methods. Reproduce on the proposed bank task with matched constraints and cost accounting."
+    },
+    {
+      "claim": "A hybrid pipeline decomposed a 250-asset instance set into hardware-executable subproblems. Reported quality gains use randomized baselines under the same post-processing.",
+      "source_or_reference": "S5 Gomez Cadavid et al., Large-scale portfolio optimization on a trapped-ion quantum computer https://arxiv.org/abs/2602.23976",
+      "date_or_recency": "2026-02-27",
+      "evidence_type": "original hardware preprint",
+      "notes": "Full universe size is distinct from quantum subproblem size. Comparator does not establish advantage against best classical solvers."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "The S3 partnership is reported research and supplies neither industry penetration nor a production launch."
+  ],
+  "confidence_and_uncertainty": "High confidence in the observed research signals and in withholding peer rank. Low confidence in production diffusion timing.",
+  "value_opportunity_implication": "Watch peer results that show sustained use on the same workload.",
+  "risk_governance_implication": "Distinguish trials, operating deployments and sustained scale when evaluating peer urgency.",
+  "recommendation_management_implication": "Track independently checkable peer operations and matched baselines. Hand any internal action decision to Adoption.",
+  "change_monitoring_triggers": [
+    "When multiple matched peers publish sustained use with a defined observation window and denominator, reassess timing."
+  ],
+  "abstention_or_more_information_needed": [
+    "Named Rogers adopter category, penetration rate, precise diffusion timing, and competitive urgency."
+  ]
+}

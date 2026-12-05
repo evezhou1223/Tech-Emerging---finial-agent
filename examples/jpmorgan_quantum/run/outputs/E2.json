@@ -1,0 +1,83 @@
+{
+  "agent": {
+    "name": "Team Innovation Classification Agent — SubAgent 2",
+    "specialty": "Evidence-based invention, innovation and commercialization classification; incremental/breakthrough change relative to explicit baselines; separate organizational significance",
+    "version": "1.1-team-synthesis",
+    "date": "2026-10-07",
+    "team_members": [
+      "Yurui Zhou",
+      "Steven Yang",
+      "Wenjie Zhang",
+      "Zijin Su"
+    ],
+    "team_name": "Zhou / Yang / Zhang / Su (formal team name not supplied)",
+    "approval_status": "Team-approved; acceptance confirmed by Yurui Zhou on 2026-10-07",
+    "purpose": "Team Lab 4 innovation expert for the final seven-specialist MoE",
+    "scope": "Classification and evidence needs; excludes adoption decisions, Promethean status, disruption, diffusion, readiness and legal certification",
+    "package_revision": "1.1-package.4",
+    "contribution_statement": "User-confirmed classroom contribution: Yurui Zhou, Steven Yang, Wenjie Zhang and Zijin Su each provided one individual Agent. Yurui Zhou used her computer with AI assistance to consolidate the four Agents into this unified version. Confirmed by Yurui Zhou on 7 October 2026.",
+    "team_acceptance_statement": "Team acceptance confirmed by Yurui Zhou on 7 October 2026: the team accepts the consolidated agent and the documented synthesis choices. This records her explicit confirmation; it does not imply a separate vote, signatures or independent verification."
+  },
+  "analytical_question": "Where is quantum computing on the science-to-enterprise arc, and what class of innovation has the portfolio workflow reached?",
+  "general_et_finding": "For the gate-based hardware and access-service unit, operational processors and remotely delivered research access support invention and initial commercialization. Examples include the 2025 remotely accessed H2-1 experiment and the research services contemplated in the 2026 partnership. The Willow memory result advances a component milestone.",
+  "application_finding": "For the constrained portfolio workflow, the 2021 hardware study and 2026 hybrid preprint support an applied research prototype. The computational method differs from classical optimization, yet a consequential change in the workflow still needs end-to-end evidence against a strong classical baseline.",
+  "organization_specific_finding": "The bank has research participation and a planned platform relationship. A sustained internal portfolio process innovation would require operating records and demonstrated recurring usefulness. The locally relevant baseline is the existing classical investment workflow, which is not documented in detail here.",
+  "evidence": [
+    {
+      "claim": "The Willow experiment demonstrated below-threshold surface-code memory.",
+      "source_or_reference": "S1 Google Quantum AI and collaborators, Quantum error correction below the surface code threshold https://pubmed.ncbi.nlm.nih.gov/39653125/",
+      "date_or_recency": "2024-12-09 online",
+      "evidence_type": "peer-reviewed original experiment",
+      "notes": "Memory error suppression is one building block. It supplies no banking workload comparison."
+    },
+    {
+      "claim": "The collaboration demonstrated certified randomness using the remotely accessed 56-qubit Quantinuum H2-1 with classical verification under specified assumptions.",
+      "source_or_reference": "S2 Liu et al., Certified randomness using a trapped-ion quantum processor https://www.nature.com/articles/s41586-025-08737-1",
+      "date_or_recency": "2025-03-26",
+      "evidence_type": "peer-reviewed original experiment",
+      "notes": "This is task-specific. It neither measures portfolio optimization nor establishes bank production."
+    },
+    {
+      "claim": "The parties announced research on portfolio optimization and other hybrid applications. JPMorganChase expected the London platform to become fully operational within 12 months.",
+      "source_or_reference": "S3 OQC, JPMorganChase and AMD commence research collaboration https://www.jpmorganchase.com/about/technology/blog/oqc-jpmc-amd-quantum-ai-platform",
+      "date_or_recency": "2026-06-03",
+      "evidence_type": "operator and partner announcement",
+      "notes": "The design, access plan and reported partnership show research intent. Confirm operational access and approvals locally. Recheck provider status at kickoff."
+    },
+    {
+      "claim": "Mixed-integer programming performed strongly on the study’s instances and the bespoke classical heuristic outperformed examined quantum approaches at fixed runtime.",
+      "source_or_reference": "S4 Stopfer and Wagner, Quantum Portfolio Optimization: An Extensive Benchmark https://arxiv.org/abs/2509.17876",
+      "date_or_recency": "first posted 2025-09-22",
+      "evidence_type": "original benchmark preprint",
+      "notes": "Result is bounded to study instances and methods. Reproduce on the proposed bank task with matched constraints and cost accounting."
+    },
+    {
+      "claim": "A hybrid pipeline decomposed a 250-asset instance set into hardware-executable subproblems. Reported quality gains use randomized baselines under the same post-processing.",
+      "source_or_reference": "S5 Gomez Cadavid et al., Large-scale portfolio optimization on a trapped-ion quantum computer https://arxiv.org/abs/2602.23976",
+      "date_or_recency": "2026-02-27",
+      "evidence_type": "original hardware preprint",
+      "notes": "Full universe size is distinct from quantum subproblem size. Comparator does not establish advantage against best classical solvers."
+    },
+    {
+      "claim": "The bank-affiliated researchers tested a portfolio optimization method on a Honeywell trapped-ion processor.",
+      "source_or_reference": "S9 Yalovetzky et al., NISQ-HHL: Portfolio Optimization for Near-Term Quantum Hardware https://www.jpmorgan.com/content/dam/jpm/cib/complex/content/technology/publications/white-paper-nisq-hhl-portfolio-optimization-for-near-team-quantum-hardward.pdf",
+      "date_or_recency": "2021-10-29 preprint",
+      "evidence_type": "original bank-affiliated research",
+      "notes": "Historical demonstration. Current attributable benefit and local readiness require fresh evidence."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "Commercial access to a processor and commercialization of a specific portfolio service are distinct units.",
+    "The strongest alternative is an incremental optimization aid embedded in a largely classical process."
+  ],
+  "confidence_and_uncertainty": "High confidence in research milestones. Moderate confidence in the bounded stage judgment. Low confidence in local operational impact.",
+  "value_opportunity_implication": "Test whether the different method expands feasible solution quality at commercially relevant cost.",
+  "risk_governance_implication": "Procurement, novelty and research demonstrations cannot establish recurring enterprise value.",
+  "recommendation_management_implication": "Collect matched-workload measurements and an operating record before changing the application-stage classification.",
+  "change_monitoring_triggers": [
+    "Model Risk reviews a repeatable advantage and a service owner documents sustained approved use at realistic scale."
+  ],
+  "abstention_or_more_information_needed": [
+    "Local production deployment, profitability, and enterprise-scale workflow significance."
+  ]
+}

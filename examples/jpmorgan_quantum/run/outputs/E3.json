@@ -1,0 +1,54 @@
+{
+  "agent": {
+    "name": "Team Promethean Technology Classification Agent",
+    "specialty": "Bounded technological significance, three-level interpretation, uncertainty and anti-hype safeguards",
+    "version": "1.0-team-candidate"
+  },
+  "analytical_question": "Is the technology incremental, breakthrough, or potentially Promethean?",
+  "general_et_finding": "Technical breakthrough for the bounded research capability: below-threshold memory shows error suppression as encoding scale increases, a substantial advance over an unprotected logical memory. Certified randomness demonstrates a distinct capability under protocol assumptions. Evidence does not show a normalized order-of-magnitude bank outcome, broad sustained impact, or removed dependence on conventional alternatives. Follow-on research and remote access are visible. Dependent secondary innovation, widespread access and durable irreversibility remain open. Under suppression, ordinary optimization could still use classical systems. Cross-tier barrier dissolution remains unverified.",
+  "application_finding": "Hybrid optimization offers a possible new route through difficult search problems. The supplied demonstrations do not establish a categorical threshold that classical methods cannot cross for this banking application.",
+  "organization_specific_finding": "Research continuity can be valuable with university and vendor partners. Bank-level significance remains contingent on measurable advantage, fit and approvals.",
+  "evidence": [
+    {
+      "claim": "The Willow experiment demonstrated below-threshold surface-code memory.",
+      "source_or_reference": "S1 Google Quantum AI and collaborators, Quantum error correction below the surface code threshold https://pubmed.ncbi.nlm.nih.gov/39653125/",
+      "date_or_recency": "2024-12-09 online",
+      "evidence_type": "peer-reviewed original experiment",
+      "notes": "Memory error suppression is one building block. It supplies no banking workload comparison."
+    },
+    {
+      "claim": "The collaboration demonstrated certified randomness using the remotely accessed 56-qubit Quantinuum H2-1 with classical verification under specified assumptions.",
+      "source_or_reference": "S2 Liu et al., Certified randomness using a trapped-ion quantum processor https://www.nature.com/articles/s41586-025-08737-1",
+      "date_or_recency": "2025-03-26",
+      "evidence_type": "peer-reviewed original experiment",
+      "notes": "This is task-specific. It neither measures portfolio optimization nor establishes bank production."
+    },
+    {
+      "claim": "Mixed-integer programming performed strongly on the study’s instances and the bespoke classical heuristic outperformed examined quantum approaches at fixed runtime.",
+      "source_or_reference": "S4 Stopfer and Wagner, Quantum Portfolio Optimization: An Extensive Benchmark https://arxiv.org/abs/2509.17876",
+      "date_or_recency": "first posted 2025-09-22",
+      "evidence_type": "original benchmark preprint",
+      "notes": "Result is bounded to study instances and methods. Reproduce on the proposed bank task with matched constraints and cost accounting."
+    },
+    {
+      "claim": "A hybrid pipeline decomposed a 250-asset instance set into hardware-executable subproblems. Reported quality gains use randomized baselines under the same post-processing.",
+      "source_or_reference": "S5 Gomez Cadavid et al., Large-scale portfolio optimization on a trapped-ion quantum computer https://arxiv.org/abs/2602.23976",
+      "date_or_recency": "2026-02-27",
+      "evidence_type": "original hardware preprint",
+      "notes": "Full universe size is distinct from quantum subproblem size. Comparator does not establish advantage against best classical solvers."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "Potentially Promethean is a hypothesis for future scalable capabilities. Its functioning cross-tier evidence gate is unmet."
+  ],
+  "confidence_and_uncertainty": "High confidence in the component evidence. Bounded breakthrough judgment is strongest at the technology level.",
+  "value_opportunity_implication": "A sustained technical advance may create options for specialized computation.",
+  "risk_governance_implication": "High significance cannot establish local return, controls or operating authority.",
+  "recommendation_management_implication": "Keep the significance judgment independent from the bank’s approval decision.",
+  "change_monitoring_triggers": [
+    "Revisit on credible functioning-system evidence of barrier dissolution across multiple tiers and durable dependence."
+  ],
+  "abstention_or_more_information_needed": [
+    "Potentially Promethean or confirmed status and any bank-specific order-of-magnitude claim."
+  ]
+}

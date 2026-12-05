@@ -1,0 +1,14 @@
+{
+  "emerging_technology": "REPLACE: describe emerging technology",
+  "intended_application": "REPLACE: describe intended application",
+  "organization": "REPLACE: describe organization",
+  "industry_sector": "REPLACE: describe industry sector",
+  "business_need": "REPLACE: describe business need",
+  "users_stakeholders": "REPLACE: describe users stakeholders",
+  "adoption_posture": "REPLACE: describe adoption posture",
+  "capabilities_constraints": "REPLACE: describe capabilities constraints",
+  "risk_consequence_context": "REPLACE: describe risk consequence context",
+  "management_question": "REPLACE: describe management question",
+  "time_horizon": "REPLACE: describe time horizon",
+  "additional_context": "REPLACE (optional): extra context. You may paste the evidence register here as JSON so every specialist sees the same sources."
+}

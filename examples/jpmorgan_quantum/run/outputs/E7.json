@@ -1,0 +1,75 @@
+{
+  "agent": {
+    "name": "Team Emerging Technology Landscape Agent",
+    "specialty": "Contextual technology foresight and decision-relevant landscape monitoring",
+    "version": "team-1.1"
+  },
+  "analytical_question": "What developments over 12 to 24 months should change the CTO’s decision?",
+  "general_et_finding": "Research access and component improvements are documented. Favorable scenario: logical capability and delivered access improve, and task-specific evidence reproduces. Uneven scenario: hardware improves but classical alternatives or full workflow costs erase gains. Constrained scenario: error overhead, access or reproducibility stall useful tests.",
+  "application_finding": "During months 0–12 prepare a matched benchmark. During months 12–24 reconsider a shadow trial only if evidence improves. Include tuning, encoding, queue time, retries, post-processing, error handling and review in the total. IBM Starling’s 2029 date remains a vendor target outside the near-term decision window.",
+  "organization_specific_finding": "Track two decision signals quarterly. Applied Research checks reproduced material performance at matched quality. Technology Risk and vendor management check delivered capacity and approved access. The CISO independently tracks standards, dependencies and crypto migration sequencing.",
+  "evidence": [
+    {
+      "claim": "The Willow experiment demonstrated below-threshold surface-code memory.",
+      "source_or_reference": "S1 Google Quantum AI and collaborators, Quantum error correction below the surface code threshold https://pubmed.ncbi.nlm.nih.gov/39653125/",
+      "date_or_recency": "2024-12-09 online",
+      "evidence_type": "peer-reviewed original experiment",
+      "notes": "Memory error suppression is one building block. It supplies no banking workload comparison."
+    },
+    {
+      "claim": "The parties announced research on portfolio optimization and other hybrid applications. JPMorganChase expected the London platform to become fully operational within 12 months.",
+      "source_or_reference": "S3 OQC, JPMorganChase and AMD commence research collaboration https://www.jpmorganchase.com/about/technology/blog/oqc-jpmc-amd-quantum-ai-platform",
+      "date_or_recency": "2026-06-03",
+      "evidence_type": "operator and partner announcement",
+      "notes": "The design, access plan and reported partnership show research intent. Confirm operational access and approvals locally. Recheck provider status at kickoff."
+    },
+    {
+      "claim": "Mixed-integer programming performed strongly on the study’s instances and the bespoke classical heuristic outperformed examined quantum approaches at fixed runtime.",
+      "source_or_reference": "S4 Stopfer and Wagner, Quantum Portfolio Optimization: An Extensive Benchmark https://arxiv.org/abs/2509.17876",
+      "date_or_recency": "first posted 2025-09-22",
+      "evidence_type": "original benchmark preprint",
+      "notes": "Result is bounded to study instances and methods. Reproduce on the proposed bank task with matched constraints and cost accounting."
+    },
+    {
+      "claim": "A hybrid pipeline decomposed a 250-asset instance set into hardware-executable subproblems. Reported quality gains use randomized baselines under the same post-processing.",
+      "source_or_reference": "S5 Gomez Cadavid et al., Large-scale portfolio optimization on a trapped-ion quantum computer https://arxiv.org/abs/2602.23976",
+      "date_or_recency": "2026-02-27",
+      "evidence_type": "original hardware preprint",
+      "notes": "Full universe size is distinct from quantum subproblem size. Comparator does not establish advantage against best classical solvers."
+    },
+    {
+      "claim": "IBM targets Starling availability in 2029 with 200 qubits and 100 million gates.",
+      "source_or_reference": "S6 IBM Technology Atlas, Quantum Roadmap https://www.ibm.com/roadmaps/quantum/2030/",
+      "date_or_recency": "updated 2026-03",
+      "evidence_type": "vendor roadmap",
+      "notes": "Roadmap target. Refresh quarterly and require delivered capability, accessible terms and task-level evidence."
+    },
+    {
+      "claim": "NIST announced standards for post-quantum key establishment and digital signatures.",
+      "source_or_reference": "S7 NIST FIPS 203, 204 and 205 announcement https://www.nist.gov/news-events/news/2024/08/announcing-approval-three-federal-information-processing-standards-fips",
+      "date_or_recency": "2024-08-13",
+      "evidence_type": "official standards announcement",
+      "notes": "PQC uses conventional infrastructure. Standards availability does not verify JPMC implementation."
+    },
+    {
+      "claim": "NIST describes its transition approach from quantum-vulnerable algorithms to quantum-resistant alternatives.",
+      "source_or_reference": "S8 NIST IR 8547, Transition to Post-Quantum Cryptography Standards https://csrc.nist.gov/pubs/ir/8547/final",
+      "date_or_recency": "2026-10-27",
+      "evidence_type": "official transition guidance",
+      "notes": "Federal guidance is a planning reference. Determine the bank’s applicable obligations separately."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "Hardware scale and investment alone do not establish portfolio economics. Public pricing and local service terms are unavailable."
+  ],
+  "confidence_and_uncertainty": "Moderate confidence in the decision signals. Low confidence in timing or portfolio value.",
+  "value_opportunity_implication": "A reversible benchmark preserves learning while leaving flexibility to change providers or methods.",
+  "risk_governance_implication": "Refresh vendor assumptions at kickoff and by March 2, 2027 for continued reliance. Use primary announcements plus delivered access and results.",
+  "recommendation_management_implication": "Continue monitoring if independent benchmark results or verified access are missing. Consider a further approved test if both improve.",
+  "change_monitoring_triggers": [
+    "Quarterly: original releases and actual service access reviewed by Technology Risk. Independent or internal reproduced benchmark against the tuned classical baseline reviewed by Applied Research."
+  ],
+  "abstention_or_more_information_needed": [
+    "Exact quantum advantage date, production rollout date, costs, return and bank-specific regulatory applicability."
+  ]
+}

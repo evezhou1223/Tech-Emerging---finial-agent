@@ -1,0 +1,54 @@
+{
+  "agent": {
+    "name": "Team Emerging Technology Disruption Agent",
+    "specialty": "evidence-bounded business-model disruption assessment",
+    "version": "0.1.0-team"
+  },
+  "analytical_question": "Could quantum computing disrupt the way JPMorgan Chase creates or captures value in portfolio construction?",
+  "general_et_finding": "Task-specific computations show distinct capabilities, including certified randomness. A broader displacement mechanism depends on transferable practical advantages and economics.",
+  "application_finding": "A repeatable end-to-end edge could lower the cost of solving binding portfolio constraints or improve solution quality within a fixed budget. Hybrid techniques could also complement classical systems. Classical benchmark performance supports that sustaining alternative.",
+  "organization_specific_finding": "The bank’s research position offers learning value. Public evidence does not show an economic shift in fee capture, competitive position or the bank’s cost structure. No assessed matrix cell is supported.",
+  "evidence": [
+    {
+      "claim": "The collaboration demonstrated certified randomness using the remotely accessed 56-qubit Quantinuum H2-1 with classical verification under specified assumptions.",
+      "source_or_reference": "S2 Liu et al., Certified randomness using a trapped-ion quantum processor https://www.nature.com/articles/s41586-025-08737-1",
+      "date_or_recency": "2025-03-26",
+      "evidence_type": "peer-reviewed original experiment",
+      "notes": "This is task-specific. It neither measures portfolio optimization nor establishes bank production."
+    },
+    {
+      "claim": "The parties announced research on portfolio optimization and other hybrid applications. JPMorganChase expected the London platform to become fully operational within 12 months.",
+      "source_or_reference": "S3 OQC, JPMorganChase and AMD commence research collaboration https://www.jpmorganchase.com/about/technology/blog/oqc-jpmc-amd-quantum-ai-platform",
+      "date_or_recency": "2026-06-03",
+      "evidence_type": "operator and partner announcement",
+      "notes": "The design, access plan and reported partnership show research intent. Confirm operational access and approvals locally. Recheck provider status at kickoff."
+    },
+    {
+      "claim": "Mixed-integer programming performed strongly on the study’s instances and the bespoke classical heuristic outperformed examined quantum approaches at fixed runtime.",
+      "source_or_reference": "S4 Stopfer and Wagner, Quantum Portfolio Optimization: An Extensive Benchmark https://arxiv.org/abs/2509.17876",
+      "date_or_recency": "first posted 2025-09-22",
+      "evidence_type": "original benchmark preprint",
+      "notes": "Result is bounded to study instances and methods. Reproduce on the proposed bank task with matched constraints and cost accounting."
+    },
+    {
+      "claim": "A hybrid pipeline decomposed a 250-asset instance set into hardware-executable subproblems. Reported quality gains use randomized baselines under the same post-processing.",
+      "source_or_reference": "S5 Gomez Cadavid et al., Large-scale portfolio optimization on a trapped-ion quantum computer https://arxiv.org/abs/2602.23976",
+      "date_or_recency": "2026-02-27",
+      "evidence_type": "original hardware preprint",
+      "notes": "Full universe size is distinct from quantum subproblem size. Comparator does not establish advantage against best classical solvers."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "S5 compares against randomized baselines. S4 shows the strength of a different matched classical comparator suite. Their results can coexist."
+  ],
+  "confidence_and_uncertainty": "Moderate confidence in the conditional mechanism. Severity and timing are unclassified.",
+  "value_opportunity_implication": "A confirmed performance edge could help generate feasible portfolios under more binding constraints.",
+  "risk_governance_implication": "Research schedules and provider roadmaps do not date an economic outcome.",
+  "recommendation_management_implication": "Compare a previously specified business outcome under repeatable classical and hybrid runs before revisiting disruption.",
+  "change_monitoring_triggers": [
+    "Portfolio sponsor sees reproducible gains under realistic constraints. Finance then tests whether they can materially move cost, revenue or differentiated service."
+  ],
+  "abstention_or_more_information_needed": [
+    "Magnitude and timing of business-model impact. The Lab 3 source artifact covers Disruption, the provisional mapping for the Creation slot."
+  ]
+}
