@@ -158,6 +158,10 @@ Component C reports are produced by this same frozen version (`group5-moe-v1.0`,
 |---|---|---|---|
 | Quantum computing | `cases/quantum_computing_jpmorgan.json` (instructor context: JPMorgan Chase CTO; includes the class questions what quantum computing is, what it does for business, and its applications) | `runs/component_c/quantum_jpmorgan/` | All seven valid. **Experiment**: a 90-day offline proof of concept on synthetic inputs (portfolio optimization benchmark), gated on charter, platform access, InfoSec / vendor / technology-risk approvals, budget ceiling and model-risk protocol; not ready for production. Post-quantum cryptography treated as a separate track. |
 
+### System test: small language models
+
+`runs/tests/slm_claims_summaries/` is a system test (not a Component C report) on `cases/tests/slm_claims_summaries_test.json`: a hypothetical regional insurer considering an on-premises small language model to draft claim-file summaries, with evidence limited to three vendor pages (IBM, Microsoft Phi-4, Google Gemma 4). Independent mode, all seven valid; result: a capped offline proof of concept whose start is blocked until five commencement controls are evidenced, with live use blocked. `RUN_INFO.md` lists expected versus actual behaviour.
+
 The JPMorgan context is used only in this case file and run; the specialists, core and orchestrator stay case-neutral.
 
 ## Tests
@@ -178,6 +182,7 @@ python -m unittest discover -s tests -v
 | `test_saved_specialist_responses_validate` | Saved specialist test responses meet the output contract |
 | `test_quantum_run_reproduces` | The saved sample run's packets rebuild byte-for-byte and its seven outputs collect as valid |
 | `test_component_c_quantum_jpmorgan_reproduces` | Same check for the Component C quantum run |
+| `test_slm_system_test_reproduces` | Same check for the SLM system test run |
 | `test_all_seven_valid_end_to_end` | Full seven-slot panel collects as valid; an answer claiming the wrong specialist identity is rejected |
 
 ### Saved specialist test evidence (context contrast)

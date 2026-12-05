@@ -1,0 +1,121 @@
+[
+  {
+    "slot": "E1",
+    "role": "Technology Creation",
+    "folder": "agents/creation_agent",
+    "source": "Team_Disruption_Agent_Lab3.zip",
+    "status": "Lab 3 team agent for the Technology Creation slot. Renamed from 'Team Emerging Technology Disruption Agent' (v0.1.0-team) on 2026-12-05 at the team's direction; analytical rules unchanged. Unanimous approval of all seven specialists reconfirmed by the team on 2026-12-05 (reported by a team member; separate signatures not collected).",
+    "metadata": {
+      "name": "Team Emerging Technology Creation Agent",
+      "specialty": "evidence-bounded business-model disruption assessment",
+      "version": "0.1.1-team"
+    },
+    "instructions_sha256": "c0877cda5c2054414023cb46c2d5863af1a7fdc2604cf7b49fe8ef7644feed9f",
+    "case_sha256": "3450df3016d80424cf0d24cde73337c045a190a56d8ba4e89af28ad10e18663e",
+    "packet_sha256": "467ce1093331f4cfb6b94dc4a72a229557e1b70e89dd57f78f0ba39645e84b01"
+  },
+  {
+    "slot": "E2",
+    "role": "Innovation classification",
+    "folder": "agents/innovation_classification_agent",
+    "source": "Team_Lab4_Innovation_Classification_Team_Approved.zip",
+    "status": "Team-approved package. Unanimous approval of all seven specialists reconfirmed by the team on 2026-12-05 (reported by a team member; separate signatures not collected).",
+    "metadata": {
+      "name": "Team Innovation Classification Agent — SubAgent 2",
+      "specialty": "Evidence-based invention, innovation and commercialization classification; incremental/breakthrough change relative to explicit baselines; separate organizational significance",
+      "version": "1.1-team-synthesis",
+      "date": "2026-10-07",
+      "team_members": [
+        "Yurui Zhou",
+        "Steven Yang",
+        "Wenjie Zhang",
+        "Zijin Su"
+      ],
+      "team_name": "Zhou / Yang / Zhang / Su (formal team name not supplied)",
+      "approval_status": "Team-approved; acceptance confirmed by Yurui Zhou on 2026-10-07",
+      "purpose": "Team Lab 4 innovation expert for the final seven-specialist MoE",
+      "scope": "Classification and evidence needs; excludes adoption decisions, Promethean status, disruption, diffusion, readiness and legal certification",
+      "package_revision": "1.1-package.4",
+      "contribution_statement": "User-confirmed classroom contribution: Yurui Zhou, Steven Yang, Wenjie Zhang and Zijin Su each provided one individual Agent. Yurui Zhou used her computer with AI assistance to consolidate the four Agents into this unified version. Confirmed by Yurui Zhou on 7 October 2026.",
+      "team_acceptance_statement": "Team acceptance confirmed by Yurui Zhou on 7 October 2026: the team accepts the consolidated agent and the documented synthesis choices. This records her explicit confirmation; it does not imply a separate vote, signatures or independent verification."
+    },
+    "instructions_sha256": "e34f1a332e14a8d4f58fab478e252474d5f26b91c702f4a962c02c0b9bf6f96d",
+    "case_sha256": "3450df3016d80424cf0d24cde73337c045a190a56d8ba4e89af28ad10e18663e",
+    "packet_sha256": "4b81c00a5af6b46a08b77224cbe9896f69224b55684e7913f2b0412db3d1164c"
+  },
+  {
+    "slot": "E3",
+    "role": "Promethean significance",
+    "folder": "agents/team_promethean_agent",
+    "source": "Team_Case5_Promethean_Classification_Package.zip",
+    "status": "Team-approved by all four members (confirmed 2026-12-05). The pinned version string keeps its original label '1.0-team-candidate'.",
+    "metadata": {
+      "name": "Team Promethean Technology Classification Agent",
+      "specialty": "Bounded technological significance, three-level interpretation, uncertainty and anti-hype safeguards",
+      "version": "1.0-team-candidate"
+    },
+    "instructions_sha256": "1aa4864517ecf5b902d137ec47f91fbb1206a4476b707aaa0a11d3211cf45323",
+    "case_sha256": "3450df3016d80424cf0d24cde73337c045a190a56d8ba4e89af28ad10e18663e",
+    "packet_sha256": "d581200da48d9211f33ad02946994037b013e1ebf47a4df7f0c99f0dc3a1320f"
+  },
+  {
+    "slot": "E4",
+    "role": "Diffusion",
+    "folder": "agents/diffusion_agent",
+    "source": "Team_Diffusion_Agent_Lab6_FINAL.zip",
+    "status": "Final team artifact metadata and Agent Record carry approval. Original instructions retain their earlier proposed header. Unanimous approval of all seven specialists reconfirmed by the team on 2026-12-05 (reported by a team member; separate signatures not collected).",
+    "metadata": {
+      "name": "Team-Approved Diffusion Agent",
+      "specialty": "Evidence-bounded Rogers diffusion, peer position and conditional timing; no adoption-action selection",
+      "version": "1.0-team-approved"
+    },
+    "instructions_sha256": "e3abce5015a6c59f399ebaca4ad5e3f4a1523955ffea8e737dfed8b3193805aa",
+    "case_sha256": "3450df3016d80424cf0d24cde73337c045a190a56d8ba4e89af28ad10e18663e",
+    "packet_sha256": "a223ffb87073772affa6d817aa953190803978a250314a6e7079efa418924b30"
+  },
+  {
+    "slot": "E5",
+    "role": "Adoption action",
+    "folder": "agents/team_adoption_agent",
+    "source": "Team_Lab7_SubAgent5_Adoption_Final.zip",
+    "status": "Supplied final team package. Unanimous approval of all seven specialists reconfirmed by the team on 2026-12-05 (reported by a team member; separate signatures not collected).",
+    "metadata": {
+      "name": "Team Emerging Technology Adoption Agent",
+      "specialty": "SubAgent 5 contextual adoption-action expert",
+      "version": "1.0-final-2026-11-04"
+    },
+    "instructions_sha256": "741bc15d017c1bb31cc740cae0fca9a152b3e6eecadb9b7a801fb595ef6c474f",
+    "case_sha256": "3450df3016d80424cf0d24cde73337c045a190a56d8ba4e89af28ad10e18663e",
+    "packet_sha256": "9d69c793c96b769c9764a2f87d923dc079e1279708078fb21cca4f0161ee43fc"
+  },
+  {
+    "slot": "E6",
+    "role": "Organizational readiness",
+    "folder": "agents/organizational_adoption_agent",
+    "source": "Team_SubAgent6_Organizational_Adoption_v1.0.0.zip (Team Lab 8)",
+    "status": "Team-approved Lab 8 consolidation of the Zhang, Yang, Su and Zhou candidates; unanimous approval confirmed by Yurui Zhou on 2026-11-11. Unanimous approval of all seven specialists reconfirmed by the team on 2026-12-05 (reported by a team member; separate signatures not collected).",
+    "metadata": {
+      "name": "Team SubAgent 6 — Organizational Adoption",
+      "specialty": "Organizational readiness and phase-specific implementation conditions",
+      "version": "1.0.0"
+    },
+    "instructions_sha256": "ed052a93942559c62050b3fa48bf13cf7e019f34e0d9d865cff664c47c4b3636",
+    "case_sha256": "3450df3016d80424cf0d24cde73337c045a190a56d8ba4e89af28ad10e18663e",
+    "packet_sha256": "9c1047c25ed6cf32fa5336f7a901ca927054eccc7f0a6f4671a28b46a43a9312"
+  },
+  {
+    "slot": "E7",
+    "role": "Technology landscape",
+    "folder": "agents/team_landscape_agent",
+    "source": "Team_Lab9_Landscape_Group_Submission (1).zip",
+    "status": "Team-approved by all four members (confirmed 2026-12-05).",
+    "metadata": {
+      "name": "Team Emerging Technology Landscape Agent",
+      "specialty": "Contextual technology foresight and decision-relevant landscape monitoring",
+      "version": "team-1.1"
+    },
+    "instructions_sha256": "57b6b002b755284c46f220fa414f75ac4efd5fb49420f0eb86d1cb4f2f071d8b",
+    "case_sha256": "3450df3016d80424cf0d24cde73337c045a190a56d8ba4e89af28ad10e18663e",
+    "packet_sha256": "7f3b9e8b092abf279742f02c7ee41435bb03861bf1fc9b6f4331d03c8c78ec68"
+  }
+]

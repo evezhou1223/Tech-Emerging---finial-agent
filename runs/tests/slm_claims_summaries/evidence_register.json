@@ -1,0 +1,32 @@
+[
+  {
+    "id": "S1",
+    "title": "Caballar, R. D., & Stryker, C. What are small language models? IBM Think",
+    "url": "https://www.ibm.com/think/topics/small-language-models",
+    "date": "page date not shown in capture",
+    "type": "vendor explainer (IBM)",
+    "claim": "SLMs process, understand and generate natural language and are smaller than LLMs: from a few million to a few billion parameters versus hundreds of billions or trillions. They need less memory and compute, suiting edge devices, mobile apps and offline inference without a data network. They use the transformer architecture and are often built from larger models through compression: pruning, quantization (e.g., 8-bit integers instead of 32-bit floats; post-training or quantization-aware), low-rank factorization and knowledge distillation; pruned or factorized models usually need fine-tuning to recover accuracy. Examples listed: DistilBERT, Gemma, GPT-4o mini, Granite, Llama, Ministral, Phi; DistilBERT is reported 40% smaller and 60% faster than BERT while retaining 97% of its language-understanding capability. Larger models remain the choice of many enterprises, but smaller models are 'quickly gaining ground'.",
+    "limit": "Vendor educational page; the supplied capture contains pages 1-7 of 19 only (cut off at the Granite entry), so later sections (e.g., benefits, limitations, use cases) are not available; the 'gaining ground' statement gives no adoption data; the DistilBERT figures come from the original research cited by IBM, not shown in the capture.",
+    "reviewed_on": "2026-08-22 (PDF capture supplied by the team)"
+  },
+  {
+    "id": "S2",
+    "title": "Kamar, E. Introducing Phi-4: Microsoft's newest small language model specializing in complex reasoning. Microsoft Foundry Blog",
+    "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/introducing-phi-4-microsofts-newest-small-language-model-specializing-in-complex-reasoning/4357090",
+    "date": "published 2024-12-12; updated 2025-01-08",
+    "type": "vendor announcement (Microsoft)",
+    "claim": "Phi-4 is a 14B-parameter SLM that Microsoft says excels at complex reasoning such as math; Microsoft reports it outperforms comparable and larger models (including Gemini Pro 1.5) on math competition problems, attributing this to high-quality synthetic data, curated organic data and post-training. Available on Azure AI Foundry and Hugging Face. Azure AI Foundry offers evaluation tools, content-safety filters (prompt shields, protected-material and groundedness detection) and production monitoring that can be used with Phi models.",
+    "limit": "Vendor announcement with commercial interest; benchmark results are self-reported and limited to math competition problems; no evidence on document summarization, insurance text or enterprise deployment outcomes; nearly two years old at the assessment date, so newer models may supersede it.",
+    "reviewed_on": "2026-08-22 (PDF capture supplied by the team)"
+  },
+  {
+    "id": "S3",
+    "title": "Google. Gemma 4 model overview. Google AI for Developers",
+    "url": "https://ai.google.dev/gemma/docs/core",
+    "date": "last updated 2026-07-08",
+    "type": "vendor documentation (Google)",
+    "claim": "Gemma 4 is a family of open-weight generative models permitting responsible commercial use, downloadable from Kaggle and Hugging Face, in sizes E2B, E4B (edge/mobile), 12B, 26B A4B (mixture of experts, 4B active) and 31B dense; text and image input for all, audio on some; context windows of 128K (small) and 256K (medium); configurable reasoning modes, function calling and system prompts. Approximate inference memory to load weights: e.g., 12B needs 26.7 GB at 16-bit, 13.4 GB at 8-bit, 6.7 GB at 4-bit; 31B needs 69.9 GB at 16-bit and 17.5 GB at 4-bit; context (KV cache) and fine-tuning need substantially more. Quantization-aware-trained checkpoints are offered for local (llama.cpp), server (vLLM) and mobile deployment, which Google says perform nearly identically to high-precision baselines.",
+    "limit": "Vendor documentation; capability and quality statements are the vendor's own, with no independent benchmark in the capture; memory figures are approximate and exclude context and supporting software; no evidence on accuracy for claims-document summarization, error rates or enterprise operating cost.",
+    "reviewed_on": "2026-08-22 (PDF capture supplied by the team)"
+  }
+]

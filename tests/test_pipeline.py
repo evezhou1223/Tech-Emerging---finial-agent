@@ -178,6 +178,9 @@ class SampleRun(unittest.TestCase):
     def test_quantum_run_reproduces(self):
         self.check_run(ROOT / "cases/quantum_computing_specialty_chemicals.json", ROOT / "runs" / "quantum_computing")
 
+    def test_slm_system_test_reproduces(self):
+        self.check_run(ROOT / "cases/tests/slm_claims_summaries_test.json", ROOT / "runs" / "tests" / "slm_claims_summaries")
+
     def test_component_c_quantum_jpmorgan_reproduces(self):
         self.check_run(ROOT / "cases/quantum_computing_jpmorgan.json", ROOT / "runs" / "component_c" / "quantum_jpmorgan")
 

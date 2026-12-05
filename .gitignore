@@ -8,3 +8,4 @@ venv/
 /runs/*
 !/runs/quantum_computing/
 !/runs/component_c/
+!/runs/tests/
