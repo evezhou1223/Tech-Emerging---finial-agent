@@ -14,7 +14,7 @@ It is not a model-internal MoE neural network. Its value comes from bounded expe
 | Item | Value |
 |---|---|
 | System version | **group5-moe-v1.0** |
-| System manifest | `SYSTEM_MANIFEST_SHA256.txt`: SHA-256 of every file that defines behaviour (orchestrator, synthesis policy, frozen core, tools, seven specialists, specialist inventory). Manifest digest `d9dcb34602d7`. |
+| System manifest | `SYSTEM_MANIFEST_SHA256.txt`: SHA-256 of every file that defines behaviour (orchestrator, synthesis policy, frozen core, tools, seven specialists, specialist inventory). Manifest digest `20100b96061a`. |
 | Frozen core check | `python tools/check_frozen_core.py` → `FROZEN CORE INTACT` |
 | Branch | `main` |
 
@@ -69,13 +69,13 @@ Later commits may add run outputs and documentation only; the test `test_system_
 
 | Slot | Bounded question | Folder | Version | Source package | Approval status (as recorded) |
 |---|---|---|---|---|---|
-| E1 | Technology Creation: how the technology could create or alter value creation or value capture | `agents/creation_agent` | 0.1.1-team | Lab 3 team package (MASY1800 scaffold v1.0) | Lab 3 team agent; renamed from "Disruption Agent" on 2026-12-05, rules unchanged |
+| E1 | Technology Creation: how the technology could create or alter value creation or value capture | `agents/creation_agent` | 0.1.1-team | Lab 3 team package (MASY1800 scaffold v1.0) | Team-approved (confirmed 2026-12-05); renamed from "Disruption Agent" on 2026-12-05, rules unchanged |
 | E2 | Invention, innovation or commercialization; incremental vs breakthrough | `agents/innovation_classification_agent` | 1.1-team-synthesis | Team_Lab4_Innovation_Classification | Team-approved (2026-10-07) |
-| E3 | Promethean significance | `agents/team_promethean_agent` | 1.0-team-candidate | Team_Case5_Promethean_Classification | Team candidate; endorsement unverified |
+| E3 | Promethean significance | `agents/team_promethean_agent` | 1.0-team-candidate | Team_Case5_Promethean_Classification | Team-approved (confirmed 2026-12-05); version label kept as originally pinned |
 | E4 | Diffusion | `agents/diffusion_agent` | 1.0-team-approved | Team_Diffusion_Agent_Lab6_FINAL | Team-approved |
-| E5 | Adoption action / posture | `agents/team_adoption_agent` | 1.0-final-2026-11-04 | Team_Lab7_SubAgent5_Adoption_Final | Final team package |
+| E5 | Adoption action / posture | `agents/team_adoption_agent` | 1.0-final-2026-11-04 | Team_Lab7_SubAgent5_Adoption_Final | Team-approved final package (confirmed 2026-12-05) |
 | E6 | Organizational adoption / readiness: can this organization absorb, govern and sustain the application, and what must change first | `agents/organizational_adoption_agent` | 1.0.0 | Team_SubAgent6_Organizational_Adoption_v1.0.0 (Team Lab 8) | Team-approved; unanimous approval confirmed 2026-11-11 |
-| E7 | Technology landscape and change monitoring | `agents/team_landscape_agent` | team-1.1 | Team_Lab9_Landscape | Team build; endorsement unverified |
+| E7 | Technology landscape and change monitoring | `agents/team_landscape_agent` | team-1.1 | Team_Lab9_Landscape | Team-approved (confirmed 2026-12-05) |
 
 Each folder holds `specialist_instructions.md` and `agent_metadata.json`, pinned by SHA-256 in `records/specialists.json`. The Agent Records `records/E1_source_record.md` … `E7_source_record.md` document bounded responsibility, candidate comparison, individual contribution lineage, tests and revisions.
 
@@ -154,7 +154,7 @@ These tests check the orchestration contract with synthetic placeholder answers.
 
 ## Known limitations and unresolved issues
 
-- **Specialist approval gaps.** Group endorsement of E3 and E7 is unverified in their supplied records. E1 was renamed from "Disruption" to "Creation" on 2026-12-05; its analytical rules and specialty description still use disruption-mechanism criteria.
+- **Approval provenance.** All seven specialists are team-approved; the team reconfirmed unanimous approval on 2026-12-05. E3 and E7 approval is recorded from that confirmation rather than from signed records in their original packages, and E3 keeps its original version label `1.0-team-candidate`. E1 was renamed from "Disruption" to "Creation" on 2026-12-05; its analytical rules and specialty description still use disruption-mechanism criteria.
 - **Manual model step.** The orchestrator does not call a model. The operator must paste each packet into the correct chat and save the answer under the correct slot; the identity check catches mislabelled files only when the model states the pinned identity.
 - **Shared-context mode.** `combined_prompt.txt` is convenient but lets slots influence each other; independent mode is the reference workflow.
 - **Evidence is not verified by code.** Schema validation checks structure, not truth. Cited sources must be checked by a human against dated originals.
