@@ -7,3 +7,4 @@ venv/
 /new_run/
 /runs/*
 !/runs/quantum_computing/
+!/runs/component_c/

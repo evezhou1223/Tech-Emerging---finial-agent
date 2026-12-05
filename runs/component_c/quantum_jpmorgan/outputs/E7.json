@@ -1,0 +1,140 @@
+{
+  "agent": {
+    "name": "Team Emerging Technology Landscape Agent",
+    "specialty": "Contextual technology foresight and decision-relevant landscape monitoring",
+    "version": "team-1.1"
+  },
+  "analytical_question": "As of the December 5, 2026 assessment cutoff (evidence reviewed to December 2, 2026), what is the landscape position of gate-based quantum computing and hybrid quantum-classical workflows (maturity, actual adoption, incumbent and emerging substitutes, complements, vendors, standards/regulation, investment, cost and performance); what does it mean for an offline, synthetic-input constrained portfolio construction benchmark; and, for JPMorgan Chase Bank, N.A., should the CTO authorize a bounded 90-day offline evaluation, and which observations over the 0-12 month preparation window and 12-24 month decision window would justify, narrow or suspend a later use decision? The forecast horizon is 24 months from the cutoff (to about December 2028); vendor targets beyond that (2029, 2033) are noted only as unverified roadmap claims.",
+  "general_et_finding": "Dated landscape as of 2026-12-02. WHAT IT IS (vendor explainers, S10-S12, captured 2026-08-22): quantum computers use quantum-physical states (qubits) whose classical description grows exponentially (S11 gives about 2^40 numbers, over 130 GB, for 40 two-state locations), which is why they were proposed for simulating quantum systems; hardware families include superconducting, trapped-ion and (proposed) topological qubits, and access is mainly via cloud (S10, S11). WHAT IT CAN DO / MAIN APPLICATIONS: vendor explainers name modeling of physical systems (chemistry, materials, pharmaceuticals, batteries, fertilizer), finding structure in data, and known algorithm families for factoring (Shor, with implications for RSA/ECC), search, linear systems and simulation (S10-S12); these are expectations and research directions, not demonstrated business results, and the captures contain no independent workload benchmark. MATURITY: the strongest dated evidence is component- or task-specific: below-threshold surface-code memory on Google Willow (S1, peer-reviewed, Dec 2024) and certified randomness on the remotely accessed 56-qubit Quantinuum H2-1 under stated assumptions (S2, peer-reviewed, Mar 2025). Neither is a business-workload comparison. Fault-tolerant scale remains a roadmap: IBM targets Starling in 2029 with 200 logical qubits and 100 million gates (S6, updated 2026-03; S10), and IBM states it expects first quantum advantages by late 2026 (S10, vendor expectation; no delivered confirmation is in the register as of the cutoff, so this expectation is treated as unverified and not moved forward). ACTUAL ADOPTION: the register shows research collaborations and demonstrations, not production use; no evidence of production quantum workloads at any bank is in the packet. SUBSTITUTES: incumbent classical methods (mixed-integer programming, bespoke heuristics) are the comparator to beat; for portfolio optimization a 2025 benchmark found MIP strong and a classical heuristic outperforming the examined quantum approaches at fixed runtime (S4, preprint). COMPLEMENTS: hybrid quantum-classical decomposition, classical post-processing, AI/HPC integration (S3, S5, S10). VENDORS IN REGISTER: Google, IBM, Quantinuum, Microsoft, OQC with AMD (S1-S3, S6, S10-S12). STANDARDS/REGULATION: NIST post-quantum cryptography standards FIPS 203/204/205 (S7, 2024) and NIST IR 8547 transition guidance (S8, 2026-10-27) concern defending against future quantum attack using conventional infrastructure; they are a distinct workstream and do not certify quantum computing use. INVESTMENT: only a vendor-cited, unsourced USD 1.3 trillion by 2035 market estimate (S10) is present; it is hype-sensitive and not relied on. COST: no task-level cost, pricing or total-cost data in the register (gap). PERFORMANCE: no evidence in the register of a quantum or hybrid method beating the best classical solver on a portfolio task at matched quality, runtime and cost.",
+  "application_finding": "For an offline constrained portfolio construction benchmark on synthetic inputs: the evidence supports a research benchmark, not an expectation of advantage. S4 (2025 preprint) found MIP strong and a bespoke classical heuristic ahead of examined quantum approaches at fixed runtime on its instances. S5 (2026-02 preprint) shows a hybrid pipeline can decompose a 250-asset universe into hardware-executable subproblems on a trapped-ion machine, but the quantum subproblem is much smaller than the full universe and its quality gains are against randomized baselines under the same post-processing, not against best classical solvers. S9 (2021) is a historical bank-affiliated small-scale demonstration. Therefore the meaningful unit of work for comparison is one constrained portfolio instance (stated universe size, constraint set, objective) solved to a stated quality, with wall-clock time, number of quantum calls, classical pre/post-processing share, human interventions, failed or exception runs and recovery steps, and full cost per instance, compared head-to-head against a tuned MIP solver and a tuned classical heuristic on the same instances. Without a best-classical comparator and full cost accounting, any 'improvement' result is not decision-grade. The application is low-consequence by design (synthetic inputs, no execution), which makes it a suitable place to generate the missing task-level evidence.",
+  "organization_specific_finding": "For JPMorgan Chase Bank, N.A.: the organization has publicly reported research relationships and prior demonstrations (S9 in 2021; S3 announced a June 2026 OQC/JPMorganChase/AMD research collaboration on portfolio optimization and other hybrid applications, with the London platform expected to be fully operational within 12 months, i.e. by about June 2027). These show research intent and capability, not local readiness: the local pilot budget, data approvals, platform access, operating capacity and approval status are unknown (case constraints). The adoption posture (controlled research, classical production retained) and the risk context (model error, reproducibility, vendor exposure, confidential data, operational risk) fit a bounded offline evaluation using synthetic inputs and no trading. Landscape answer to the CTO: quantum computing is not ready for production adoption in the bank for portfolio optimization on the evidence available; it is appropriate for bounded research. The organization context changes timing and governance, not the general evidence: it lowers the cost of learning (existing relationships) but does not shorten hardware maturity. The S3 platform's operational status is a plan, not a completed outcome, and must be confirmed at kickoff. Post-quantum cryptography (S7, S8) is a separate conventional security program and should not be bundled into this evaluation's decision.",
+  "evidence": [
+    {
+      "claim": "Google Willow demonstrated below-threshold surface-code memory (quantum error correction building block).",
+      "source_or_reference": "S1 Google Quantum AI and collaborators, Quantum error correction below the surface code threshold, https://pubmed.ncbi.nlm.nih.gov/39653125/",
+      "date_or_recency": "2024-12-09 online; reviewed 2026-12-02",
+      "evidence_type": "Independent peer-reviewed original experiment (vendor-led research team)",
+      "notes": "Maturity signal for error correction only; no banking workload comparison. Reliance expiry: recheck for logical-operation (not memory-only) results by 2027-06."
+    },
+    {
+      "claim": "Certified randomness was demonstrated on the remotely accessed 56-qubit Quantinuum H2-1 with classical verification under specified assumptions.",
+      "source_or_reference": "S2 Liu et al., Nature, https://www.nature.com/articles/s41586-025-08737-1",
+      "date_or_recency": "2025-03-26; reviewed 2026-12-02",
+      "evidence_type": "Peer-reviewed original experiment",
+      "notes": "Task-specific; shows remote cloud access and a niche capability, not portfolio optimization or bank production."
+    },
+    {
+      "claim": "OQC, JPMorganChase and AMD announced research on portfolio optimization and other hybrid applications; JPMorganChase expected the London platform to be fully operational within 12 months.",
+      "source_or_reference": "S3 OQC, JPMorganChase and AMD commence research collaboration, jpmorganchase.com blog",
+      "date_or_recency": "2026-06-03; reviewed 2026-12-02",
+      "evidence_type": "Operator and partner announcement (plan, not completed outcome)",
+      "notes": "Counted once regardless of repeat coverage. Operational target about 2027-06; if missed, do not move the date forward silently. Reliance expiry: 2027-06-03 or at kickoff, whichever comes first."
+    },
+    {
+      "claim": "On the study's instances, mixed-integer programming performed strongly and a bespoke classical heuristic outperformed examined quantum approaches at fixed runtime.",
+      "source_or_reference": "S4 Stopfer and Wagner, Quantum Portfolio Optimization: An Extensive Benchmark, arXiv:2509.17876",
+      "date_or_recency": "first posted 2025-09-22; reviewed 2026-12-02",
+      "evidence_type": "Independent original benchmark preprint (not peer-reviewed in register)",
+      "notes": "Most directly relevant substitute comparison; bounded to the study's instances and methods. Reliance expiry: 2027-09 or on publication of a newer matched benchmark."
+    },
+    {
+      "claim": "A hybrid pipeline decomposed a 250-asset instance set into hardware-executable subproblems on a trapped-ion computer; reported quality gains are against randomized baselines under the same post-processing.",
+      "source_or_reference": "S5 Gomez Cadavid et al., Large-scale portfolio optimization on a trapped-ion quantum computer, arXiv:2602.23976",
+      "date_or_recency": "2026-02-27; reviewed 2026-12-02",
+      "evidence_type": "Original hardware preprint",
+      "notes": "Universe size is not quantum subproblem size; comparator is not best classical. Useful as a design template for the benchmark's decomposition and as a caution on comparators."
+    },
+    {
+      "claim": "IBM targets Starling availability in 2029 with 200 (logical) qubits and 100 million gates.",
+      "source_or_reference": "S6 IBM Technology Atlas, Quantum Roadmap, https://www.ibm.com/roadmaps/quantum/2030/; corroborated by same vendor in S10",
+      "date_or_recency": "updated 2026-03; reviewed 2026-12-02",
+      "evidence_type": "Vendor roadmap (target, not delivered)",
+      "notes": "S6 and S10 are the same vendor and counted as one source. Outside the 24-month horizon; refresh quarterly."
+    },
+    {
+      "claim": "NIST approved FIPS 203, 204 and 205 for post-quantum key establishment and digital signatures.",
+      "source_or_reference": "S7 NIST announcement, nist.gov",
+      "date_or_recency": "2024-08-13; reviewed 2026-12-02",
+      "evidence_type": "Standards body announcement",
+      "notes": "Relevant to the separate PQC workstream; does not standardize or certify quantum computing use and does not verify JPMC implementation."
+    },
+    {
+      "claim": "NIST describes its transition approach from quantum-vulnerable to quantum-resistant algorithms.",
+      "source_or_reference": "S8 NIST IR 8547, https://csrc.nist.gov/pubs/ir/8547/final",
+      "date_or_recency": "2026-10-27; reviewed 2026-12-02",
+      "evidence_type": "Official transition guidance",
+      "notes": "Federal planning reference; the bank's applicable obligations must be determined separately."
+    },
+    {
+      "claim": "Bank-affiliated researchers tested a portfolio optimization method (NISQ-HHL) on a Honeywell trapped-ion processor.",
+      "source_or_reference": "S9 Yalovetzky et al., NISQ-HHL white paper, jpmorgan.com",
+      "date_or_recency": "2021-10-29 preprint; reviewed 2026-12-02",
+      "evidence_type": "Original bank-affiliated research",
+      "notes": "Historical (five years old); shows prior capability, not current attributable benefit or local readiness."
+    },
+    {
+      "claim": "Quantum computers are expected to be useful mainly for modeling physical systems and finding structure in data; classical computers remain best for most tasks; work is hybrid; IBM expects first quantum advantages by late 2026; open challenges are scaling, error correction, algorithm discovery and software; access is via cloud; a USD 1.3 trillion by 2035 estimate is cited.",
+      "source_or_reference": "S10 Schneider and Smalley, What is quantum computing? IBM Think",
+      "date_or_recency": "published 2025-06-10, updated 2026-04-02; capture reviewed 2026-08-22",
+      "evidence_type": "Vendor explainer (commercial interest)",
+      "notes": "Used only for definitions and application categories. 'Advantage by late 2026' is an unverified expectation with no delivered confirmation in the register at cutoff. Market estimate's original source not shown; not relied on. Capture is over three months old at cutoff; refresh before briefing reuse."
+    },
+    {
+      "claim": "Quantum states are exponentially costly to simulate classically; known algorithms cover factoring, search, linear systems and simulation; qubit technologies include trapped-ion, superconducting and topological.",
+      "source_or_reference": "S11 Microsoft, What is quantum computing? Azure Quantum, Microsoft Learn",
+      "date_or_recency": "page date not shown; capture reviewed 2026-08-22 (pages 1-3 of 6 only)",
+      "evidence_type": "Vendor educational explainer",
+      "notes": "Principles only; no current hardware performance. Partial capture."
+    },
+    {
+      "claim": "Google Quantum AI is exploring applications in fertilization, batteries and pharmaceutical discovery and expects some problems to be solved exponentially faster than classically.",
+      "source_or_reference": "S12 Google Quantum AI, What is quantum computing?, https://quantumai.google/whatisqc",
+      "date_or_recency": "page date not shown; capture reviewed 2026-08-22",
+      "evidence_type": "Vendor overview",
+      "notes": "Research intent and expectation; no metrics or comparators."
+    },
+    {
+      "claim": "The proposed benchmark uses synthetic inputs only with no trading; local budget, data approvals, platform access, operating capacity and approval status are unknown; all local roles, thresholds and timelines are proposed.",
+      "source_or_reference": "Case context (capabilities_constraints, risk_consequence_context, additional_context)",
+      "date_or_recency": "Case as of 2026-12-05",
+      "evidence_type": "Case assumption",
+      "notes": "Not externally verified; governs organization-level interpretation only."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "The only matched-comparator portfolio benchmark in the register (S4) favors classical methods; S5's favorable results are against randomized baselines, so no register evidence shows quantum or hybrid advantage over best classical solvers on portfolio optimization.",
+    "S4 and S5 are preprints; peer-review status is not established in the register.",
+    "Strong peer-reviewed results (S1, S2) are component- or task-specific and do not transfer to portfolio optimization.",
+    "IBM's expectation of first quantum advantages by late 2026 (S10) has no delivered confirmation in the register at the cutoff; it is retained as an unverified vendor expectation and not rolled forward.",
+    "S3 describes a plan; the London platform's operational status and the bank's access terms are unconfirmed.",
+    "No cost, pricing, queue time, availability or total-cost-of-ownership data for any provider is in the register; ROI cannot be estimated.",
+    "No register evidence on production adoption of quantum computing at any financial institution; actual adoption is shown only as research.",
+    "Investment evidence is limited to an unsourced vendor-cited market estimate (S10), which is hype-sensitive.",
+    "Vendor explainers (S10-S12) were captured 2026-08-22, about three months before cutoff; S11 is a partial capture and S11/S12 have no page date.",
+    "S9 is five years old and is not evidence of current capability or benefit.",
+    "No register evidence on regulatory or supervisory expectations specific to quantum computing use in bank model risk; product-specific legality cannot be assessed."
+  ],
+  "confidence_and_uncertainty": "High confidence (multiple dated original sources, consistent direction) that gate-based quantum computing is research-stage for business optimization and not production-ready for bank portfolio construction as of 2026-12-02. Moderate confidence that a well-designed offline benchmark will not show material advantage over tuned classical solvers within 90 days, based mainly on one independent preprint benchmark (S4) and the comparator limits of S5. Low confidence on timing of any advantage, cost, platform availability under S3, and vendor roadmap delivery; no probabilities or adoption dates are offered. Forecast horizon: 24 months (to about December 2028). Scenarios, with observable causal conditions: (1) Favorable: a peer-reviewed or independently reproduced benchmark shows a hybrid method matching or beating tuned MIP/heuristics on constrained portfolio instances at matched quality and total cost, and the S3 platform is confirmed operational with acceptable access terms; accelerants: logical-qubit hardware releases, better decomposition algorithms; limits: cost, queue access, reproducibility. (2) Uneven progress: hardware and error-correction milestones continue (S1/S6 path) but finance-optimization benchmarks still favor classical solvers or show gains only against weak baselines; accelerants: niche task wins (as in S2); limits: comparator gap, subproblem-size ceiling. (3) Constrained: roadmap or platform dates slip (S3 not operational by about June 2027, S6 targets revised), or new benchmarks reconfirm classical dominance; limits: error rates, funding, vendor exposure. The current evidence is most consistent with the uneven-progress path; this is inference, not a probability.",
+  "value_opportunity_implication": "Near-term value is learning value, not financial return: a bounded benchmark would produce bank-specific, matched-comparator evidence that the public record lacks, establish reusable hybrid tooling and evaluation discipline, and position the team to act quickly if the favorable scenario materializes. Existing research relationships (S3, S9) reduce setup cost. No evidence supports a production efficiency or portfolio-quality gain; ROI is not estimable from the register. The CTO's broader question of business purpose: across vendors, the most frequently cited application categories are chemistry/materials simulation, optimization and data-structure finding; for a bank, optimization and simulation research are the relevant research purposes, while cryptographic risk is addressed by the separate PQC program.",
+  "risk_governance_implication": "Synthetic inputs and no execution sharply limit financial and confidential-data risk, but residual risks remain: vendor exposure and lock-in (cloud access to third-party hardware), reproducibility of stochastic quantum results, model error if results are later reused, information security of code and problem structure sent off-premises, and over-claiming from weak comparators. Proposed controls (all proposed, not established): Model Risk reviews comparator design and acceptance criteria before runs; Information Security and Vendor Risk approve the provider and data classification (synthetic only) before access; Technology Risk confirms the environment is isolated from production; results are logged with seeds, versions, hardware and calibration dates for reproducibility. Any result is a research finding; it does not authorize production use, and a later use decision requires separate governance. PQC transition obligations must be determined separately (S8) and are not affected by this evaluation.",
+  "recommendation_management_implication": "Bounded landscape recommendation (not a final adoption decision; the team, the future MoE and the CTO retain authority): the evidence supports authorizing a bounded 90-day offline evaluation of hybrid quantum-classical constrained portfolio optimization on synthetic inputs, conditional on confirming platform access, budget, data classification and risk approvals at kickoff, and does not support any production adoption now. Design: same unit of work for all methods (one constrained portfolio instance at stated size and constraints); comparators are a tuned MIP solver and a tuned classical heuristic (per S4); record solution quality, wall-clock time, total cost per instance, quantum-subproblem size versus full universe (per S5), interventions, exceptions, failed runs and recovery. Management must set the quality, runtime and cost tolerances and the budget before runs; no numerical gate is supplied here. 0-12 month preparation window: run the 90-day benchmark, confirm S3 platform status, refresh vendor and benchmark evidence, build reproducible tooling. 12-24 month decision options: (a) stop and monitor if classical comparators dominate; (b) extend research with a larger or harder instance class if results meet management's pre-set acceptance condition; (c) consider a separately governed, still non-production shadow study on approved non-synthetic data only if an acceptance condition is met and replicated. Evidence that would justify a later use decision: reproducible bank-run results meeting pre-set quality and cost tolerances against tuned classical solvers, independently corroborated benchmark evidence, confirmed accessible platform terms, and Model Risk acceptance.",
+  "change_monitoring_triggers": [
+    "Priority signal 1 (most decision-changing): matched-comparator task evidence. Owner: Applied Research with Model Risk review (proposed). Cadence: at each 90-day benchmark checkpoint and quarterly literature scan. Original observation: bank benchmark run logs and newly published peer-reviewed or independently reproduced portfolio-optimization benchmarks. Unit: per constrained portfolio instance (quality gap, wall-clock time, total cost, interventions, failed runs). Comparator: tuned MIP solver and tuned classical heuristic on identical instances. Acceptance condition: management-set tolerances for quality, runtime and cost, fixed before runs (none supplied here). Follow-up: if met and replicated, bring 12-24 month option (b) or (c) to the governance forum; if not met, stop or monitor. A trigger is a review, not rollout authorization.",
+    "Priority signal 2: platform availability and terms. Owner: CTO office with Vendor Risk (proposed). Cadence: at kickoff, then quarterly. Original observation: operator confirmation that the S3 London platform is fully operational, with written access, data-handling and pricing terms. Event: operational confirmation or a missed target (about 2027-06-03). Comparator: S3's stated 12-month expectation. Acceptance condition: confirmed access compatible with Information Security and Vendor Risk requirements. Follow-up: if missed, record the slip without moving the date forward and narrow the scenario toward constrained.",
+    "Secondary: vendor delivery versus roadmap (IBM S6/S10, Google, Quantinuum). Owner: Applied Research. Cadence: quarterly. Observation: delivered, accessible hardware with published logical-qubit counts and error rates, not announcements. Comparator: stated roadmap targets. Follow-up: update scenario assumptions only on delivered capability; repeated headlines are not new observations.",
+    "Secondary: confirmation or refutation of IBM's 'first quantum advantage by late 2026' expectation (S10). Owner: Applied Research. Cadence: next refresh after the cutoff (by 2027-03). Observation: peer-reviewed or independently verified advantage claims and their task scope. Follow-up: assess relevance to optimization; do not generalize task-specific advantage to portfolio construction.",
+    "Reliance expiries: vendor explainers S10-S12 (captured 2026-08-22) expire for briefing reuse by 2027-02-22; S3 by 2027-06-03 or at kickoff; S4/S5 benchmark claims by 2027-09; S6 roadmap quarterly (next by 2027-03). If refresh evidence is unavailable, retain as unverified and narrow the forecast."
+  ],
+  "abstention_or_more_information_needed": [
+    "Abstain on ROI, cost savings or portfolio-performance improvement: no task-level cost or performance-versus-best-classical evidence in the register.",
+    "Abstain on precise timing or probability of quantum advantage for portfolio optimization and on adoption dates.",
+    "Abstain on product-specific legality or regulatory permissibility of using third-party quantum cloud services for bank work.",
+    "Need: local pilot budget, data approvals, platform access status, operating capacity and approval status (unknown per case).",
+    "Need: current operational status and contractual access terms of the S3 OQC/AMD London platform.",
+    "Need: provider pricing, queue/availability and total-cost data for candidate platforms.",
+    "Need: management-set tolerances for solution quality, runtime and cost and the evaluation budget before the benchmark runs.",
+    "Need: peer-review status or independent replication of S4 and S5, and any newer matched-comparator finance benchmarks after 2026-12-02.",
+    "Need: independent evidence on actual adoption (production use) of quantum computing in financial services and on investment levels; the register contains none beyond a vendor-cited estimate.",
+    "Need: fresh captures of vendor explainers (S10-S12) and the full S11 document before reuse in the CTO briefing."
+  ]
+}

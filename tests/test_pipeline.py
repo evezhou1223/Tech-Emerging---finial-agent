@@ -160,14 +160,13 @@ class SavedTestEvidence(unittest.TestCase):
 
 
 class SampleRun(unittest.TestCase):
-    """The saved quantum computing run reproduces its packets and all seven outputs collect as valid."""
+    """Saved runs reproduce their packets from their intake and all seven outputs collect as valid."""
 
-    def test_quantum_run_reproduces(self):
-        saved = ROOT / "runs" / "quantum_computing"
+    def check_run(self, case, saved):
         tmp = Path(tempfile.mkdtemp())
         try:
             rd = tmp / "run"
-            run(ROOT / "orchestrate.py", "prepare", ROOT / "cases/quantum_computing_specialty_chemicals.json", rd)
+            run(ROOT / "orchestrate.py", "prepare", case, rd)
             for s in SLOTS:
                 self.assertEqual((rd / "packets" / f"{s}.txt").read_bytes(), (saved / "packets" / f"{s}.txt").read_bytes(), s)
                 shutil.copy(saved / "outputs" / f"{s}.json", rd / "outputs")
@@ -175,6 +174,12 @@ class SampleRun(unittest.TestCase):
             self.assertEqual(out.count(" valid"), 7, out)
         finally:
             shutil.rmtree(tmp)
+
+    def test_quantum_run_reproduces(self):
+        self.check_run(ROOT / "cases/quantum_computing_specialty_chemicals.json", ROOT / "runs" / "quantum_computing")
+
+    def test_component_c_quantum_jpmorgan_reproduces(self):
+        self.check_run(ROOT / "cases/quantum_computing_jpmorgan.json", ROOT / "runs" / "component_c" / "quantum_jpmorgan")
 
 
 if __name__ == "__main__":

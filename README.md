@@ -99,6 +99,7 @@ agents/                     seven pinned specialists
 records/                    specialist inventory + seven Agent Records
 cases/                      blank intake template + sample case
 runs/quantum_computing/     complete sample run (inputs, outputs, synthesis, CTO report)
+runs/component_c/           Component C runs of the same frozen version (one folder per technology)
 templates/                  evidence-register and CTO-report templates
 tests/                      automated tests
 test_evidence/              saved specialist test cases, prompts and responses (context contrast)
@@ -149,6 +150,16 @@ A changed intake needs a new run directory; `prepare` refuses to overwrite a run
 
 Result: all seven slots valid; primary action **experiment as a capped, staged, offline proof of concept**, which cannot start until mandate, accepted lead, data boundary, evaluation protocol and a competence check are evidenced; monitor-only is the strongest alternative and the fallback. This run used independent mode: each specialist and the synthesis ran in a separate fresh Claude Opus 5.5 session that saw only its own packet (see `RUN_INFO.md`). An earlier single-session attempt is kept in `superseded_single_session/`.
 
+## Component C runs
+
+Component C reports are produced by this same frozen version (`group5-moe-v1.0`, manifest digest `20100b96061a`), in independent mode, one run directory per technology under `runs/component_c/`. Each has the same files as the sample run above.
+
+| Technology | Case | Run | Result |
+|---|---|---|---|
+| Quantum computing | `cases/quantum_computing_jpmorgan.json` (instructor context: JPMorgan Chase CTO; includes the class questions what quantum computing is, what it does for business, and its applications) | `runs/component_c/quantum_jpmorgan/` | All seven valid. **Experiment**: a 90-day offline proof of concept on synthetic inputs (portfolio optimization benchmark), gated on charter, platform access, InfoSec / vendor / technology-risk approvals, budget ceiling and model-risk protocol; not ready for production. Post-quantum cryptography treated as a separate track. |
+
+The JPMorgan context is used only in this case file and run; the specialists, core and orchestrator stay case-neutral.
+
 ## Tests
 
 ```bash
@@ -166,6 +177,7 @@ python -m unittest discover -s tests -v
 | `test_context_changes_only_case_section` | Context contrast: same technology, two organizations; specialist instructions identical, only case context differs |
 | `test_saved_specialist_responses_validate` | Saved specialist test responses meet the output contract |
 | `test_quantum_run_reproduces` | The saved sample run's packets rebuild byte-for-byte and its seven outputs collect as valid |
+| `test_component_c_quantum_jpmorgan_reproduces` | Same check for the Component C quantum run |
 | `test_all_seven_valid_end_to_end` | Full seven-slot panel collects as valid; an answer claiming the wrong specialist identity is rejected |
 
 ### Saved specialist test evidence (context contrast)
