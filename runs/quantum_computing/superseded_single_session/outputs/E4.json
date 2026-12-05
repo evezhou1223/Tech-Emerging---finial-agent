@@ -1,0 +1,75 @@
+{
+  "agent": {
+    "name": "Team-Approved Diffusion Agent",
+    "specialty": "Evidence-bounded Rogers diffusion, peer position and conditional timing; no adoption-action selection",
+    "version": "1.0-team-approved"
+  },
+  "analytical_question": "How far has gate-based quantum computing, and specifically its use for molecular/catalyst simulation in chemical-industry R&D, diffused; what is the evidence on relevant peer position; and what conditional timing implications follow for this firm? Adopter unit: firms; population: chemical and materials R&D organizations; geography: unspecified; use definition: access/experimentation versus production use; observation period: sources captured 2026-08-22.",
+  "general_et_finding": "Diffusion evidence in the packet is about access and developer activity, not production use. S1 reports (vendor figure) over 600,000 registered Qiskit users and 700 universities, cloud access to hardware, and that companies including IBM, Google, Microsoft, D-Wave and Rigetti make real hardware. These indicate broad experimentation access among developers and researchers (reported evidence). No source gives the share of organizations using quantum computing in production. Missing evidence means unknown, not zero.",
+  "application_finding": "Industry/peer evidence for the exact application: S1 states that engineering firms, financial institutions and global shipping companies 'are exploring use cases', and lists case studies with Boeing, Mercedes-Benz, ExxonMobil and CERN as a link title only (content not in packet). S3 states Google is exploring battery, fertilization and pharmaceutical applications. These show exploration by some large organizations (reported, vendor-curated) but no production use of quantum chemistry simulation and no peer rate for specialty chemicals. Rogers factors (case comparator: the firm's classical DFT/MD workflow): Relative advantage: unsupported inference; sources claim advantage in principle but no study compares quantum and classical results on the same chemistry task. Compatibility: reasonable inference of partial fit, because S1 describes hybrid workflows that keep classical computing, but the firm lacks quantum programming skills (scenario-based). Complexity: reported evidence of high complexity (cryogenic hardware, error correction challenges, specialized software, S1/S2); inferred inhibitor to spread. Trialability: reported evidence that cloud access and open-source software exist (S1); feasibility for this firm's data constraints is inference. Observability: unsupported; no visible credible results for chemistry users in the packet.",
+  "organization_specific_finding": "No Rogers adopter category can be assigned: no defined adoption event, population-level timing data or comparable peer evidence. Descriptively, the firm currently has no use (case assumption). Its cautious-explorer posture changes acceptable uncertainty, not the diffusion evidence. Peer rank and competitive urgency are not evidenced.",
+  "evidence": [
+    {
+      "claim": "Qiskit has over 600,000 registered users and 700 universities using it for classes.",
+      "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+      "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+      "evidence_type": "Reported evidence (vendor self-report)",
+      "notes": "Developer access, not organizational production use; no observation period stated."
+    },
+    {
+      "claim": "Researchers can access quantum hardware off-site through cloud computing.",
+      "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+      "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+      "evidence_type": "Reported evidence",
+      "notes": "Supports trialability in general."
+    },
+    {
+      "claim": "Engineering firms, financial institutions and global shipping companies are exploring quantum use cases.",
+      "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+      "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+      "evidence_type": "Reported evidence (vendor)",
+      "notes": "Exploration, not production; no counts or rates."
+    },
+    {
+      "claim": "Google Quantum AI is exploring battery, fertilization and pharmaceutical applications.",
+      "source_or_reference": "S3 Google Quantum AI, 'What is quantum computing?'",
+      "date_or_recency": "Page date not shown; captured 2026-08-22",
+      "evidence_type": "Reported evidence (vendor)",
+      "notes": "Vendor research, not customer adoption."
+    },
+    {
+      "claim": "Quantum hardware requires near-absolute-zero cooling and error correction remains a major hurdle.",
+      "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+      "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+      "evidence_type": "Reported evidence",
+      "notes": "Complexity factor."
+    },
+    {
+      "claim": "Firm has no quantum staff and no current use; cautious explorer posture.",
+      "source_or_reference": "Case intake (hypothetical specialty chemicals manufacturer)",
+      "date_or_recency": "Scenario assumption stated in intake; decision December 2026",
+      "evidence_type": "Scenario assumption",
+      "notes": "Not deployment evidence."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "Large vendor user counts can overstate diffusion; registrations are not active use and not enterprise deployment.",
+    "Named corporate case studies are vendor-selected and their content was not supplied.",
+    "No declines, discontinuance or measurement-change evidence is available either way; the packet cannot show a growth trend.",
+    "S2 capture is partial."
+  ],
+  "confidence_and_uncertainty": "General ET: moderate confidence that developer/research access is broad; low confidence on organizational production use. Exact application: low confidence; exploration only. Organization: peer position and adopter category undetermined.",
+  "value_opportunity_implication": "Wide trialability through cloud services lowers the cost of learning for a single firm; this is a planning consideration for the Adoption specialist, not a diffusion-derived deadline.",
+  "risk_governance_implication": "Do not treat vendor case studies or user counts as evidence that peers are ahead; competitive urgency is not evidenced.",
+  "recommendation_management_implication": "Handoff: diffusion evidence shows broad access and research exploration but no production use in chemistry; no competitive urgency is evidenced. Action posture is for the Adoption specialist.",
+  "change_monitoring_triggers": [
+    "Published, independently reported production use of quantum chemistry simulation by a chemical or materials company.",
+    "Industry survey with a defined population, adopter unit and observation period reporting quantum computing use in R&D.",
+    "Vendor or independent evidence of visible, credible results for chemistry users (observability)."
+  ],
+  "abstention_or_more_information_needed": [
+    "Rogers adopter category withheld: no adoption event, social system or timing data.",
+    "Peer adoption rate for specialty chemicals unknown; need a population-matched survey.",
+    "Relative advantage for the firm's workflow unsupported; need a same-task comparison against classical DFT/MD."
+  ]
+}

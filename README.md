@@ -147,7 +147,7 @@ A changed intake needs a new run directory; `prepare` refuses to overwrite a run
 | `CTO_Report.md` | Formatted management report |
 | `RUN_INFO.md` | Model, mode, date and version used |
 
-Result: all seven slots valid; primary action **proof of concept** (offline, capped), start conditional on an accepted owner, an enforced benchmark-only data boundary and approved budget; monitor-only is the strongest alternative. This run used single-session mode with Claude Opus 5.5 (see `RUN_INFO.md`).
+Result: all seven slots valid; primary action **experiment as a capped, staged, offline proof of concept**, which cannot start until mandate, accepted lead, data boundary, evaluation protocol and a competence check are evidenced; monitor-only is the strongest alternative and the fallback. This run used independent mode: each specialist and the synthesis ran in a separate fresh Claude Opus 5.5 session that saw only its own packet (see `RUN_INFO.md`). An earlier single-session attempt is kept in `superseded_single_session/`.
 
 ## Tests
 
