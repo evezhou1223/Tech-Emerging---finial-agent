@@ -9,7 +9,7 @@ The frozen, working application-level MoE agent and the complete team repository
 
 | Requirement | Where it is met |
 |---|---|
-| **Frozen** | `core/` and `tools/` are hash-locked in `FROZEN_CORE_SHA256.txt`; the seven specialist prompts and metadata are hash-pinned in `records/specialists.json`. `orchestrate.py` refuses to run if either changes. Final state is git tag `v1.0-final`. |
+| **Frozen** | `core/` and `tools/` are hash-locked in `FROZEN_CORE_SHA256.txt`; the seven specialist prompts and metadata are hash-pinned in `records/specialists.json`. `orchestrate.py` refuses to run if either changes. The submitted state is the latest commit on `main`. |
 | **Working, application-level MoE agent** | `orchestrate.py` routes one organization-specific case intake to seven specialists, validates their answers, and builds the management-synthesis prompt (`synthesis.md`) that produces one CTO decision. |
 | **Inspect** | Specialist prompts in `agents/`, lineage in `records/E1–E7_source_record.md`, schemas in `core/`, synthesis policy in `synthesis.md`. |
 | **Reproduce** | Fill `cases/case_template.json` and follow *Run the agent on a new case* below. Same case → byte-identical packets, bound by SHA-256 in `dispatch.json`. |
