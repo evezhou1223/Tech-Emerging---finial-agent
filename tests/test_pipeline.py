@@ -151,5 +151,13 @@ class ContextContrast(unittest.TestCase):
             shutil.rmtree(tmp)
 
 
+class SavedTestEvidence(unittest.TestCase):
+    def test_saved_specialist_responses_validate(self):
+        files = sorted((ROOT / "test_evidence").rglob("responses/*.json"))
+        self.assertTrue(files)
+        for f in files:
+            self.assertIn("VALIDATION PASSED", run(ROOT / "tools/validate_response.py", f).stdout, f.name)
+
+
 if __name__ == "__main__":
     unittest.main()

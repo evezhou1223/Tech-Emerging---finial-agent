@@ -14,7 +14,7 @@ It is not a model-internal MoE neural network. Its value comes from bounded expe
 | Item | Value |
 |---|---|
 | System version | **group5-moe-v1.0** |
-| System manifest | `SYSTEM_MANIFEST_SHA256.txt`: SHA-256 of every file that defines behaviour (orchestrator, synthesis policy, frozen core, tools, seven specialists, specialist inventory). Manifest digest `2f8c40f63e67`. |
+| System manifest | `SYSTEM_MANIFEST_SHA256.txt`: SHA-256 of every file that defines behaviour (orchestrator, synthesis policy, frozen core, tools, seven specialists, specialist inventory). Manifest digest `dcf439f3010b`. |
 | Frozen core check | `python tools/check_frozen_core.py` → `FROZEN CORE INTACT` |
 | Branch | `main` |
 
@@ -69,7 +69,7 @@ Later commits may add run outputs and documentation only; the test `test_system_
 
 | Slot | Bounded question | Folder | Version | Source package | Approval status (as recorded) |
 |---|---|---|---|---|---|
-| E1 | Technology creation / disruption of value creation or capture | `agents/disruption_agent` | 0.1.0-team | Team_Disruption_Agent_Lab3 | Provisional: Lab 3 Disruption lens fills the Creation slot |
+| E1 | Technology Creation: how the technology could alter value creation or value capture | `agents/disruption_agent` | 0.1.0-team | Lab 3 team package (MASY1800 scaffold v1.0 + `disruption_agent`) | Lab 3 team agent for the Technology Creation slot; its instructions still flag the Creation-versus-Disruption alignment as unresolved |
 | E2 | Invention, innovation or commercialization; incremental vs breakthrough | `agents/innovation_classification_agent` | 1.1-team-synthesis | Team_Lab4_Innovation_Classification | Team-approved (2026-10-07) |
 | E3 | Promethean significance | `agents/team_promethean_agent` | 1.0-team-candidate | Team_Case5_Promethean_Classification | Team candidate; endorsement unverified |
 | E4 | Diffusion | `agents/diffusion_agent` | 1.0-team-approved | Team_Diffusion_Agent_Lab6_FINAL | Team-approved |
@@ -93,6 +93,7 @@ records/                    specialist inventory + seven Agent Records
 cases/case_template.json    blank intake
 templates/                  evidence-register and CTO-report templates
 tests/                      automated tests
+test_evidence/              saved specialist test cases, prompts and responses (context contrast)
 .github/workflows/tests.yml CI: frozen-core check + tests on every push
 ```
 
@@ -140,13 +141,18 @@ python -m unittest discover -s tests -v
 | `test_prepare_and_collect_generic_case` | Seven packets built; missing outputs → *unavailable*; malformed output → *invalid*, not fatal |
 | `test_changed_intake_needs_new_run_dir` | A run cannot silently switch cases |
 | `test_context_changes_only_case_section` | Context contrast: same technology, two organizations; specialist instructions identical, only case context differs |
+| `test_saved_specialist_responses_validate` | Saved specialist test responses meet the output contract |
 | `test_all_seven_valid_end_to_end` | Full seven-slot panel collects as valid; an answer claiming the wrong specialist identity is rejected |
+
+### Saved specialist test evidence (context contrast)
+
+`test_evidence/E1_technology_creation/` holds the Lab 3 test run of the Technology Creation specialist: the same generative-AI translation application evaluated for two hypothetical organizations (Case A, a translation-services firm whose core service is exposed; Case B, a manufacturer using translation as an internal support function). It contains both intake files, the first-run and final prompt packets, and both JSON responses (each passes `tools/validate_response.py`). The responses show context sensitivity: Case A keeps a value-capture erosion question open and asks for client-demand evidence; Case B treats the application mainly as sustaining an internal capability and withholds disruption categories.
 
 These tests check the orchestration contract with synthetic placeholder answers. They do not judge the quality of model answers; that is shown by saved runs and reviewed by humans.
 
 ## Known limitations and unresolved issues
 
-- **Specialist approval gaps.** E1 is a provisional mapping of the Lab 3 Disruption agent into the Creation slot. E6 is an individual candidate because a team-approved Lab 8 version was unavailable. Group endorsement of E3 and E7 is unverified in their supplied records.
+- **Specialist approval gaps.** E1 is the Lab 3 team agent for Technology Creation, built with a disruption lens; its pinned instructions still record the Creation-versus-Disruption alignment question as unresolved. E6 is an individual candidate because a team-approved Lab 8 version was unavailable. Group endorsement of E3 and E7 is unverified in their supplied records.
 - **Manual model step.** The orchestrator does not call a model. The operator must paste each packet into the correct chat and save the answer under the correct slot; the identity check catches mislabelled files only when the model states the pinned identity.
 - **Shared-context mode.** `combined_prompt.txt` is convenient but lets slots influence each other; independent mode is the reference workflow.
 - **Evidence is not verified by code.** Schema validation checks structure, not truth. Cited sources must be checked by a human against dated originals.

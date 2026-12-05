@@ -1,10 +1,10 @@
 [
   {
     "slot": "E1",
-    "role": "Disruption / provisional Lab 3 Creation slot",
+    "role": "Technology Creation (Lab 3 team agent, disruption lens)",
     "folder": "agents/disruption_agent",
     "source": "Team_Disruption_Agent_Lab3.zip",
-    "status": "Provisional mapping. Uses the uploaded disruption lens within its documented scope.",
+    "status": "Lab 3 team package used for the Technology Creation slot (confirmed by the team on 2026-12-05). Its pinned instructions still record the Creation-versus-Disruption alignment question as unresolved.",
     "metadata": {
       "name": "Team Emerging Technology Disruption Agent",
       "specialty": "evidence-bounded business-model disruption assessment",
