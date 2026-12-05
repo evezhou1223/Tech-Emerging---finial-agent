@@ -1,7 +1,14 @@
 # Final MoE Agent and GitHub
 
 **Group 5 · Component B — Final MoE Agent and GitHub Codebase (Team)**  
-MASY1-GC 1800 Emerging Technologies · Zijin Su, Wenjie Zhang, Yurui Zhou, Zonghan Yang
+MASY1-GC 1800 Emerging Technologies
+
+| Team member | GitHub |
+|---|---|
+| Zijin Su | [@zs3243-tech](https://github.com/zs3243-tech) |
+| Wenjie Zhang | [@wz3088-cmyk](https://github.com/wz3088-cmyk) |
+| Yurui Zhou | [@evezhou1223](https://github.com/evezhou1223) (repository owner) |
+| Zonghan Yang | [@HansonY02](https://github.com/HansonY02) |
 
 ## System purpose
 
