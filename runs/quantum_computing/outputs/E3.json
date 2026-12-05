@@ -1,0 +1,68 @@
+{
+  "agent": {
+    "name": "Team Promethean Technology Classification Agent",
+    "specialty": "Bounded technological significance, three-level interpretation, uncertainty and anti-hype safeguards",
+    "version": "1.0-team-candidate"
+  },
+  "analytical_question": "Prospective assessment, evidence date 2026-08-22 captures. What significance (incremental, breakthrough, Potentially Promethean, or undetermined) is justified for gate-based quantum computing as a functioning system, and how much should that significance weigh on this firm's decision about exploratory catalyst simulation?",
+  "general_et_finding": "System boundary: gate-based quantum processors with control electronics and classical co-processing, accessed via cloud (S1). Comparator: classical high-performance computing. Candidate categorical barrier: exact simulation of quantum systems is infeasible on classical machines beyond small sizes because memory grows exponentially (S2, S1). Status of that barrier: the packet describes a mechanism to reduce it but no functioning-system evidence that it has been dissolved for a useful problem; IBM states utility (2023) but not advantage, and expects advantage by late 2026 (S1). Classification of the change: credible substantial new capability in principle; supported functioning-system evidence of dissolution: absent. Suppression test: if quantum computers disappeared today, the packet gives no evidence that any dependent system would lose an essential capability; conventional methods remain in use (S1). Breadth: sources name chemistry, pharmaceuticals, materials, batteries, fertilization, finance and cryptography (S1, S2, S3), but these are prospective uses, not demonstrated effects across tiers of human life. Six-criteria evidence-gap review (not a score): (1) order-of-magnitude improvement on a normalized outcome: claimed in principle, no measured case; (2) widespread impact: none evidenced; (3) changed fundamental assumptions: yes for computational theory (Shor's algorithm threatens RSA/ECC assumptions, S1/S2), as a mechanism; (4) dependent secondary innovation: software ecosystem exists (Qiskit, S1), no dependent applications evidenced; (5) broader access to scarce capability: cloud access to hardware (S1), access to useful results not shown; (6) durable irreversibility: not evidenced. Classification: Breakthrough (qualified) for the technology as a new computational method; Potentially Promethean is NOT supported because barrier dissolution in a functioning system with cross-tier effects is not evidenced. It remains a research hypothesis.",
+  "application_finding": "For catalyst simulation, the full current workflow is classical DFT/MD plus physical synthesis and testing. A quantum-assisted workflow would add quantum runs, classical pre/post-processing, expert review and comparison with existing results. The packet contains no measured local or external benefit for this workflow; the technology's potential significance is not a measured local result.",
+  "organization_specific_finding": "For this firm (case assumptions), significance should weigh lightly: it justifies paying attention and possibly a small reversible learning step, not budget shifts away from proven classical methods. Accountable owner would be the computational chemistry lead under the Head of R&D (proposed). Posture (cautious explorer) affects permissible experimentation and timing, not the significance classification.",
+  "evidence": [
+    {
+      "claim": "Classical memory to describe quantum systems grows exponentially; at a few hundred electrons it exceeds the number of particles in the universe.",
+      "source_or_reference": "S2 Microsoft Learn, 'What is quantum computing?' (Azure Quantum)",
+      "date_or_recency": "Page date not shown; captured 2026-08-22 (pages 1-3 of 6 only)",
+      "evidence_type": "Developer educational claim",
+      "notes": "Explains the candidate barrier; principle, not a demonstration."
+    },
+    {
+      "claim": "IBM demonstrated quantum utility in 2023; quantum utility is not an established speed-up over all classical methods; first advantages expected by late 2026.",
+      "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+      "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+      "evidence_type": "Developer claim and target",
+      "notes": "Dissolution not yet claimed even by the vendor."
+    },
+    {
+      "claim": "Shor's algorithm could potentially break RSA and ECC public-key cryptosystems.",
+      "source_or_reference": "S2 Microsoft Learn, 'What is quantum computing?' (Azure Quantum)",
+      "date_or_recency": "Page date not shown; captured 2026-08-22 (pages 1-3 of 6 only)",
+      "evidence_type": "Developer educational claim",
+      "notes": "Changes assumptions in principle; requires large error-corrected machines not evidenced here."
+    },
+    {
+      "claim": "Quantum computing is not ideal for every, or even most, problems; classical computers are expected to remain best for most tasks.",
+      "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+      "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+      "evidence_type": "Developer claim",
+      "notes": "Strongest contrary evidence to a broad significance label."
+    },
+    {
+      "claim": "Google Quantum AI is exploring fertilization, battery and pharmaceutical applications.",
+      "source_or_reference": "S3 Google Quantum AI, 'What is quantum computing?'",
+      "date_or_recency": "Page date not shown; captured 2026-08-22",
+      "evidence_type": "Developer statement of intent",
+      "notes": "Breadth of intent, not cross-tier effects."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "Case for a higher label: if fault-tolerant machines arrive (IBM targets 2029/2033, S1) and simulate chemistry classical methods cannot, effects could span food (fertilizer), health (drugs) and economic life; this is a plausible pathway only.",
+    "Case against: all evidence is from developers with commercial interest; no functioning-system dissolution, no dependent systems, no irreversibility.",
+    "Publicity, investment and the cited USD 1.3 trillion market estimate (S1) contribute no evidence of barrier dissolution.",
+    "S2 capture incomplete; no independent sources."
+  ],
+  "confidence_and_uncertainty": "General significance: moderate confidence in 'qualified breakthrough as a computational method'; high confidence that Potentially Promethean is not supported by this packet. Application benefit: low confidence, no measured evidence. Local readiness: not assessed here; routed to Organizational Adoption.",
+  "value_opportunity_implication": "Significance supports monitoring the field and preserving an option to learn; it does not establish return on investment for this firm.",
+  "risk_governance_implication": "Anti-hype rule: the 'revolutionary' framing in vendor material must not bypass local validation, budget caps or review by the R&D owner.",
+  "recommendation_management_implication": "Weight significance low in the present decision. If an exploratory study proceeds, it needs a classical baseline, measures, a named owner, review date and stop rule; these are proposals until the CTO approves them.",
+  "change_monitoring_triggers": [
+    "Reclassification trigger: independent evidence of a useful chemistry or materials result achieved on quantum hardware that classical methods could not reach (would strengthen toward Potentially Promethean only if cross-tier effects follow).",
+    "Reclassification trigger: delivery of error-corrected logical-qubit systems at the scale IBM targets for 2029 (S1), verified from original sources.",
+    "Application trigger (separate): firm's own benchmark comparison shows quantum or hybrid results matching classical accuracy on a test molecule."
+  ],
+  "abstention_or_more_information_needed": [
+    "Potentially Promethean and Confirmed labels withheld: no functioning-system dissolution, dependent innovations or durability evidence.",
+    "Need independent, dated evidence on a normalized outcome (accuracy and cost per simulation) against classical methods.",
+    "Need evidence on access effects: whether cloud access gives non-specialist firms useful results, not just hardware time."
+  ]
+}

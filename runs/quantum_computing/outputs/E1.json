@@ -1,0 +1,75 @@
+{
+  "agent": {
+    "name": "Team Emerging Technology Creation Agent",
+    "specialty": "evidence-bounded business-model disruption assessment",
+    "version": "0.1.1-team"
+  },
+  "analytical_question": "Does gate-based, cloud-accessed quantum computing, applied to exploratory catalyst and molecular simulation, create a credible mechanism that could alter how this hypothetical specialty chemicals manufacturer creates or captures value, or does it mainly sustain and complement its existing classical computational-chemistry capability? Evidence cutoff: the three vendor pages supplied (captured 2026-08-22).",
+  "general_et_finding": "Evidence supports a plausible mechanism, not a measured one. All three supplied sources state that quantum computers are expected to model quantum physical systems, including molecules, more efficiently than classical machines for some problems (S1, S2, S3); S2 explains why: classical memory needed to represent quantum states grows exponentially. The same sources also state that classical computers remain best for most tasks and that quantum and classical systems are expected to work together (S1). The only dated performance milestone in the packet is IBM's own statement that it demonstrated 'quantum utility' in 2023 and expects first quantum advantages by late 2026 (S1); IBM defines utility as not yet a speed-up over all known classical methods. Evidence: vendor statements. Inference: a value-creation mechanism exists in principle for chemistry. Unknown: whether any chemistry workload has yet beaten the best classical method.",
+  "application_finding": "For catalyst simulation the candidate mechanism is value creation: fewer synthesize-and-test cycles if simulation becomes reliable enough to screen candidates (S1 describes exactly this cost of physical experimentation). Strongest sustaining alternative: quantum methods would sit inside the existing R&D workflow as an additional simulation tool, complementing DFT and molecular dynamics, without changing how the firm captures value (it still sells coatings and catalysts). The supplied evidence fits the sustaining explanation at least as well as a disruptive one, because every source describes hybrid use alongside classical computing. Evidence that would distinguish them: a documented case where quantum simulation produced a catalyst result unavailable to classical methods at comparable cost, and evidence that competitors or new entrants are using such results to change product economics. Potency: a credible value-creation mechanism is identified but unsupported by any application-level result. Assessed severity: unclassified. Timing: the material outcome assessed is 'quantum-assisted catalyst discovery that changes R&D cost or speed'; no source times that outcome, so timing is withheld.",
+  "organization_specific_finding": "For this organization the near-term effect is learning and option value, not a threat to its business model. The firm's value capture depends on formulations and manufacturing, which the evidence does not show quantum computing affecting. Its lack of quantum programming staff (case assumption) means any benefit would first appear as capability building. The context changes the interpretation from 'industry-wide promise' to 'possible future R&D tool', but does not change the general technology evidence. No assessed matrix cell is supported.",
+  "evidence": [
+    {
+      "claim": "Quantum computers are expected to be broadly useful for modeling physical systems, of particular interest for chemistry and materials; they might help identify useful molecules more quickly.",
+      "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+      "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+      "evidence_type": "Vendor explainer",
+      "notes": "Supports a mechanism in principle; no chemistry benchmark or comparator given."
+    },
+    {
+      "claim": "Classical computers are expected to remain the best solution for most tasks; quantum and classical computers work together in combined workflows.",
+      "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+      "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+      "evidence_type": "Vendor explainer",
+      "notes": "Supports the sustaining/complementary explanation."
+    },
+    {
+      "claim": "IBM states it demonstrated quantum utility in 2023 and expects first quantum advantages by late 2026; utility is not a claim of speed-up over all classical methods.",
+      "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+      "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+      "evidence_type": "Vendor self-report and target",
+      "notes": "Target date, not a delivered result; no independent confirmation in packet."
+    },
+    {
+      "claim": "Classical description of quantum states grows exponentially (about 2^40 numbers, over 130 GB, for 40 two-state locations), which motivates quantum simulation.",
+      "source_or_reference": "S2 Microsoft Learn, 'What is quantum computing?' (Azure Quantum)",
+      "date_or_recency": "Page date not shown; captured 2026-08-22 (pages 1-3 of 6 only)",
+      "evidence_type": "Vendor educational explanation",
+      "notes": "Explains why the mechanism is plausible; not evidence of current hardware capability."
+    },
+    {
+      "claim": "Google Quantum AI is exploring applications including more efficient batteries and pharmaceutical discovery.",
+      "source_or_reference": "S3 Google Quantum AI, 'What is quantum computing?'",
+      "date_or_recency": "Page date not shown; captured 2026-08-22",
+      "evidence_type": "Vendor statement of research intent",
+      "notes": "'Exploring' indicates research, not demonstrated application outcomes."
+    },
+    {
+      "claim": "Firm has strong classical computational chemistry, no quantum staff, and value capture based on formulations and manufacturing.",
+      "source_or_reference": "Case intake (hypothetical specialty chemicals manufacturer)",
+      "date_or_recency": "Scenario assumption stated in intake; decision December 2026",
+      "evidence_type": "Scenario assumption",
+      "notes": "Not audited fact."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "Every source is a vendor explainer with commercial interest; there is no independent or peer-reviewed evidence in the packet.",
+    "IBM itself states quantum computing is not ideal for every, or even most, problems (S1), which weakens any broad disruption reading.",
+    "The S2 capture is incomplete (pages 1-3 of 6), so later sections on current limitations may be missing.",
+    "Sustaining interpretation remains at least as well supported as a disruptive one."
+  ],
+  "confidence_and_uncertainty": "Moderate confidence that a value-creation mechanism exists in principle for chemistry simulation (three sources agree, all vendors). Low confidence about magnitude and timing; no application-level or organization-level outcome evidence exists. Assessed severity, disruption timing and matrix placement are withheld.",
+  "value_opportunity_implication": "Main supported value is option value: learning whether quantum simulation could later reduce synthesize-and-test cycles. No supported estimate of savings or revenue.",
+  "risk_governance_implication": "Risk of overinvesting on vendor expectations rather than results; claims of 'advantage' should be checked against the firm's own classical baseline before they influence R&D budget.",
+  "recommendation_management_implication": "Bounded learning action: treat quantum computing as a sustaining, exploratory R&D tool and, if management chooses to explore, compare a quantum or hybrid method against the firm's existing classical method on the same small, non-confidential benchmark molecules. Final decision belongs to the CTO.",
+  "change_monitoring_triggers": [
+    "An independent, peer-reviewed demonstration of a chemistry or catalyst simulation result that beats the best classical method at comparable cost; reviewed by the computational chemistry lead.",
+    "Evidence that a competitor or new entrant has changed catalyst development cost or speed using quantum results.",
+    "Delivery or slippage of IBM's stated late-2026 quantum-advantage expectation, checked against the original source."
+  ],
+  "abstention_or_more_information_needed": [
+    "Assessed severity, disruption timing and matrix placement withheld: no outcome or timing evidence for the application.",
+    "Need independent benchmark evidence for molecular or catalyst simulation versus classical DFT on comparable problems.",
+    "Need the firm's own baseline: cost and cycle time of current synthesize-and-test and classical simulation."
+  ]
+}

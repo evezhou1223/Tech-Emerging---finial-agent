@@ -159,5 +159,23 @@ class SavedTestEvidence(unittest.TestCase):
             self.assertIn("VALIDATION PASSED", run(ROOT / "tools/validate_response.py", f).stdout, f.name)
 
 
+class SampleRun(unittest.TestCase):
+    """The saved quantum computing run reproduces its packets and all seven outputs collect as valid."""
+
+    def test_quantum_run_reproduces(self):
+        saved = ROOT / "runs" / "quantum_computing"
+        tmp = Path(tempfile.mkdtemp())
+        try:
+            rd = tmp / "run"
+            run(ROOT / "orchestrate.py", "prepare", ROOT / "cases/quantum_computing_specialty_chemicals.json", rd)
+            for s in SLOTS:
+                self.assertEqual((rd / "packets" / f"{s}.txt").read_bytes(), (saved / "packets" / f"{s}.txt").read_bytes(), s)
+                shutil.copy(saved / "outputs" / f"{s}.json", rd / "outputs")
+            out = run(ROOT / "orchestrate.py", "collect", rd).stdout
+            self.assertEqual(out.count(" valid"), 7, out)
+        finally:
+            shutil.rmtree(tmp)
+
+
 if __name__ == "__main__":
     unittest.main()

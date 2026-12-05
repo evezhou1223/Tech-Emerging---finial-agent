@@ -1,0 +1,635 @@
+[
+  {
+    "slot": "E1",
+    "role": "Technology Creation",
+    "metadata": {
+      "name": "Team Emerging Technology Creation Agent",
+      "specialty": "evidence-bounded business-model disruption assessment",
+      "version": "0.1.1-team"
+    },
+    "case_sha256": "f770b76f950e9b186ce00691045d1a4f819cb4d81b3801b26cfd8bc09cc39c63",
+    "packet_sha256": "5e2f54d6fa8ee2e4187a26795dee64686973e68a6f5e8a50e6468f1a00fda6dd",
+    "lineage_status": "Lab 3 team agent for the Technology Creation slot. Renamed from 'Team Emerging Technology Disruption Agent' (v0.1.0-team) on 2026-12-05 at the team's direction; analytical rules unchanged. Unanimous approval of all seven specialists reconfirmed by the team on 2026-12-05 (reported by a team member; separate signatures not collected).",
+    "status": "valid",
+    "output_sha256": "1a24e8bd39a3a96c5d2252c3898f594962ee4ea1f1986512f63f263625c13901",
+    "response": {
+      "agent": {
+        "name": "Team Emerging Technology Creation Agent",
+        "specialty": "evidence-bounded business-model disruption assessment",
+        "version": "0.1.1-team"
+      },
+      "analytical_question": "Does gate-based, cloud-accessed quantum computing, applied to exploratory catalyst and molecular simulation, create a credible mechanism that could alter how this hypothetical specialty chemicals manufacturer creates or captures value, or does it mainly sustain and complement its existing classical computational-chemistry capability? Evidence cutoff: the three vendor pages supplied (captured 2026-08-22).",
+      "general_et_finding": "Evidence supports a plausible mechanism, not a measured one. All three supplied sources state that quantum computers are expected to model quantum physical systems, including molecules, more efficiently than classical machines for some problems (S1, S2, S3); S2 explains why: classical memory needed to represent quantum states grows exponentially. The same sources also state that classical computers remain best for most tasks and that quantum and classical systems are expected to work together (S1). The only dated performance milestone in the packet is IBM's own statement that it demonstrated 'quantum utility' in 2023 and expects first quantum advantages by late 2026 (S1); IBM defines utility as not yet a speed-up over all known classical methods. Evidence: vendor statements. Inference: a value-creation mechanism exists in principle for chemistry. Unknown: whether any chemistry workload has yet beaten the best classical method.",
+      "application_finding": "For catalyst simulation the candidate mechanism is value creation: fewer synthesize-and-test cycles if simulation becomes reliable enough to screen candidates (S1 describes exactly this cost of physical experimentation). Strongest sustaining alternative: quantum methods would sit inside the existing R&D workflow as an additional simulation tool, complementing DFT and molecular dynamics, without changing how the firm captures value (it still sells coatings and catalysts). The supplied evidence fits the sustaining explanation at least as well as a disruptive one, because every source describes hybrid use alongside classical computing. Evidence that would distinguish them: a documented case where quantum simulation produced a catalyst result unavailable to classical methods at comparable cost, and evidence that competitors or new entrants are using such results to change product economics. Potency: a credible value-creation mechanism is identified but unsupported by any application-level result. Assessed severity: unclassified. Timing: the material outcome assessed is 'quantum-assisted catalyst discovery that changes R&D cost or speed'; no source times that outcome, so timing is withheld.",
+      "organization_specific_finding": "For this organization the near-term effect is learning and option value, not a threat to its business model. The firm's value capture depends on formulations and manufacturing, which the evidence does not show quantum computing affecting. Its lack of quantum programming staff (case assumption) means any benefit would first appear as capability building. The context changes the interpretation from 'industry-wide promise' to 'possible future R&D tool', but does not change the general technology evidence. No assessed matrix cell is supported.",
+      "evidence": [
+        {
+          "claim": "Quantum computers are expected to be broadly useful for modeling physical systems, of particular interest for chemistry and materials; they might help identify useful molecules more quickly.",
+          "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+          "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+          "evidence_type": "Vendor explainer",
+          "notes": "Supports a mechanism in principle; no chemistry benchmark or comparator given."
+        },
+        {
+          "claim": "Classical computers are expected to remain the best solution for most tasks; quantum and classical computers work together in combined workflows.",
+          "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+          "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+          "evidence_type": "Vendor explainer",
+          "notes": "Supports the sustaining/complementary explanation."
+        },
+        {
+          "claim": "IBM states it demonstrated quantum utility in 2023 and expects first quantum advantages by late 2026; utility is not a claim of speed-up over all classical methods.",
+          "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+          "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+          "evidence_type": "Vendor self-report and target",
+          "notes": "Target date, not a delivered result; no independent confirmation in packet."
+        },
+        {
+          "claim": "Classical description of quantum states grows exponentially (about 2^40 numbers, over 130 GB, for 40 two-state locations), which motivates quantum simulation.",
+          "source_or_reference": "S2 Microsoft Learn, 'What is quantum computing?' (Azure Quantum)",
+          "date_or_recency": "Page date not shown; captured 2026-08-22 (pages 1-3 of 6 only)",
+          "evidence_type": "Vendor educational explanation",
+          "notes": "Explains why the mechanism is plausible; not evidence of current hardware capability."
+        },
+        {
+          "claim": "Google Quantum AI is exploring applications including more efficient batteries and pharmaceutical discovery.",
+          "source_or_reference": "S3 Google Quantum AI, 'What is quantum computing?'",
+          "date_or_recency": "Page date not shown; captured 2026-08-22",
+          "evidence_type": "Vendor statement of research intent",
+          "notes": "'Exploring' indicates research, not demonstrated application outcomes."
+        },
+        {
+          "claim": "Firm has strong classical computational chemistry, no quantum staff, and value capture based on formulations and manufacturing.",
+          "source_or_reference": "Case intake (hypothetical specialty chemicals manufacturer)",
+          "date_or_recency": "Scenario assumption stated in intake; decision December 2026",
+          "evidence_type": "Scenario assumption",
+          "notes": "Not audited fact."
+        }
+      ],
+      "contrary_evidence_or_limitations": [
+        "Every source is a vendor explainer with commercial interest; there is no independent or peer-reviewed evidence in the packet.",
+        "IBM itself states quantum computing is not ideal for every, or even most, problems (S1), which weakens any broad disruption reading.",
+        "The S2 capture is incomplete (pages 1-3 of 6), so later sections on current limitations may be missing.",
+        "Sustaining interpretation remains at least as well supported as a disruptive one."
+      ],
+      "confidence_and_uncertainty": "Moderate confidence that a value-creation mechanism exists in principle for chemistry simulation (three sources agree, all vendors). Low confidence about magnitude and timing; no application-level or organization-level outcome evidence exists. Assessed severity, disruption timing and matrix placement are withheld.",
+      "value_opportunity_implication": "Main supported value is option value: learning whether quantum simulation could later reduce synthesize-and-test cycles. No supported estimate of savings or revenue.",
+      "risk_governance_implication": "Risk of overinvesting on vendor expectations rather than results; claims of 'advantage' should be checked against the firm's own classical baseline before they influence R&D budget.",
+      "recommendation_management_implication": "Bounded learning action: treat quantum computing as a sustaining, exploratory R&D tool and, if management chooses to explore, compare a quantum or hybrid method against the firm's existing classical method on the same small, non-confidential benchmark molecules. Final decision belongs to the CTO.",
+      "change_monitoring_triggers": [
+        "An independent, peer-reviewed demonstration of a chemistry or catalyst simulation result that beats the best classical method at comparable cost; reviewed by the computational chemistry lead.",
+        "Evidence that a competitor or new entrant has changed catalyst development cost or speed using quantum results.",
+        "Delivery or slippage of IBM's stated late-2026 quantum-advantage expectation, checked against the original source."
+      ],
+      "abstention_or_more_information_needed": [
+        "Assessed severity, disruption timing and matrix placement withheld: no outcome or timing evidence for the application.",
+        "Need independent benchmark evidence for molecular or catalyst simulation versus classical DFT on comparable problems.",
+        "Need the firm's own baseline: cost and cycle time of current synthesize-and-test and classical simulation."
+      ]
+    }
+  },
+  {
+    "slot": "E2",
+    "role": "Innovation classification",
+    "metadata": {
+      "name": "Team Innovation Classification Agent — SubAgent 2",
+      "specialty": "Evidence-based invention, innovation and commercialization classification; incremental/breakthrough change relative to explicit baselines; separate organizational significance",
+      "version": "1.1-team-synthesis",
+      "date": "2026-10-07",
+      "team_members": [
+        "Yurui Zhou",
+        "Steven Yang",
+        "Wenjie Zhang",
+        "Zijin Su"
+      ],
+      "team_name": "Zhou / Yang / Zhang / Su (formal team name not supplied)",
+      "approval_status": "Team-approved; acceptance confirmed by Yurui Zhou on 2026-10-07",
+      "purpose": "Team Lab 4 innovation expert for the final seven-specialist MoE",
+      "scope": "Classification and evidence needs; excludes adoption decisions, Promethean status, disruption, diffusion, readiness and legal certification",
+      "package_revision": "1.1-package.4",
+      "contribution_statement": "User-confirmed classroom contribution: Yurui Zhou, Steven Yang, Wenjie Zhang and Zijin Su each provided one individual Agent. Yurui Zhou used her computer with AI assistance to consolidate the four Agents into this unified version. Confirmed by Yurui Zhou on 7 October 2026.",
+      "team_acceptance_statement": "Team acceptance confirmed by Yurui Zhou on 7 October 2026: the team accepts the consolidated agent and the documented synthesis choices. This records her explicit confirmation; it does not imply a separate vote, signatures or independent verification."
+    },
+    "case_sha256": "f770b76f950e9b186ce00691045d1a4f819cb4d81b3801b26cfd8bc09cc39c63",
+    "packet_sha256": "4e2ce003a0176062a068e3ac1dd5d58b4a06097353fa09cd0737c30d6ba4ffcd",
+    "lineage_status": "Team-approved package. Unanimous approval of all seven specialists reconfirmed by the team on 2026-12-05 (reported by a team member; separate signatures not collected).",
+    "status": "valid",
+    "output_sha256": "884fb4ce33736d43473be076266fcd3fbaacba83f489a79413e93e81ab059b9a",
+    "response": {
+      "agent": {
+        "name": "Team Innovation Classification Agent — SubAgent 2",
+        "specialty": "Evidence-based invention, innovation and commercialization classification; incremental/breakthrough change relative to explicit baselines; separate organizational significance",
+        "version": "1.1-team-synthesis",
+        "date": "2026-10-07",
+        "team_members": [
+          "Yurui Zhou",
+          "Steven Yang",
+          "Wenjie Zhang",
+          "Zijin Su"
+        ],
+        "team_name": "Zhou / Yang / Zhang / Su (formal team name not supplied)",
+        "approval_status": "Team-approved; acceptance confirmed by Yurui Zhou on 2026-10-07",
+        "purpose": "Team Lab 4 innovation expert for the final seven-specialist MoE",
+        "scope": "Classification and evidence needs; excludes adoption decisions, Promethean status, disruption, diffusion, readiness and legal certification",
+        "package_revision": "1.1-package.4",
+        "contribution_statement": "User-confirmed classroom contribution: Yurui Zhou, Steven Yang, Wenjie Zhang and Zijin Su each provided one individual Agent. Yurui Zhou used her computer with AI assistance to consolidate the four Agents into this unified version. Confirmed by Yurui Zhou on 7 October 2026.",
+        "team_acceptance_statement": "Team acceptance confirmed by Yurui Zhou on 7 October 2026: the team accepts the consolidated agent and the documented synthesis choices. This records her explicit confirmation; it does not imply a separate vote, signatures or independent verification."
+      },
+      "analytical_question": "Assessment date 2026-12-05; evidence cutoff: three vendor pages captured 2026-08-22. Which development gates (science, invention, innovation, commercialization) has gate-based quantum computing passed as a technology family, and specifically for cloud-accessed molecular/catalyst simulation; is the change incremental or breakthrough against classical computational chemistry; and what is its significance for this hypothetical firm's R&D baseline?",
+      "general_et_finding": "Unit: gate-based quantum computing as a family. Science gate: supported; the principles (superposition, entanglement, interference, decoherence) are described as established physics (S1, S2), and the idea dates to the 1980s with Deutsch (1985) and Shor (1994) algorithms (S2, S1). Invention gate: supported at the level of built hardware; S1 states that IBM, Google, Microsoft, D-Wave, Rigetti and others make real quantum hardware and that qubits are realized in several ways (superconducting, trapped ion, quantum dots, photons). This is vendor self-report, not independently verified here. Commercialization: entry into commercial delivery is supported in the narrow sense of cloud access to hardware and software (S1 states hardware is accessed through cloud computing; Qiskit reported with over 600,000 registered users, vendor figure). Profitability is not established. Nature of change against classical computing: breakthrough in method (a different computational model, S1 and S2), but this is a technical-method judgment; it does not establish better outcomes for any workload. Competing interpretation: for current users, quantum hardware functions as an incremental addition to classical high-performance computing, because S1 describes hybrid workflows as the practical mode.",
+      "application_finding": "Unit: quantum or hybrid simulation of molecules/catalysts. Innovation gate (working process with demonstrated usefulness) is NOT established by the packet: sources describe expected usefulness for chemistry and research exploration (S1 'might help', S3 'exploring'), with no demonstrated chemistry result. Strongest supported stage: invention-level capability available for experimentation through cloud access. Change category: undetermined between incremental (an extra simulation method within existing computational chemistry) and breakthrough (simulating molecules classical methods cannot handle, as S1 claims in principle). Evidence that would resolve it: a documented chemistry calculation with a stated classical baseline showing materially different capability.",
+      "organization_specific_finding": "Organizational baseline (prior workflow): classical DFT and molecular dynamics on an on-premises cluster, then physical synthesis and testing (case assumption). Proposed resulting workflow: same, plus exploratory quantum/hybrid runs on non-confidential benchmark molecules. Retained tasks: all existing simulation and lab testing. Removed constraints: none documented. Significance for the firm: incremental at most during exploration; potentially transformative only if a later result reduced synthesize-and-test cycles, which no evidence supports yet. Being new to this firm does not make it a breakthrough.",
+      "evidence": [
+        {
+          "claim": "Quantum computing first theorized in the early 1980s; Shor published a factoring algorithm in 1994.",
+          "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+          "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+          "evidence_type": "Vendor explainer, technology root",
+          "notes": "Historical root; consistent with S2."
+        },
+        {
+          "claim": "Deutsch (1985) showed a quantum computer could efficiently simulate any physical system; quantum algorithms exist for chemistry and materials simulation.",
+          "source_or_reference": "S2 Microsoft Learn, 'What is quantum computing?' (Azure Quantum)",
+          "date_or_recency": "Page date not shown; captured 2026-08-22 (pages 1-3 of 6 only)",
+          "evidence_type": "Vendor explainer, technology root",
+          "notes": "Theoretical capability, not hardware demonstration."
+        },
+        {
+          "claim": "IBM, Google, Microsoft, D-Wave, Rigetti and others make real quantum hardware; hardware is accessed off-site through cloud computing.",
+          "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+          "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+          "evidence_type": "Vendor self-report, technology family",
+          "notes": "Supports invention and commercial-access gates; not independently verified."
+        },
+        {
+          "claim": "Qiskit SDK 1.x released 2024; over 600,000 registered users and 700 universities.",
+          "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+          "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+          "evidence_type": "Vendor self-report",
+          "notes": "Indicates developer access, not enterprise production use or profitability."
+        },
+        {
+          "claim": "Quantum computers might help researchers identify useful molecules more quickly; no classical computer can handle all permutations of molecular behavior.",
+          "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+          "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+          "evidence_type": "Vendor explainer, exact application",
+          "notes": "Expectation; no demonstrated chemistry result or comparator."
+        },
+        {
+          "claim": "Google Quantum AI is exploring battery, fertilization and pharmaceutical applications.",
+          "source_or_reference": "S3 Google Quantum AI, 'What is quantum computing?'",
+          "date_or_recency": "Page date not shown; captured 2026-08-22",
+          "evidence_type": "Vendor statement, contextual comparison",
+          "notes": "Research intent only."
+        },
+        {
+          "claim": "Firm's prior workflow is classical DFT/MD plus synthesis and testing; no quantum staff.",
+          "source_or_reference": "Case intake (hypothetical specialty chemicals manufacturer)",
+          "date_or_recency": "Scenario assumption stated in intake; decision December 2026",
+          "evidence_type": "Synthetic assumption, organization baseline",
+          "notes": "Not audited."
+        }
+      ],
+      "contrary_evidence_or_limitations": [
+        "Competing classification: for practical users the technology behaves as an incremental extension of classical HPC (hybrid workflows), not a breakthrough.",
+        "All hardware and usage claims are vendor self-reports; no original research or operator observation is in the packet.",
+        "Innovation gate for chemistry simulation is unestablished, not disproven; missing evidence does not mean no such result exists elsewhere.",
+        "S2 capture is partial (3 of 6 pages)."
+      ],
+      "confidence_and_uncertainty": "Technology family: moderate confidence in science and invention gates, low-to-moderate in commercialization (vendor-only evidence). Exact application: low confidence; innovation gate withheld. Organization: high confidence that current significance is at most incremental, because no workflow change is evidenced.",
+      "value_opportunity_implication": "Classification implies the firm would be engaging with an invention-stage capability for this use, so any value is learning value rather than an established process improvement.",
+      "risk_governance_implication": "Risk of mislabeling: treating vendor 'breakthrough' language as proof that the chemistry application has passed the innovation gate.",
+      "recommendation_management_implication": "Collect evidence that would clarify the classification: an independent chemistry simulation result with a stated classical baseline, and the firm's own baseline metrics. This is a classification recommendation, not an adoption decision.",
+      "change_monitoring_triggers": [
+        "A peer-reviewed or operator-reported chemistry/catalyst simulation on quantum hardware with a stated classical comparator; reviewed by the computational chemistry lead; could move the application from invention-stage to innovation gate.",
+        "Evidence of repeat, paid enterprise use of quantum chemistry services (not only developer sign-ups); reviewed by procurement; could support a commercialization finding for the application.",
+        "A documented change in a firm workflow (removed synthesis steps); reviewed by Head of R&D; could change organizational significance."
+      ],
+      "abstention_or_more_information_needed": [
+        "Innovation gate for molecular/catalyst simulation withheld: no demonstrated usefulness in the packet.",
+        "Profitability of quantum vendors or services not assessed: no evidence.",
+        "Incremental versus breakthrough for the application left as a competing pair pending a comparator-based result."
+      ]
+    }
+  },
+  {
+    "slot": "E3",
+    "role": "Promethean significance",
+    "metadata": {
+      "name": "Team Promethean Technology Classification Agent",
+      "specialty": "Bounded technological significance, three-level interpretation, uncertainty and anti-hype safeguards",
+      "version": "1.0-team-candidate"
+    },
+    "case_sha256": "f770b76f950e9b186ce00691045d1a4f819cb4d81b3801b26cfd8bc09cc39c63",
+    "packet_sha256": "8f4d3370065ada2f48cddbc93823ac5a2db4f4c2186dd401ec8c06d5cf5910fb",
+    "lineage_status": "Team-approved by all four members (confirmed 2026-12-05). The pinned version string keeps its original label '1.0-team-candidate'.",
+    "status": "valid",
+    "output_sha256": "09d5cf11a7a684a1271918c20cfdf3417949d7ca15a00a97a138e5daaef20633",
+    "response": {
+      "agent": {
+        "name": "Team Promethean Technology Classification Agent",
+        "specialty": "Bounded technological significance, three-level interpretation, uncertainty and anti-hype safeguards",
+        "version": "1.0-team-candidate"
+      },
+      "analytical_question": "Prospective assessment, evidence date 2026-08-22 captures. What significance (incremental, breakthrough, Potentially Promethean, or undetermined) is justified for gate-based quantum computing as a functioning system, and how much should that significance weigh on this firm's decision about exploratory catalyst simulation?",
+      "general_et_finding": "System boundary: gate-based quantum processors with control electronics and classical co-processing, accessed via cloud (S1). Comparator: classical high-performance computing. Candidate categorical barrier: exact simulation of quantum systems is infeasible on classical machines beyond small sizes because memory grows exponentially (S2, S1). Status of that barrier: the packet describes a mechanism to reduce it but no functioning-system evidence that it has been dissolved for a useful problem; IBM states utility (2023) but not advantage, and expects advantage by late 2026 (S1). Classification of the change: credible substantial new capability in principle; supported functioning-system evidence of dissolution: absent. Suppression test: if quantum computers disappeared today, the packet gives no evidence that any dependent system would lose an essential capability; conventional methods remain in use (S1). Breadth: sources name chemistry, pharmaceuticals, materials, batteries, fertilization, finance and cryptography (S1, S2, S3), but these are prospective uses, not demonstrated effects across tiers of human life. Six-criteria evidence-gap review (not a score): (1) order-of-magnitude improvement on a normalized outcome: claimed in principle, no measured case; (2) widespread impact: none evidenced; (3) changed fundamental assumptions: yes for computational theory (Shor's algorithm threatens RSA/ECC assumptions, S1/S2), as a mechanism; (4) dependent secondary innovation: software ecosystem exists (Qiskit, S1), no dependent applications evidenced; (5) broader access to scarce capability: cloud access to hardware (S1), access to useful results not shown; (6) durable irreversibility: not evidenced. Classification: Breakthrough (qualified) for the technology as a new computational method; Potentially Promethean is NOT supported because barrier dissolution in a functioning system with cross-tier effects is not evidenced. It remains a research hypothesis.",
+      "application_finding": "For catalyst simulation, the full current workflow is classical DFT/MD plus physical synthesis and testing. A quantum-assisted workflow would add quantum runs, classical pre/post-processing, expert review and comparison with existing results. The packet contains no measured local or external benefit for this workflow; the technology's potential significance is not a measured local result.",
+      "organization_specific_finding": "For this firm (case assumptions), significance should weigh lightly: it justifies paying attention and possibly a small reversible learning step, not budget shifts away from proven classical methods. Accountable owner would be the computational chemistry lead under the Head of R&D (proposed). Posture (cautious explorer) affects permissible experimentation and timing, not the significance classification.",
+      "evidence": [
+        {
+          "claim": "Classical memory to describe quantum systems grows exponentially; at a few hundred electrons it exceeds the number of particles in the universe.",
+          "source_or_reference": "S2 Microsoft Learn, 'What is quantum computing?' (Azure Quantum)",
+          "date_or_recency": "Page date not shown; captured 2026-08-22 (pages 1-3 of 6 only)",
+          "evidence_type": "Developer educational claim",
+          "notes": "Explains the candidate barrier; principle, not a demonstration."
+        },
+        {
+          "claim": "IBM demonstrated quantum utility in 2023; quantum utility is not an established speed-up over all classical methods; first advantages expected by late 2026.",
+          "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+          "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+          "evidence_type": "Developer claim and target",
+          "notes": "Dissolution not yet claimed even by the vendor."
+        },
+        {
+          "claim": "Shor's algorithm could potentially break RSA and ECC public-key cryptosystems.",
+          "source_or_reference": "S2 Microsoft Learn, 'What is quantum computing?' (Azure Quantum)",
+          "date_or_recency": "Page date not shown; captured 2026-08-22 (pages 1-3 of 6 only)",
+          "evidence_type": "Developer educational claim",
+          "notes": "Changes assumptions in principle; requires large error-corrected machines not evidenced here."
+        },
+        {
+          "claim": "Quantum computing is not ideal for every, or even most, problems; classical computers are expected to remain best for most tasks.",
+          "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+          "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+          "evidence_type": "Developer claim",
+          "notes": "Strongest contrary evidence to a broad significance label."
+        },
+        {
+          "claim": "Google Quantum AI is exploring fertilization, battery and pharmaceutical applications.",
+          "source_or_reference": "S3 Google Quantum AI, 'What is quantum computing?'",
+          "date_or_recency": "Page date not shown; captured 2026-08-22",
+          "evidence_type": "Developer statement of intent",
+          "notes": "Breadth of intent, not cross-tier effects."
+        }
+      ],
+      "contrary_evidence_or_limitations": [
+        "Case for a higher label: if fault-tolerant machines arrive (IBM targets 2029/2033, S1) and simulate chemistry classical methods cannot, effects could span food (fertilizer), health (drugs) and economic life; this is a plausible pathway only.",
+        "Case against: all evidence is from developers with commercial interest; no functioning-system dissolution, no dependent systems, no irreversibility.",
+        "Publicity, investment and the cited USD 1.3 trillion market estimate (S1) contribute no evidence of barrier dissolution.",
+        "S2 capture incomplete; no independent sources."
+      ],
+      "confidence_and_uncertainty": "General significance: moderate confidence in 'qualified breakthrough as a computational method'; high confidence that Potentially Promethean is not supported by this packet. Application benefit: low confidence, no measured evidence. Local readiness: not assessed here; routed to Organizational Adoption.",
+      "value_opportunity_implication": "Significance supports monitoring the field and preserving an option to learn; it does not establish return on investment for this firm.",
+      "risk_governance_implication": "Anti-hype rule: the 'revolutionary' framing in vendor material must not bypass local validation, budget caps or review by the R&D owner.",
+      "recommendation_management_implication": "Weight significance low in the present decision. If an exploratory study proceeds, it needs a classical baseline, measures, a named owner, review date and stop rule; these are proposals until the CTO approves them.",
+      "change_monitoring_triggers": [
+        "Reclassification trigger: independent evidence of a useful chemistry or materials result achieved on quantum hardware that classical methods could not reach (would strengthen toward Potentially Promethean only if cross-tier effects follow).",
+        "Reclassification trigger: delivery of error-corrected logical-qubit systems at the scale IBM targets for 2029 (S1), verified from original sources.",
+        "Application trigger (separate): firm's own benchmark comparison shows quantum or hybrid results matching classical accuracy on a test molecule."
+      ],
+      "abstention_or_more_information_needed": [
+        "Potentially Promethean and Confirmed labels withheld: no functioning-system dissolution, dependent innovations or durability evidence.",
+        "Need independent, dated evidence on a normalized outcome (accuracy and cost per simulation) against classical methods.",
+        "Need evidence on access effects: whether cloud access gives non-specialist firms useful results, not just hardware time."
+      ]
+    }
+  },
+  {
+    "slot": "E4",
+    "role": "Diffusion",
+    "metadata": {
+      "name": "Team-Approved Diffusion Agent",
+      "specialty": "Evidence-bounded Rogers diffusion, peer position and conditional timing; no adoption-action selection",
+      "version": "1.0-team-approved"
+    },
+    "case_sha256": "f770b76f950e9b186ce00691045d1a4f819cb4d81b3801b26cfd8bc09cc39c63",
+    "packet_sha256": "c32a6db715c1edcb7f51f6a7e397aac47aea5d575a93fe3617639f97db5704e5",
+    "lineage_status": "Final team artifact metadata and Agent Record carry approval. Original instructions retain their earlier proposed header. Unanimous approval of all seven specialists reconfirmed by the team on 2026-12-05 (reported by a team member; separate signatures not collected).",
+    "status": "valid",
+    "output_sha256": "47226e85a48061e26d574892916aa8d81fb5ab49c16e6df51a1f699aa06e8871",
+    "response": {
+      "agent": {
+        "name": "Team-Approved Diffusion Agent",
+        "specialty": "Evidence-bounded Rogers diffusion, peer position and conditional timing; no adoption-action selection",
+        "version": "1.0-team-approved"
+      },
+      "analytical_question": "How far has gate-based quantum computing, and specifically its use for molecular/catalyst simulation in chemical-industry R&D, diffused; what is the evidence on relevant peer position; and what conditional timing implications follow for this firm? Adopter unit: firms; population: chemical and materials R&D organizations; geography: unspecified; use definition: access/experimentation versus production use; observation period: sources captured 2026-08-22.",
+      "general_et_finding": "Diffusion evidence in the packet is about access and developer activity, not production use. S1 reports (vendor figure) over 600,000 registered Qiskit users and 700 universities, cloud access to hardware, and that companies including IBM, Google, Microsoft, D-Wave and Rigetti make real hardware. These indicate broad experimentation access among developers and researchers (reported evidence). No source gives the share of organizations using quantum computing in production. Missing evidence means unknown, not zero.",
+      "application_finding": "Industry/peer evidence for the exact application: S1 states that engineering firms, financial institutions and global shipping companies 'are exploring use cases', and lists case studies with Boeing, Mercedes-Benz, ExxonMobil and CERN as a link title only (content not in packet). S3 states Google is exploring battery, fertilization and pharmaceutical applications. These show exploration by some large organizations (reported, vendor-curated) but no production use of quantum chemistry simulation and no peer rate for specialty chemicals. Rogers factors (case comparator: the firm's classical DFT/MD workflow): Relative advantage: unsupported inference; sources claim advantage in principle but no study compares quantum and classical results on the same chemistry task. Compatibility: reasonable inference of partial fit, because S1 describes hybrid workflows that keep classical computing, but the firm lacks quantum programming skills (scenario-based). Complexity: reported evidence of high complexity (cryogenic hardware, error correction challenges, specialized software, S1/S2); inferred inhibitor to spread. Trialability: reported evidence that cloud access and open-source software exist (S1); feasibility for this firm's data constraints is inference. Observability: unsupported; no visible credible results for chemistry users in the packet.",
+      "organization_specific_finding": "No Rogers adopter category can be assigned: no defined adoption event, population-level timing data or comparable peer evidence. Descriptively, the firm currently has no use (case assumption). Its cautious-explorer posture changes acceptable uncertainty, not the diffusion evidence. Peer rank and competitive urgency are not evidenced.",
+      "evidence": [
+        {
+          "claim": "Qiskit has over 600,000 registered users and 700 universities using it for classes.",
+          "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+          "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+          "evidence_type": "Reported evidence (vendor self-report)",
+          "notes": "Developer access, not organizational production use; no observation period stated."
+        },
+        {
+          "claim": "Researchers can access quantum hardware off-site through cloud computing.",
+          "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+          "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+          "evidence_type": "Reported evidence",
+          "notes": "Supports trialability in general."
+        },
+        {
+          "claim": "Engineering firms, financial institutions and global shipping companies are exploring quantum use cases.",
+          "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+          "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+          "evidence_type": "Reported evidence (vendor)",
+          "notes": "Exploration, not production; no counts or rates."
+        },
+        {
+          "claim": "Google Quantum AI is exploring battery, fertilization and pharmaceutical applications.",
+          "source_or_reference": "S3 Google Quantum AI, 'What is quantum computing?'",
+          "date_or_recency": "Page date not shown; captured 2026-08-22",
+          "evidence_type": "Reported evidence (vendor)",
+          "notes": "Vendor research, not customer adoption."
+        },
+        {
+          "claim": "Quantum hardware requires near-absolute-zero cooling and error correction remains a major hurdle.",
+          "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+          "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+          "evidence_type": "Reported evidence",
+          "notes": "Complexity factor."
+        },
+        {
+          "claim": "Firm has no quantum staff and no current use; cautious explorer posture.",
+          "source_or_reference": "Case intake (hypothetical specialty chemicals manufacturer)",
+          "date_or_recency": "Scenario assumption stated in intake; decision December 2026",
+          "evidence_type": "Scenario assumption",
+          "notes": "Not deployment evidence."
+        }
+      ],
+      "contrary_evidence_or_limitations": [
+        "Large vendor user counts can overstate diffusion; registrations are not active use and not enterprise deployment.",
+        "Named corporate case studies are vendor-selected and their content was not supplied.",
+        "No declines, discontinuance or measurement-change evidence is available either way; the packet cannot show a growth trend.",
+        "S2 capture is partial."
+      ],
+      "confidence_and_uncertainty": "General ET: moderate confidence that developer/research access is broad; low confidence on organizational production use. Exact application: low confidence; exploration only. Organization: peer position and adopter category undetermined.",
+      "value_opportunity_implication": "Wide trialability through cloud services lowers the cost of learning for a single firm; this is a planning consideration for the Adoption specialist, not a diffusion-derived deadline.",
+      "risk_governance_implication": "Do not treat vendor case studies or user counts as evidence that peers are ahead; competitive urgency is not evidenced.",
+      "recommendation_management_implication": "Handoff: diffusion evidence shows broad access and research exploration but no production use in chemistry; no competitive urgency is evidenced. Action posture is for the Adoption specialist.",
+      "change_monitoring_triggers": [
+        "Published, independently reported production use of quantum chemistry simulation by a chemical or materials company.",
+        "Industry survey with a defined population, adopter unit and observation period reporting quantum computing use in R&D.",
+        "Vendor or independent evidence of visible, credible results for chemistry users (observability)."
+      ],
+      "abstention_or_more_information_needed": [
+        "Rogers adopter category withheld: no adoption event, social system or timing data.",
+        "Peer adoption rate for specialty chemicals unknown; need a population-matched survey.",
+        "Relative advantage for the firm's workflow unsupported; need a same-task comparison against classical DFT/MD."
+      ]
+    }
+  },
+  {
+    "slot": "E5",
+    "role": "Adoption action",
+    "metadata": {
+      "name": "Team Emerging Technology Adoption Agent",
+      "specialty": "SubAgent 5 contextual adoption-action expert",
+      "version": "1.0-final-2026-11-04"
+    },
+    "case_sha256": "f770b76f950e9b186ce00691045d1a4f819cb4d81b3801b26cfd8bc09cc39c63",
+    "packet_sha256": "5b5f3417d34f6a13bedbed61b60d50d0a545f51ffde766add93c8a89e028aa8f",
+    "lineage_status": "Supplied final team package. Unanimous approval of all seven specialists reconfirmed by the team on 2026-12-05 (reported by a team member; separate signatures not collected).",
+    "status": "valid",
+    "output_sha256": "2d0c761255270ddb69cc2e0e18ba073cce6fe5d53d79c9c80f2f7eebbd45249c",
+    "response": {
+      "agent": {
+        "name": "Team Emerging Technology Adoption Agent",
+        "specialty": "SubAgent 5 contextual adoption-action expert",
+        "version": "1.0-final-2026-11-04"
+      },
+      "analytical_question": "Should this hypothetical specialty chemicals manufacturer adopt, experiment with, monitor, defer, or reject gate-based quantum computing for exploratory catalyst and molecular simulation now, given the CTO's proposed capped 6-month evaluation?",
+      "general_et_finding": "Maturity by task: the packet supports that quantum hardware and software exist and are accessible by cloud (S1), that useful 'quantum utility' computations have been claimed by IBM since 2023, and that quantum advantage over all classical methods is expected but not yet shown (IBM target: late 2026, S1). Diffusion: research and developer exploration only; no verified production use (S1, S3). Recency: one dated source (IBM, updated 2026-04-02); two undated. All evidence is vendor-authored.",
+      "application_finding": "Fit: the use (simulate small, well-understood reaction systems and compare with classical results) matches the application vendors describe as most promising, chemistry simulation (S1, S2, S3). Measurable relative advantage: none evidenced; the realistic study outcome is learning, not a production gain. Alternatives: (1) keep classical DFT/MD only; (2) monitor the field via literature and vendor briefings; (3) use a classical simulator of quantum circuits for training without hardware. The proposed study is offline, uses non-confidential benchmark molecules and produces no customer-facing output, so it fits PROOF_OF_CONCEPT, not a live BOUNDED_EXPERIMENT. Costs include staff learning time and expert review, not only cloud fees.",
+      "organization_specific_finding": "Posture: cautious explorer, willing to fund a small reversible effort (case). Consequences: low direct safety and customer risk; main harms are wasted spend, staff distraction, hype-driven expectations, vendor lock-in, and possible leakage of proprietary molecular data to a cloud provider. Reversibility: high for spend and software use; disclosure of proprietary data would be irreversible, so the non-confidential data boundary is a commencement prerequisite. Capability: strong classical computational chemistry; no quantum programming skills; existing enterprise cloud account. The USD 150,000 / 0.5 FTE / 6-month cap is a scenario proposal, not approved.",
+      "evidence": [
+        {
+          "claim": "Quantum hardware can be accessed off-site through cloud computing; open-source Qiskit software is widely used.",
+          "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+          "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+          "evidence_type": "Vendor self-report",
+          "notes": "Supports feasibility of an offline study; terms and costs not given."
+        },
+        {
+          "claim": "Quantum advantage (better, faster or cheaper than all known classical methods) is expected by late 2026; utility demonstrated in 2023.",
+          "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+          "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+          "evidence_type": "Vendor target and self-report",
+          "notes": "No independent verification; target may slip."
+        },
+        {
+          "claim": "Classical computers are expected to remain best for most tasks; hybrid quantum-classical workflows are the practical mode.",
+          "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+          "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+          "evidence_type": "Vendor explainer",
+          "notes": "Supports keeping classical methods as baseline and fallback."
+        },
+        {
+          "claim": "Quantum algorithms exist for simulating systems in chemistry, physics and materials science.",
+          "source_or_reference": "S2 Microsoft Learn, 'What is quantum computing?' (Azure Quantum)",
+          "date_or_recency": "Page date not shown; captured 2026-08-22 (pages 1-3 of 6 only)",
+          "evidence_type": "Vendor educational content",
+          "notes": "Capability in principle; no performance data."
+        },
+        {
+          "claim": "Proposed cap USD 150,000 and 0.5 FTE for 6 months; proprietary formulations may not leave the firm's environment.",
+          "source_or_reference": "Case intake (hypothetical specialty chemicals manufacturer)",
+          "date_or_recency": "Scenario assumption stated in intake; decision December 2026",
+          "evidence_type": "Scenario assumption",
+          "notes": "Proposal, not approved budget."
+        }
+      ],
+      "contrary_evidence_or_limitations": [
+        "Aggressive advocate: cloud access is cheap relative to R&D budgets, vendors expect advantage soon, and early skills could become a differentiator; waiting risks falling behind.",
+        "Risk officer: every source is a vendor; no chemistry result beats classical methods; the firm lacks quantum skills, so a 6-month study may mostly measure the team's learning curve; competitive urgency is not evidenced.",
+        "Resolution: evidence supports learning value but not urgency, so a small, offline, capped proof of concept with a classical comparator and hard stop is preferred over a larger program; MONITOR alone is a close alternative if the CTO judges learning value too low.",
+        "No independent or peer-reviewed sources; S2 capture incomplete; costs of cloud quantum services not evidenced."
+      ],
+      "confidence_and_uncertainty": "Confidence in the posture (PROOF_OF_CONCEPT rather than adopt or live experiment): moderate-to-high, because the step is offline, reversible and capped. Uncertainty in outcomes: high; it is unknown whether any useful result can be obtained on current hardware for the chosen molecules.",
+      "value_opportunity_implication": "Value is primarily information: whether quantum/hybrid methods can reproduce known classical results, what skills and costs are needed, and whether to revisit in 2027-2029. No ROI claim is supported.",
+      "risk_governance_implication": "Commencement prerequisites: written data boundary (non-confidential benchmark molecules only), named owner, cloud security review of the vendor account, budget ceiling and stop rule. Human review is a control; results must not influence production formulation decisions.",
+      "recommendation_management_implication": "CATEGORY: PROOF_OF_CONCEPT. Scope: offline feasibility study on a small set of non-confidential, well-characterized benchmark molecules (proposed). Owner: computational chemistry team lead, reporting to Head of R&D (proposed). Duration and cap: up to 6 months, USD 150,000, 0.5 FTE (case-proposed; requires CTO approval). Comparator: the firm's existing classical DFT results on the same molecules. Proposed success criteria (management proposals, not empirical): reproduce classical reference energies within an accuracy the team defines before starting, and document total cost and staff time. Stop conditions: any proprietary data proposed for upload, budget ceiling reached, or no runnable workflow by month 3 (proposed). Rollback: stop cloud usage; no production dependence exists. Next decision: at month 6 the CTO chooses MONITOR, repeat PoC with a harder molecule, or a larger evaluation if results justify it. Decisive factor: learning is safe and reversible, but no evidence supports more than an offline feasibility study.",
+      "change_monitoring_triggers": [
+        "Month 3 checkpoint (proposed): Head of R&D reviews whether a runnable workflow exists; supports continue or stop.",
+        "Month 6 review (proposed): CTO reviews comparison against classical baseline and total cost; supports MONITOR, repeat PoC, or larger evaluation.",
+        "Any independent, peer-reviewed quantum advantage for chemistry simulation (owner: computational chemistry lead; quarterly literature check); could support a larger evaluation.",
+        "IBM's late-2026 advantage expectation delivered or missed (owner: R&D lead; check original source in Q1 2027)."
+      ],
+      "abstention_or_more_information_needed": [
+        "ADOPT_IMPLEMENT and BOUNDED_EXPERIMENT withheld: no local value evidence and no live use contemplated.",
+        "Need cloud quantum service pricing and contract terms to confirm the budget cap is realistic.",
+        "Need the cloud security team's confirmation that benchmark-only data can be enforced."
+      ]
+    }
+  },
+  {
+    "slot": "E6",
+    "role": "Organizational readiness",
+    "metadata": {
+      "name": "Team SubAgent 6 — Organizational Adoption",
+      "specialty": "Organizational readiness and phase-specific implementation conditions",
+      "version": "1.0.0"
+    },
+    "case_sha256": "f770b76f950e9b186ce00691045d1a4f819cb4d81b3801b26cfd8bc09cc39c63",
+    "packet_sha256": "2592f6a80f5282012c530d57b0c0b066ca56cd1441ca6ea900be56a19045a90c",
+    "lineage_status": "Team-approved Lab 8 consolidation of the Zhang, Yang, Su and Zhou candidates; unanimous approval confirmed by Yurui Zhou on 2026-11-11. Unanimous approval of all seven specialists reconfirmed by the team on 2026-12-05 (reported by a team member; separate signatures not collected).",
+    "status": "valid",
+    "output_sha256": "aa57f1936c72d73a99e1044d18fd56913823055ec557269683fb91a7a9c89f75",
+    "response": {
+      "agent": {
+        "name": "Team SubAgent 6 — Organizational Adoption",
+        "specialty": "Organizational readiness and phase-specific implementation conditions",
+        "version": "1.0.0"
+      },
+      "analytical_question": "Phase: bounded offline experiment (capped 6-month exploratory evaluation on non-confidential benchmark molecules); later phases (live supervised use in R&D decisions, sustained operation) assessed only for what they would require. Question: can this hypothetical specialty chemicals manufacturer absorb, govern and sustain this exploratory quantum simulation work, and what must change before it starts?",
+      "general_et_finding": "Technology-level conditions (from supplied sources only): quantum hardware exists and is accessible through cloud services (S1); it is error-prone and requires specialized infrastructure and software (S1, S2); classical computers remain best for most tasks and practical use is hybrid (S1). Organizational weakness would not imply technology immaturity, and vice versa.",
+      "application_finding": "Exploratory simulation of small benchmark molecules is a plausible use under its design (offline, non-confidential, compared against classical results), but plausibility is not verified effectiveness; no application performance evidence is supplied.",
+      "organization_specific_finding": "Phase verdicts: Bounded offline experiment: CONDITIONAL. Live supervised use: not requested; would require evidence not present. Sustained operation: not assessable. Fact IDs were not supplied in the intake; findings reference intake fields. (1) Leadership/sponsorship: CTO is decision owner (intake); sponsor approval and stop authority for the study are unspecified; status unspecified. (2) Skills: strong classical computational chemistry (evidenced in intake); no quantum programming skills (evidenced absence); ability to detect plausible quantum-result errors is untested. (3) Workflow/process: no documented review, exception or audit-trail process for quantum runs; unspecified. (4) Infrastructure/data: existing enterprise cloud account (exists, effectiveness for this use unverified); rule that proprietary formulations may not leave the environment (exists); a technical control enforcing benchmark-only data is unspecified. (5) Resources/budget: USD 150,000 and 0.5 FTE proposed, not approved (unspecified status); whether 0.5 FTE is protected from other R&D work is unknown. (6) Governance/risk: consequences are low for an offline study; vendor/security review status unspecified. (7) Culture/change: cautious-explorer posture (intake); team interest not documented. (8) Operating ownership: no accepted study owner named; proposed owner is computational chemistry team lead (proposed, requires acceptance).",
+      "evidence": [
+        {
+          "claim": "Quantum hardware accessed off-site through cloud computing; hybrid quantum-classical workflows are the practical mode.",
+          "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+          "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+          "evidence_type": "Vendor explainer",
+          "notes": "General condition; not local evidence."
+        },
+        {
+          "claim": "Qubits are error-prone; error correction is a major hurdle.",
+          "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+          "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+          "evidence_type": "Vendor explainer",
+          "notes": "Implies outputs need expert review."
+        },
+        {
+          "claim": "Firm has strong classical computational chemistry, no quantum skills, an enterprise cloud account and a rule that proprietary formulations may not leave its environment.",
+          "source_or_reference": "Case intake (hypothetical specialty chemicals manufacturer)",
+          "date_or_recency": "Scenario assumption stated in intake; decision December 2026",
+          "evidence_type": "Scenario assumption",
+          "notes": "Existence stated; effectiveness unverified."
+        },
+        {
+          "claim": "Budget cap USD 150,000 and 0.5 FTE for 6 months is proposed, not approved.",
+          "source_or_reference": "Case intake (hypothetical specialty chemicals manufacturer)",
+          "date_or_recency": "Scenario assumption stated in intake; decision December 2026",
+          "evidence_type": "Scenario assumption",
+          "notes": "Allocation is not proven sufficiency."
+        }
+      ],
+      "contrary_evidence_or_limitations": [
+        "Strongest contrary point: because the study is offline, low-consequence and reversible, some might argue it is ready now; however no owner has accepted it and the data-boundary control is unspecified, so it cannot be called ready.",
+        "Readiness for live use or expansion is not established and must not be inferred from a successful small study.",
+        "No fact IDs or dated organizational records were supplied; the organization is hypothetical.",
+        "Confidence in the reasoning given the scenario is moderate; confidence about any real organization is not applicable."
+      ],
+      "confidence_and_uncertainty": "Moderate confidence in the CONDITIONAL verdict for the offline phase given the scenario; the most constraining gap is the absence of an accepted owner and confirmed data-boundary enforcement. High uncertainty about skill-building speed.",
+      "value_opportunity_implication": "If conditions are met, the study can build initial quantum literacy within the existing computational chemistry team at limited cost, without diverting proven classical work.",
+      "risk_governance_implication": "Main organizational risks: proprietary data uploaded by mistake, staff time pulled from core R&D, and results over-interpreted by non-experts. Each needs a named control before start.",
+      "recommendation_management_implication": "Verdict: CONDITIONAL BOUNDED OFFLINE EXPERIMENT; must not start until P0 conditions are accepted and evidenced. P0-1 (gap: no accepted owner, dimension 8): consequence: no one accountable for scope and stop; action: Head of R&D names the study owner (proposed: computational chemistry team lead) who accepts in writing; artifact: signed study charter with stop authority; dependency: none; unlocks: start. P0-2 (gap: data-boundary enforcement unspecified, dimension 4): consequence: irreversible exposure of proprietary formulations; action: IT/cloud security confirms a project account restricted to public benchmark molecules; artifact: security review note; dependency: P0-1; unlocks: start. P0-3 (gap: budget and protected time unapproved, dimension 5): action: CTO and finance approve cap and protect 0.5 FTE; artifact: approval record; unlocks: start. P1-1 (gap: no quantum skills, dimension 2): action: training on vendor SDK and a classical-simulator exercise before hardware runs; owner: study owner (proposed); artifact: completed tutorial results; needed during the study. P1-2 (gap: no review process, dimension 3): action: define how quantum results are checked against classical references and logged; artifact: review log template; needed before first comparison.",
+      "change_monitoring_triggers": [
+        "Study owner leaves or withdraws: pause the study; Head of R&D names a replacement before resuming.",
+        "Any attempt to use proprietary data: immediate stop; security review required before resuming.",
+        "Staff time exceeds the approved 0.5 FTE or budget nears the cap: owner reports to CTO; continue only with explicit approval.",
+        "Vendor changes service terms or data handling: security re-review."
+      ],
+      "abstention_or_more_information_needed": [
+        "Request: signed study charter naming owner and stop authority (from Head of R&D); withholds READY verdict; acceptance would move the offline phase to READY WITHIN that scope.",
+        "Request: cloud security review confirming benchmark-only data enforcement (from IT security, proposed); withholds start.",
+        "Request: CTO/finance approval of cap and protected time; withholds start.",
+        "Live supervised use and sustained operation verdicts withheld: not requested and no evidence."
+      ]
+    }
+  },
+  {
+    "slot": "E7",
+    "role": "Technology landscape",
+    "metadata": {
+      "name": "Team Emerging Technology Landscape Agent",
+      "specialty": "Contextual technology foresight and decision-relevant landscape monitoring",
+      "version": "team-1.1"
+    },
+    "case_sha256": "f770b76f950e9b186ce00691045d1a4f819cb4d81b3801b26cfd8bc09cc39c63",
+    "packet_sha256": "5e239a743d81ff00b3f22c3e708835bfae400c37db4aa705c455995c54b1eb28",
+    "lineage_status": "Team-approved by all four members (confirmed 2026-12-05).",
+    "status": "valid",
+    "output_sha256": "ff9e8df8e16462f3502e378be6066a69d5ceaece0245613b844260472d22d0d2",
+    "response": {
+      "agent": {
+        "name": "Team Emerging Technology Landscape Agent",
+        "specialty": "Contextual technology foresight and decision-relevant landscape monitoring",
+        "version": "team-1.1"
+      },
+      "analytical_question": "What does the landscape of gate-based quantum computing look like as of the supplied evidence (captured 2026-08-22), for chemistry simulation and for this hypothetical specialty chemicals manufacturer, and which signals over a 0-12 month preparation window and 12-24 month decision window should change its decision?",
+      "general_et_finding": "Maturity: hardware and software are available and improving, but useful advantage over classical methods is not yet shown; IBM describes the field as 'still under development' with utility achieved and advantage expected by late 2026 (S1, vendor). Vendors: IBM, Google, Microsoft, D-Wave, Rigetti, IonQ, Amazon named (S1); qubit approaches compete (superconducting, trapped ion, quantum dots, photons, topological) (S1, S2). Incumbent substitute: classical HPC, expected to remain best for most tasks (S1). Complements: classical supercomputing (hybrid), software stacks such as Qiskit (S1). Standards/regulation: none in packet for quantum computing itself; S1 and S2 note Shor's algorithm threatens current public-key cryptography, a separate security concern. Investment: heavy vendor investment reported; a USD 1.3 trillion 2035 market estimate is cited without its original source (S1, counted once, unverified). Cost and performance: no cost data; IBM benchmark metrics (layer fidelity, CLOPS) are named but values not given. Plans versus outcomes: IBM roadmap targets of 200 logical qubits by 2029 and 2,000 by 2033 are plans, not outcomes (S1).",
+      "application_finding": "For chemistry simulation the alternatives on the same unit of work (energy or property calculation for a given molecule) are: classical DFT/MD (incumbent, in use at the firm), classical simulation of small quantum circuits (training), and quantum hardware via cloud (emerging). No source compares them on the same molecule with cost and accuracy. Interventions, exceptions and error recovery on quantum hardware are not reported.",
+      "organization_specific_finding": "For this firm the landscape implies no urgency and a low-cost option to learn. Forecast horizon to end-2028. Favorable path: independent results show chemistry advantage on hardware the firm can rent, accelerated by error-correction progress; then a larger evaluation becomes reasonable in the 12-24 month window. Uneven-progress path: advantage appears for narrow problems unrelated to catalysts; the firm keeps a small watching brief. Constrained path: roadmap dates slip and results stay at utility level; the firm monitors only. 0-12 months: preparation (literature watch, optional small offline study). 12-24 months: decision options depend on which path the evidence supports. No probabilities or adoption dates are assigned.",
+      "evidence": [
+        {
+          "claim": "Field still under development; utility demonstrated 2023; first quantum advantages expected by late 2026.",
+          "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+          "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+          "evidence_type": "Vendor claim",
+          "notes": "Plan versus outcome must be checked; reliance expiry: recheck by 2027-03-31."
+        },
+        {
+          "claim": "IBM plans 200 logical qubits / 100 million gates by 2029 and 2,000 logical qubits / 1 billion gates by 2033.",
+          "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+          "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+          "evidence_type": "Vendor roadmap",
+          "notes": "Plans, not outcomes; recheck annually against IBM's original roadmap."
+        },
+        {
+          "claim": "Companies including IBM, Google, Microsoft, D-Wave and Rigetti make real quantum hardware; Amazon and IonQ named as investors.",
+          "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+          "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+          "evidence_type": "Vendor statement",
+          "notes": "Landscape breadth; one source."
+        },
+        {
+          "claim": "Qubit technologies include trapped-ion, superconducting and topological qubits.",
+          "source_or_reference": "S2 Microsoft Learn, 'What is quantum computing?' (Azure Quantum)",
+          "date_or_recency": "Page date not shown; captured 2026-08-22 (pages 1-3 of 6 only)",
+          "evidence_type": "Vendor educational content",
+          "notes": "Competing approaches; partial capture."
+        },
+        {
+          "claim": "Quantum computing estimated to become a USD 1.3 trillion industry by 2035.",
+          "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+          "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+          "evidence_type": "Vendor-cited analyst estimate",
+          "notes": "Original source not shown; unverified; not used for ROI."
+        },
+        {
+          "claim": "Google Quantum AI exploring battery, fertilization and pharmaceutical applications.",
+          "source_or_reference": "S3 Google Quantum AI, 'What is quantum computing?'",
+          "date_or_recency": "Page date not shown; captured 2026-08-22",
+          "evidence_type": "Vendor statement",
+          "notes": "Research intent."
+        }
+      ],
+      "contrary_evidence_or_limitations": [
+        "Only one source is dated; vendor sources dominate, so the landscape view is vendor-shaped.",
+        "No independent research, analyst, standards body or regulator source is in the packet.",
+        "No cost, price or performance values are available for comparison.",
+        "S2 capture is partial (pages 1-3 of 6)."
+      ],
+      "confidence_and_uncertainty": "Moderate confidence in the qualitative landscape (multiple vendors, hybrid model, advantage not yet shown). Low confidence in timing; all dates are vendor targets. ROI, precise timing and product legality: abstained.",
+      "value_opportunity_implication": "Wide vendor competition and cloud access keep entry costs low and reduce lock-in pressure if the firm avoids long commitments.",
+      "risk_governance_implication": "Vendor roadmap dates are hype-sensitive; reliance on any date expires at its recheck point and must not be moved forward silently. Post-quantum cryptography is a separate IT security workstream, not part of this decision.",
+      "recommendation_management_implication": "Bounded recommendation (not an adoption decision): keep classical simulation as the production method, run a low-cost learning activity at most, and track the two priority signals below. Final decision rests with the CTO.",
+      "change_monitoring_triggers": [
+        "Priority signal 1: independent, peer-reviewed demonstration of quantum advantage on a chemistry or materials simulation task. Owner: computational chemistry lead. Cadence: quarterly literature review. Unit: published result with classical comparator. Acceptance condition: set by management before review (none supplied). Follow-up: CTO reconsiders evaluation scale.",
+        "Priority signal 2: whether IBM's late-2026 advantage expectation is met, checked against IBM's original statements and independent commentary. Owner: Head of R&D. Cadence: Q1 2027, then annually against the 2029 roadmap target. Follow-up: shift between favorable and constrained scenarios.",
+        "Review trigger only: availability and pricing of cloud quantum chemistry services suitable for benchmark use; not rollout authorization."
+      ],
+      "abstention_or_more_information_needed": [
+        "ROI, adoption dates and competitor positions withheld: no evidence.",
+        "Need independent sources (peer-reviewed results, standards or analyst reports with original data) to refresh the landscape.",
+        "Need cloud service cost and access terms to compare alternatives on the same unit of work."
+      ]
+    }
+  }
+]

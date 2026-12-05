@@ -5,4 +5,5 @@ venv/
 .pytest_cache/
 # local run directories
 /new_run/
-/runs/
+/runs/*
+!/runs/quantum_computing/

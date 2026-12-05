@@ -1,0 +1,75 @@
+{
+  "agent": {
+    "name": "Team Emerging Technology Landscape Agent",
+    "specialty": "Contextual technology foresight and decision-relevant landscape monitoring",
+    "version": "team-1.1"
+  },
+  "analytical_question": "What does the landscape of gate-based quantum computing look like as of the supplied evidence (captured 2026-08-22), for chemistry simulation and for this hypothetical specialty chemicals manufacturer, and which signals over a 0-12 month preparation window and 12-24 month decision window should change its decision?",
+  "general_et_finding": "Maturity: hardware and software are available and improving, but useful advantage over classical methods is not yet shown; IBM describes the field as 'still under development' with utility achieved and advantage expected by late 2026 (S1, vendor). Vendors: IBM, Google, Microsoft, D-Wave, Rigetti, IonQ, Amazon named (S1); qubit approaches compete (superconducting, trapped ion, quantum dots, photons, topological) (S1, S2). Incumbent substitute: classical HPC, expected to remain best for most tasks (S1). Complements: classical supercomputing (hybrid), software stacks such as Qiskit (S1). Standards/regulation: none in packet for quantum computing itself; S1 and S2 note Shor's algorithm threatens current public-key cryptography, a separate security concern. Investment: heavy vendor investment reported; a USD 1.3 trillion 2035 market estimate is cited without its original source (S1, counted once, unverified). Cost and performance: no cost data; IBM benchmark metrics (layer fidelity, CLOPS) are named but values not given. Plans versus outcomes: IBM roadmap targets of 200 logical qubits by 2029 and 2,000 by 2033 are plans, not outcomes (S1).",
+  "application_finding": "For chemistry simulation the alternatives on the same unit of work (energy or property calculation for a given molecule) are: classical DFT/MD (incumbent, in use at the firm), classical simulation of small quantum circuits (training), and quantum hardware via cloud (emerging). No source compares them on the same molecule with cost and accuracy. Interventions, exceptions and error recovery on quantum hardware are not reported.",
+  "organization_specific_finding": "For this firm the landscape implies no urgency and a low-cost option to learn. Forecast horizon to end-2028. Favorable path: independent results show chemistry advantage on hardware the firm can rent, accelerated by error-correction progress; then a larger evaluation becomes reasonable in the 12-24 month window. Uneven-progress path: advantage appears for narrow problems unrelated to catalysts; the firm keeps a small watching brief. Constrained path: roadmap dates slip and results stay at utility level; the firm monitors only. 0-12 months: preparation (literature watch, optional small offline study). 12-24 months: decision options depend on which path the evidence supports. No probabilities or adoption dates are assigned.",
+  "evidence": [
+    {
+      "claim": "Field still under development; utility demonstrated 2023; first quantum advantages expected by late 2026.",
+      "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+      "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+      "evidence_type": "Vendor claim",
+      "notes": "Plan versus outcome must be checked; reliance expiry: recheck by 2027-03-31."
+    },
+    {
+      "claim": "IBM plans 200 logical qubits / 100 million gates by 2029 and 2,000 logical qubits / 1 billion gates by 2033.",
+      "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+      "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+      "evidence_type": "Vendor roadmap",
+      "notes": "Plans, not outcomes; recheck annually against IBM's original roadmap."
+    },
+    {
+      "claim": "Companies including IBM, Google, Microsoft, D-Wave and Rigetti make real quantum hardware; Amazon and IonQ named as investors.",
+      "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+      "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+      "evidence_type": "Vendor statement",
+      "notes": "Landscape breadth; one source."
+    },
+    {
+      "claim": "Qubit technologies include trapped-ion, superconducting and topological qubits.",
+      "source_or_reference": "S2 Microsoft Learn, 'What is quantum computing?' (Azure Quantum)",
+      "date_or_recency": "Page date not shown; captured 2026-08-22 (pages 1-3 of 6 only)",
+      "evidence_type": "Vendor educational content",
+      "notes": "Competing approaches; partial capture."
+    },
+    {
+      "claim": "Quantum computing estimated to become a USD 1.3 trillion industry by 2035.",
+      "source_or_reference": "S1 IBM Think, 'What is quantum computing?' (Schneider & Smalley)",
+      "date_or_recency": "Published 2025-06-10, updated 2026-04-02; captured 2026-08-22",
+      "evidence_type": "Vendor-cited analyst estimate",
+      "notes": "Original source not shown; unverified; not used for ROI."
+    },
+    {
+      "claim": "Google Quantum AI exploring battery, fertilization and pharmaceutical applications.",
+      "source_or_reference": "S3 Google Quantum AI, 'What is quantum computing?'",
+      "date_or_recency": "Page date not shown; captured 2026-08-22",
+      "evidence_type": "Vendor statement",
+      "notes": "Research intent."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "Only one source is dated; vendor sources dominate, so the landscape view is vendor-shaped.",
+    "No independent research, analyst, standards body or regulator source is in the packet.",
+    "No cost, price or performance values are available for comparison.",
+    "S2 capture is partial (pages 1-3 of 6)."
+  ],
+  "confidence_and_uncertainty": "Moderate confidence in the qualitative landscape (multiple vendors, hybrid model, advantage not yet shown). Low confidence in timing; all dates are vendor targets. ROI, precise timing and product legality: abstained.",
+  "value_opportunity_implication": "Wide vendor competition and cloud access keep entry costs low and reduce lock-in pressure if the firm avoids long commitments.",
+  "risk_governance_implication": "Vendor roadmap dates are hype-sensitive; reliance on any date expires at its recheck point and must not be moved forward silently. Post-quantum cryptography is a separate IT security workstream, not part of this decision.",
+  "recommendation_management_implication": "Bounded recommendation (not an adoption decision): keep classical simulation as the production method, run a low-cost learning activity at most, and track the two priority signals below. Final decision rests with the CTO.",
+  "change_monitoring_triggers": [
+    "Priority signal 1: independent, peer-reviewed demonstration of quantum advantage on a chemistry or materials simulation task. Owner: computational chemistry lead. Cadence: quarterly literature review. Unit: published result with classical comparator. Acceptance condition: set by management before review (none supplied). Follow-up: CTO reconsiders evaluation scale.",
+    "Priority signal 2: whether IBM's late-2026 advantage expectation is met, checked against IBM's original statements and independent commentary. Owner: Head of R&D. Cadence: Q1 2027, then annually against the 2029 roadmap target. Follow-up: shift between favorable and constrained scenarios.",
+    "Review trigger only: availability and pricing of cloud quantum chemistry services suitable for benchmark use; not rollout authorization."
+  ],
+  "abstention_or_more_information_needed": [
+    "ROI, adoption dates and competitor positions withheld: no evidence.",
+    "Need independent sources (peer-reviewed results, standards or analyst reports with original data) to refresh the landscape.",
+    "Need cloud service cost and access terms to compare alternatives on the same unit of work."
+  ]
+}

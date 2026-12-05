@@ -97,7 +97,8 @@ FROZEN_CORE_SHA256.txt      frozen-core hashes
 SYSTEM_MANIFEST_SHA256.txt  system version group5-moe-v1.0
 agents/                     seven pinned specialists
 records/                    specialist inventory + seven Agent Records
-cases/case_template.json    blank intake
+cases/                      blank intake template + sample case
+runs/quantum_computing/     complete sample run (inputs, outputs, synthesis, CTO report)
 templates/                  evidence-register and CTO-report templates
 tests/                      automated tests
 test_evidence/              saved specialist test cases, prompts and responses (context contrast)
@@ -133,6 +134,21 @@ A changed intake needs a new run directory; `prepare` refuses to overwrite a run
 
 **Reproducing a demonstration:** re-running `prepare` on the same case file with the same system version produces byte-identical packets (check against the run's `dispatch.json`). Model answers are not deterministic; the saved `outputs/`, `panel.json` and synthesis output are the frozen evidence for a run.
 
+## Sample run: quantum computing
+
+`runs/quantum_computing/` is a complete run of the frozen system on `cases/quantum_computing_specialty_chemicals.json`: a hypothetical specialty chemicals manufacturer deciding whether to fund a capped exploratory evaluation of quantum computing for catalyst simulation. Evidence is limited to three vendor explainer pages (IBM, Microsoft, Google; captured 2026-08-22) listed in `evidence_register.json`.
+
+| File | Content |
+|---|---|
+| `intake.json`, `packets/`, `dispatch.json` | Case and the seven hashed specialist packets |
+| `outputs/E1.json` … `E7.json` | Seven specialist answers (all valid) |
+| `panel.json`, `synthesis_prompt.txt` | Collector result and synthesis input |
+| `synthesis_output.md` | Management synthesis and four-slide outline |
+| `CTO_Report.md` | Formatted management report |
+| `RUN_INFO.md` | Model, mode, date and version used |
+
+Result: all seven slots valid; primary action **proof of concept** (offline, capped), start conditional on an accepted owner, an enforced benchmark-only data boundary and approved budget; monitor-only is the strongest alternative. This run used single-session mode with Claude Opus 5.5 (see `RUN_INFO.md`).
+
 ## Tests
 
 ```bash
@@ -149,6 +165,7 @@ python -m unittest discover -s tests -v
 | `test_changed_intake_needs_new_run_dir` | A run cannot silently switch cases |
 | `test_context_changes_only_case_section` | Context contrast: same technology, two organizations; specialist instructions identical, only case context differs |
 | `test_saved_specialist_responses_validate` | Saved specialist test responses meet the output contract |
+| `test_quantum_run_reproduces` | The saved sample run's packets rebuild byte-for-byte and its seven outputs collect as valid |
 | `test_all_seven_valid_end_to_end` | Full seven-slot panel collects as valid; an answer claiming the wrong specialist identity is rejected |
 
 ### Saved specialist test evidence (context contrast)

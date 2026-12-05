@@ -1,0 +1,32 @@
+[
+  {
+    "id": "S1",
+    "title": "Schneider, J., & Smalley, I. What is quantum computing? IBM Think",
+    "url": "https://www.ibm.com/think/topics/quantum-computing",
+    "date": "published 2025-06-10; updated 2026-04-02",
+    "type": "vendor explainer (IBM)",
+    "claim": "Quantum computers are expected to be useful mainly for modeling physical systems (chemistry, materials, pharmaceuticals) and finding structure in data; classical computers remain best for most tasks; quantum and classical systems work together in hybrid workflows. IBM states it demonstrated 'quantum utility' in 2023, expects first quantum advantages by late 2026, and plans a 200-logical-qubit / 100-million-gate system by 2029 and 2,000 logical qubits / 1 billion gates by 2033. Lists open challenges: scaling processors and hardware, error correction, algorithm discovery, software/middleware. Hardware is available through cloud access. Cites an estimate that quantum computing could become a USD 1.3 trillion industry by 2035.",
+    "limit": "Vendor source with commercial interest; roadmap dates and the advantage expectation are targets, not delivered results; the market estimate's original source is not shown in the capture; no independent benchmark for any chemistry workload.",
+    "reviewed_on": "2026-08-22 (PDF capture supplied by the team)"
+  },
+  {
+    "id": "S2",
+    "title": "Microsoft. What is quantum computing? Azure Quantum, Microsoft Learn",
+    "url": "https://learn.microsoft.com/en-us/azure/quantum/overview-understanding-quantum-computing",
+    "date": "page date not shown in capture",
+    "type": "vendor explainer (Microsoft)",
+    "claim": "Quantum systems are hard to simulate classically because state descriptions grow exponentially (40 two-state locations need about 2^40 numbers, over 130 GB); quantum hardware was proposed in the 1980s as a more efficient way to simulate quantum systems; known quantum algorithms cover factoring (Shor, with implications for RSA/ECC), search, linear systems and simulation in chemistry, physics and materials; qubit technologies include trapped-ion, superconducting and topological qubits, some needing near-absolute-zero temperatures. Quantum systems 'designed to scale' will likely exceed today's supercomputers.",
+    "limit": "Vendor educational page; the supplied capture contains pages 1-3 of 6 only; describes principles, not current hardware performance or any organization's results; 'will likely' statements are expectations.",
+    "reviewed_on": "2026-08-22 (PDF capture supplied by the team)"
+  },
+  {
+    "id": "S3",
+    "title": "Google Quantum AI. What is quantum computing?",
+    "url": "https://quantumai.google/whatisqc",
+    "date": "page date not shown in capture",
+    "type": "vendor explainer (Google)",
+    "claim": "Quantum computers use quantum physics to access computational abilities unavailable to classical computers; Google Quantum AI is exploring applications in cleaner fertilization, more efficient batteries and pharmaceutical discovery; Google expects them to solve some problems exponentially faster than classical computers.",
+    "limit": "Short vendor overview; 'exploring' and 'expect' indicate research intent and expectation, not demonstrated application results; no dates, metrics or comparators.",
+    "reviewed_on": "2026-08-22 (PDF capture supplied by the team)"
+  }
+]
